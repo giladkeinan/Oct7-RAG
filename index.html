@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>חיפוש במאגר מסמכי אסון 7 באוקטובר</title>
+<meta name="description" content="חיפוש סמנטי, היברידי ולפי מילות מפתח בדוחות מבקר המדינה על מלחמת חרבות ברזל ובמסמכים ומחקרים נוספים על אסון 7 באוקטובר 2023. כל תוצאה מפנה למסמך ולעמוד המקור.">
+<link rel="canonical" href="https://giladkeinan.github.io/Oct7-RAG/">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="kick">מאגר ידע · אסון 7 באוקטובר 2023</p>
+    <h1>חיפוש במסמכים על אסון 7 באוקטובר</h1>
+    <p class="sub" id="stats">טוען את המאגר…</p>
+  </div>
+</header>
+<main class="wrap">
+  <form id="f" class="search" role="search">
+    <label class="sr" for="q">שאלה או מילות חיפוש</label>
+    <input id="q" type="search" autocomplete="off" placeholder="למשל: היערכות פיקוד העורף לפינוי אוכלוסייה, או: מרשם תושבים מפונים" required>
+    <button type="submit">חיפוש</button>
+  </form>
+  <div class="opts">
+    <fieldset class="modes">
+      <legend class="sr">סוג חיפוש</legend>
+      <label title="משלב התאמת משמעות עם התאמת מילים. מתאים לרוב השאלות."><input type="radio" name="m" value="hybrid" checked> היברידי</label>
+      <label title="מוצא קטעים קרובים במשמעות גם כשהמילים שונות."><input type="radio" name="m" value="semantic"> סמנטי</label>
+      <label title="BM25 על המילים עצמן. מתאים לשמות, מספרים ומונחים מדויקים."><input type="radio" name="m" value="keyword"> מילות מפתח</label>
+    </fieldset>
+    <select id="grp" aria-label="אוסף"><option value="">כל האוספים</option></select>
+    <select id="doc" aria-label="מסמך"><option value="">כל המסמכים</option></select>
+    <span id="model" class="model" aria-live="polite"></span>
+  </div>
+  <p id="status" class="status" aria-live="polite"></p>
+  <ol id="res" class="res"></ol>
+  <button id="more" class="more" hidden>תוצאות נוספות</button>
+  <section class="about">
+    <h2>על המאגר</h2>
+    <p>המאגר כולל את דוחות מבקר המדינה על מלחמת חרבות ברזל ומסמכים ומחקרים נוספים: הכנסת, בנק ישראל, מכון ברוקדייל, מנהלת תקומה, ועדת החקירה האזרחית ועוד. הטקסט הופק ב־OCR מקובצי ה־PDF, ולכן ייתכנו בו שגיאות זיהוי, למשל גרשיים שזוהו כ־״יי״ (״יוייר״ במקום יו״ר). החיפוש לפי מילות מפתח מתקן את המקרה הזה.</p>
+    <p><b>היברידי</b> משלב את שני הדירוגים (Reciprocal Rank Fusion). <b>סמנטי</b> משתמש במודל multilingual‑e5‑small שרץ בדפדפן; בטעינה הראשונה הוא מוריד כ־118MB, ואחר כך נשמר במטמון. <b>מילות מפתח</b> הוא BM25 עם טיפול בתחיליות בעברית (ו, ה, ב, ל, מ, ש, כ).</p>
+    <p>זהו שלב האחזור. ניסוח תשובה אוטומטית מתוך הקטעים, וגרף ידע ב־Neo4j (GraphRAG), יתווספו בהמשך.</p>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

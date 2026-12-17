@@ -1,0 +1,37 @@
+:root{--ink:#0f172a;--mute:#475569;--line:#e2e8f0;--bg:#f8fafc;--card:#fff;--acc:#1d4ed8;--hl:#fef08a}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.6 system-ui,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg)}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+.top{background:linear-gradient(135deg,#1e293b,#312e81);color:#fff;padding:22px 0 18px}
+.kick{margin:0;font-size:13px;opacity:.8;letter-spacing:.04em}
+.top h1{margin:4px 0 6px;font-size:26px}
+.sub{margin:0;opacity:.85;font-size:14px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.search{display:flex;gap:8px;margin:18px 0 10px}
+.search input{flex:1;font:inherit;padding:11px 14px;border:1px solid #cbd5e1;border-radius:12px;background:#fff}
+.search input:focus{outline:2px solid var(--acc);outline-offset:1px}
+.search button,.more{font:inherit;padding:10px 20px;border:0;border-radius:12px;background:var(--acc);color:#fff;cursor:pointer}
+.opts{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;font-size:14px}
+.modes{display:flex;gap:4px;border:1px solid var(--line);border-radius:12px;padding:3px;margin:0;background:#fff}
+.modes label{padding:4px 12px;border-radius:9px;cursor:pointer}
+.modes label:has(input:checked){background:var(--acc);color:#fff}
+.modes input{position:absolute;opacity:0}
+.modes label:has(input:focus-visible){outline:2px solid var(--acc)}
+select{font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--line);border-radius:10px;background:#fff;max-width:330px}
+.model{color:var(--mute);font-size:13px}
+.status{color:var(--mute);font-size:14px;min-height:1.4em;margin:12px 0 4px}
+.res{list-style:none;padding:0;margin:0}
+.res li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}
+.res .src{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;font-size:14px;margin-bottom:6px}
+.res .src b{font-size:15px}
+.res .pg,.res .grp{color:var(--mute)}
+.res .why{margin-inline-start:auto;font-size:12px;color:var(--mute)}
+.res p{margin:0;font-size:15px;line-height:1.75}
+.res mark{background:var(--hl);padding:0 1px;border-radius:3px}
+.res a{color:var(--acc)}
+.res .en{direction:ltr;text-align:left}
+.more{display:block;margin:8px auto 24px;background:#334155}
+.about{border-top:1px solid var(--line);margin-top:28px;padding:6px 0 30px;font-size:14px;color:var(--mute)}
+.about h2{font-size:16px;color:var(--ink)}
+@media (max-width:600px){.top h1{font-size:21px}.search{flex-direction:column}}
+.more[hidden]{display:none}
