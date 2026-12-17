@@ -1,0 +1,402 @@
+{
+  "unit": "2026-Emergency-103-Hospitals",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": "2026",
+    "audit_period": "01.2024–09.2024 (השלמות 06.2025)",
+    "summary_he": "הביקורת בחנה את מיגון בתי החולים הכלליים וההמשכיים (גריאטריים, פסיכיאטריים ושיקומיים) ואת מוכנות מערכת הבריאות לחירום. נמצאו פערי מיגון נרחבים באתרים חיוניים ובמיטות אשפוז, היעדר תוכנית לאומית מתוקצבת לסגירתם ופערים בהכנת בתי החולים למעבר לחירום, בפיקוח ובבנייה חדשה.",
+    "domains": ["HEALTH", "CIVIL_PROTECTION", "EMERGENCY_MANAGEMENT", "INFRASTRUCTURE"],
+    "audited_orgs": ["ORG-MOH", "ORG-HFC", "ORG-MOF"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "ב-27 בתי החולים הכלליים שנבדקו 56% ממיטות האשפוז הכלליות, 61% ממכשירי הדימות, 41% מחדרי הניתוח, 50% מחדרי הצנתורים ו-43% ממיטות הטיפול הנמרץ אינם מוגנים; חלק נוסף ממוקם באתרים ברמת \"הכי מוגן שיש\" שאינה תקנית.",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "CRITICAL",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOH", "ORG-HFC"],
+      "places": [],
+      "population_groups": ["GENERAL", "MEDICAL_DEPENDENT"],
+      "domains": ["HEALTH", "CIVIL_PROTECTION"],
+      "figures": [
+        {"value": 56, "unit": "PERCENT", "measure_he": "ממיטות האשפוז הכלליות אינן מוגנות", "as_of": "2024"},
+        {"value": 41, "unit": "PERCENT", "measure_he": "מחדרי הניתוח אינם מוגנים", "as_of": "2024"},
+        {"value": 43, "unit": "PERCENT", "measure_he": "ממיטות הטיפול הנמרץ אינן מוגנות", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "קיימים פערי מיגון משמעותיים במתחמי בתי החולים שבהם מתבצעות פעילויות חיוניות"
+    },
+    {
+      "key": "F2",
+      "statement_he": "בבתי החולים הקרובים לגבול 67% ממכשירי הדימות, 48% ממיטות האשפוז, 75% ממיטות הטיפול הנמרץ ו-77% מחדרי הניתוח אינם מוגנים (OCR לא ודאי בחלק מהמספרים); בעת הסלמה נאלצים בתי החולים לצמצם פעילות אשפוז ואלקטיבית.",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "CRITICAL",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOH", "ORG-HFC"],
+      "places": ["קו העימות בדרום", "קו העימות בצפון"],
+      "population_groups": ["RESIDENTS_SOUTH", "RESIDENTS_NORTH", "MEDICAL_DEPENDENT"],
+      "domains": ["HEALTH", "CIVIL_PROTECTION"],
+      "figures": [
+        {"value": 48, "unit": "PERCENT", "measure_he": "ממיטות האשפוז הכלליות בבתי החולים הקרובים לגבול אינן מוגנות (OCR לא ודאי)", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "בבתי החולים הקרובים לגבול קיימים פערי מיגון באתרים לפעילויות חיוניות"
+    },
+    {
+      "key": "F3",
+      "statement_he": "גם במרכזי-העל (מרכזי טראומה) קיימים פערי מיגון - בין 27% ל-56% ממיטות טיפול נמרץ, חדרי צנתורים ומכשירי דימות אינם מוגנים; עולה חשש ליכולתם לטפל בפצועים רבים במלחמה ממושכת.",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOH"],
+      "places": [],
+      "population_groups": ["WOUNDED", "GENERAL"],
+      "domains": ["HEALTH", "CIVIL_PROTECTION"],
+      "figures": [
+        {"value": 56, "unit": "PERCENT", "measure_he": "מחדרי הצנתורים והאנגיוגרפיה במרכזי-העל הקרובים לגבול אינם מוגנים", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "במרכזי-העל הקרובים לגבול קיימים פערי מיגון במתחמים שבהם מתבצעות פעילויות חיוניות"
+    },
+    {
+      "key": "F4",
+      "statement_he": "בבתי החולים ההמשכיים (גריאטריים, פסיכיאטריים ושיקומיים), שבהם אוכלוסייה פגיעה, פחות משליש מהמיטות מוגנות; במחוז דן רק 7% מוגנות. תפוסות בבתי חולים גריאטריים כמעט מלאות וניתן להפחיתן רק בכ-20%.",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "CRITICAL",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOH", "ORG-HFC"],
+      "places": ["מחוז דן", "מחוז דרום"],
+      "population_groups": ["ELDERLY", "DISABILITY", "MEDICAL_DEPENDENT"],
+      "domains": ["HEALTH", "CIVIL_PROTECTION"],
+      "figures": [
+        {"value": 29, "unit": "PERCENT", "measure_he": "מהמיטות בבתי החולים ההמשכיים במחוז דרום מוגנות", "as_of": "2024"},
+        {"value": 7, "unit": "PERCENT", "measure_he": "מהמיטות המוגנות בבתי חולים המשכיים במחוז דן", "as_of": "2024"},
+        {"value": 20, "unit": "PERCENT", "measure_he": "יכולת הפחתת תפוסות ממוצעת בבתי חולים גריאטריים", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "רק פחות משליש מהמיטות בבתי החולים ההמשכיים מוגנות (29%)"
+    },
+    {
+      "key": "F5",
+      "statement_he": "בבית החולים הפסיכיאטרי ט\"ז כ-700 מטופלים אושפזו בחללים פתוחים משותפים בצפיפות, והמבנה המוגן היחיד מכיל רק כשני שלישים מהמאושפזים ומיועד להריסה; בבית חולים גריאטרי מאושפזים הונחו לשכב על הרצפה בעת אזעקה.",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOH", "ORG-HFC"],
+      "places": [],
+      "population_groups": ["DISABILITY", "MEDICAL_DEPENDENT", "ELDERLY"],
+      "domains": ["HEALTH", "MENTAL_HEALTH", "CIVIL_PROTECTION"],
+      "figures": [{"value": 700, "unit": "PERSONS", "measure_he": "מטופלים שאושפזו בחללים פתוחים משותפים בבית החולים ט\"ז (OCR לא ודאי)", "as_of": "2023-10"}],
+      "repeat_of": null,
+      "page": 11,
+      "quote": "אין בבית החולים פתרון מיגון חלופי לכל המאושפזים ולצוותים המטפלים"
+    },
+    {
+      "key": "F6",
+      "statement_he": "הטיפול הממשלתי במיגון בתי חולים אינו מבוסס על תוכנית ארוכת טווח מתוקצבת; אומדן סגירת הפערים 4.8 מיליארד ש\"ח, אך תוקצבו רק הטווחים הקצר והבינוני ואילו כ-4.3 מיליארד לטווח הארוך לא תוקצבו.",
+      "finding_type": "GAP_BUDGET_SOURCE_MISSING",
+      "severity": "CRITICAL",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOH", "ORG-MOF", "ORG-GOV"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["HEALTH", "ECONOMY_BUDGET", "CIVIL_PROTECTION"],
+      "figures": [
+        {"value": 4800000000, "unit": "NIS", "measure_he": "אומדן עלות סגירת פערי המיגון בבתי החולים", "as_of": "2023-12"},
+        {"value": 4300000000, "unit": "NIS", "measure_he": "עלות לטווח הארוך שלא תוקצבה (OCR לא ודאי)", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 11,
+      "quote": "לא מבוסס על תוכנית ארוכת טווח המתכללת את כלל צורכי המיגון בבתי החולים"
+    },
+    {
+      "key": "F7",
+      "statement_he": "משרד הבריאות לא הסדיר את שילוב בתי החולים הפרטיים (253 מיטות מוגנות, חדרי ניתוח ודימות מוגנים) במערך הלאומי בחירום.",
+      "finding_type": "MISSING_CAPABILITY_OR_REQUIREMENT",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOH"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["HEALTH", "EMERGENCY_MANAGEMENT"],
+      "figures": [{"value": 253, "unit": "BEDS", "measure_he": "מיטות אשפוז מוגנות בבתי חולים פרטיים (OCR לא ודאי)", "as_of": "2025"}],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "משרד הבריאות עדיין לא הסדיר את מודל שילוב בתי החולים הפרטיים"
+    },
+    {
+      "key": "F8",
+      "statement_he": "6 מתוך 23 בתי חולים לא הכינו נהלים מפורטים להעברה למתחמים מוגנים, 13 לא קבעו זמן תקן לפריסת מיטות בחירום, ו-4 קבעו זמני תקן חלקיים בלבד.",
+      "finding_type": "GAP_PLAN_OUTDATED",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-MOH"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["HEALTH", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 13, "unit": "COUNT", "measure_he": "בתי חולים (מתוך 23) ללא זמן תקן לפריסת מיטות בחירום", "as_of": "2024"},
+        {"value": 6, "unit": "COUNT", "measure_he": "בתי חולים (מתוך 23) ללא נהלים מפורטים (OCR לא ודאי)", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 12,
+      "quote": "לא קבעו זמן תקן לכל הליך פריסת המיטות בעיתות חירום"
+    },
+    {
+      "key": "F9",
+      "statement_he": "האגף לשעת חירום אינו מנהל מסד נתונים על נהלים ופק\"לים למעבר לחירום, ואינו מתכלל ליקויים מבקרות ותרגילים ואינו עוקב אחר תיקונם.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "MEDIUM",
+      "layer": 9,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOH"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["HEALTH", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 12,
+      "quote": "האגף אינו מנהל מסד נתונים המתכלל את הליקויים שעלו בבקרות ובתרגילים"
+    },
+    {
+      "key": "F10",
+      "statement_he": "בשלושת החודשים הראשונים למלחמה פחתה תפוסת האשפוז (עד כ-20% בצפון ובדרום) ושירותים אמבולטוריים בבתי החולים הקרובים לגבול ירדו חדות (72% בבית חולים ד' באוקטובר 2023), מה שפגע ברצף הטיפולי ודחה טיפולים.",
+      "finding_type": "GAP_SERVICE_CONTINUITY",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOH"],
+      "places": ["קו העימות בדרום", "קו העימות בצפון"],
+      "population_groups": ["RESIDENTS_SOUTH", "RESIDENTS_NORTH", "MEDICAL_DEPENDENT"],
+      "domains": ["HEALTH"],
+      "figures": [{"value": 72, "unit": "PERCENT", "measure_he": "ירידה בביקורים האמבולטוריים בבית חולים ד' באוקטובר 2023 (OCR לא ודאי)", "as_of": "2023-10"}],
+      "repeat_of": null,
+      "page": 12,
+      "quote": "נרשמו שיעורי ירידה גדולים במספר הביקורים במערך האמבולטורי בבתי החולים הקרובים לגבול"
+    },
+    {
+      "key": "F11",
+      "statement_he": "ועדת הפרויקטים של משרד הבריאות אינה דנה כלל בפרויקטי בנייה ב-11 בתי החולים הממשלתיים, ולכן לא פיקחה על בנייה ללא מיגון כנדרש.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOH"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["HEALTH", "INFRASTRUCTURE"],
+      "figures": [{"value": 11, "unit": "COUNT", "measure_he": "בתי חולים ממשלתיים שפרויקטי הבנייה בהם אינם נדונים בוועדה (OCR לא ודאי)", "as_of": "2024"}],
+      "repeat_of": null,
+      "page": 13,
+      "quote": "בפועל נמצא כי היא אינה דנה כלל בפרויקטים הנבנים"
+    },
+    {
+      "key": "F12",
+      "statement_he": "בית החולים ה' בנה שלושה חדרי ניתוח ללא המיגון הנדרש בתקנות הג\"א, בפטור מהיתר מכוח צו הקורונה וללא בקשת אישור מפקע\"ר; משרד הבריאות נודע על כך רק בדיעבד.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": null,
+      "orgs": ["ORG-MOH", "ORG-HFC"],
+      "places": [],
+      "population_groups": ["MEDICAL_DEPENDENT"],
+      "domains": ["HEALTH", "CIVIL_PROTECTION"],
+      "figures": [{"value": 3, "unit": "COUNT", "measure_he": "חדרי ניתוח שנבנו ללא מיגון בבית חולים ה'", "as_of": null}],
+      "repeat_of": null,
+      "page": 14,
+      "quote": "בית החולים ה' בנה שלושה חדרי ניתוח בתוך מבנה קיים ללא המיגון הנדרש"
+    },
+    {
+      "key": "F13",
+      "statement_he": "משרד הבריאות ופקע\"ר לא בחנו את הסיכון בבניית מבני אשפוז עם קירות מסך מזכוכית בעשור האחרון; פגיעת הטיל בבית החולים סורוקה ביוני 2025 המחישה את הסיכון, והפינוי מבעוד מועד הציל חיים.",
+      "finding_type": "GAP_SCENARIO_NOT_COVERED",
+      "severity": "MEDIUM",
+      "layer": 7,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOH", "ORG-HFC"],
+      "places": ["באר שבע"],
+      "population_groups": ["MEDICAL_DEPENDENT"],
+      "domains": ["HEALTH", "CIVIL_PROTECTION"],
+      "figures": [],
+      "repeat_of": "דוח מבקר המדינה 2019 על מוכנות כוחות פיקוד העורף לחילוץ והצלה",
+      "page": 14,
+      "quote": "משרד הבריאות ופקע\"ר לא בחנו את הסיכונים הנובעים מבנייה ייחודית כזו"
+    },
+    {
+      "key": "F14",
+      "statement_he": "בביקורת הודגם שהפערים פוגעים ברציפות התפקודית: מחלקות מועברות או מושבתות לפרקי זמן ממושכים, צוותים ומטופלים נותרים באתרים לא מוגנים, וצפיפות במתחמים מוגנים מעלה סיכון לזיהומים.",
+      "finding_type": "GAP_SERVICE_CONTINUITY",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOH"],
+      "places": [],
+      "population_groups": ["MEDICAL_DEPENDENT", "GENERAL"],
+      "domains": ["HEALTH", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 13,
+      "quote": "הפערים הגדולים בין הרצוי למצוי בתחום המיגון בבתי החולים הכלליים ובאשפוז ההמשכי"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "לגבש תוכנית ארוכת טווח, רב-שנתית, לסגירת פערי המיגון בבתי החולים (היקף מעל 4 מיליארד ש\"ח) עם סדרי עדיפויות, כחלק מהחלטת ממשלה ייעודית עם תקצוב.",
+      "directed_to": ["ORG-MOH", "ORG-MOF", "ORG-GOV"],
+      "addresses": ["F1", "F2", "F3", "F4", "F6"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 16,
+      "quote": "על משרד הבריאות בתיאום עם משרד האוצר ובתי החולים לגבש תוכנית ארוכת טווח"
+    },
+    {
+      "key": "R2",
+      "action_he": "לעדכן את דרישות התוכן של תוכניות פריסת המיטות בחירום כולל זמני תקן, בתי חולים שטרם כתבו נהלים יכינו תוכניות מפורטות, ולבחון הפקת לקחים ולעדכן תוכנית תרגילים שנתית.",
+      "directed_to": ["ORG-MOH", "ORG-HFC"],
+      "addresses": ["F8", "F9", "F14"],
+      "intervention_type": ["PREVENT", "DETECT"],
+      "urgency": "HIGH",
+      "page": 15,
+      "quote": "יעדכן את הדרישות בדבר קביעת זמני תקן לשלבי העברת החולים"
+    },
+    {
+      "key": "R3",
+      "action_he": "להבטיח שחלופת המיגון, בדגש על מתחמים תת-קרקעיים דו-שימושיים, ראויה, ולהוסיף לתקנות הג\"א התייחסות מפורשת למתחמים תת-קרקעיים מוגנים.",
+      "directed_to": ["ORG-MOH", "ORG-HFC"],
+      "addresses": ["F1", "F14"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 15,
+      "quote": "להוסיף לתקנות הג\"א התייחסות מפורשת למתחמים תת-קרקעיים מוגנים"
+    },
+    {
+      "key": "R4",
+      "action_he": "לבחון קביעת תבחינים לאישור בנייה של קירות מסך מזכוכית בבתי חולים.",
+      "directed_to": ["ORG-MOH", "ORG-HFC"],
+      "addresses": ["F13"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 15,
+      "quote": "לבחון אם יש צורך לקבוע תבחינים לאישור בנייה של קירות מסך מזכוכית בבתי חולים"
+    },
+    {
+      "key": "R5",
+      "action_he": "לבחון הרחבת המיגון באתרי טיפול אמבולטורי או הרחבת האתרים המאפשרים טיפול אמבולטורי בחירום.",
+      "directed_to": ["ORG-MOH", "ORG-HFC"],
+      "addresses": ["F10"],
+      "intervention_type": ["SUBSTITUTE", "BACKUP"],
+      "urgency": "MEDIUM",
+      "page": 15,
+      "quote": "יבחנו אפשרות של הרחבת המיגון באתרי טיפול אמבולטורי"
+    },
+    {
+      "key": "R6",
+      "action_he": "בית החולים ה' ומשרד הבריאות יגבשו עם פקע\"ר מענה מיגוני לחדרי הניתוח ויושלמו עד סוף 2028; לבחון אם בוצעה בנייה ללא מיגון בבתי חולים נוספים ולגבש פיקוח על פרויקטים בבתי חולים ממשלתיים.",
+      "directed_to": ["ORG-MOH", "ORG-HFC"],
+      "addresses": ["F11", "F12"],
+      "intervention_type": ["DETECT", "PREVENT"],
+      "urgency": "HIGH",
+      "page": 16,
+      "quote": "להשלים את החסרים במיגון עד לסוף שנת 2028 כפי שסיכם עם פקע\"ר"
+    },
+    {
+      "key": "R7",
+      "action_he": "לקיים הליך סדור ומשותף של הפקת לקחים בנושאי מיגון בתי חולים בין משרד הבריאות, פקע\"ר, בתי החולים ומשרד האוצר, לשם המשך פעילות בחירום מתמשכת.",
+      "directed_to": ["ORG-MOH", "ORG-HFC", "ORG-MOF"],
+      "addresses": ["F14"],
+      "intervention_type": ["RECOVER"],
+      "urgency": "MEDIUM",
+      "page": 16,
+      "quote": "יקיימו הליך סדור ומשותף של הפקת לקחים בנושאי מיגון בתי החולים"
+    },
+    {
+      "key": "R8",
+      "action_he": "להסדיר את מודל שילוב בתי החולים הפרטיים במערך הלאומי בחירום.",
+      "directed_to": ["ORG-MOH"],
+      "addresses": ["F7"],
+      "intervention_type": ["BACKUP"],
+      "urgency": "MEDIUM",
+      "page": 10,
+      "quote": "במועד סיום הביקורת משרד הבריאות עדיין לא הסדיר את מודל שילוב"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "הנהלת בית החולים סורוקה החליטה בערב שלפני פגיעת הטיל לפנות מחלקה למקום מוגן יותר, והחלטה זו הצילה חיים.",
+      "orgs": ["ORG-MOH"],
+      "page": 14,
+      "quote": "לפנות מחלקה בבניין למקום מוגן יותר בבניין אחר - החלטה שהצילה חיים."
+    },
+    {
+      "statement_he": "כל בתי החולים הכינו תוכניות לפריסת מיטות בחירום, ופקע\"ר מבצע מאז 2012 סקרי מיגון המאפשרים תכנון מוקדם לתפקוד בחירום.",
+      "orgs": ["ORG-HFC", "ORG-MOH"],
+      "page": 3,
+      "quote": "על בסיס סקרים אלו מגבשים בתי החולים תוכנית פעולה מפורטת"
+    }
+  ],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "דוחות קודמים של מבקר המדינה הצביעו על חוסר במיגון בתי החולים ועל הצורך להדגיש את מיגונם בשעת מלחמה.",
+      "year": 2012,
+      "by": "ORG-SCO",
+      "acted_upon": "PARTIAL",
+      "page": 19,
+      "quote": "מבקר המדינה הצביע כבר כמה פעמים בעבר על חוסר במיגון בבתי החולים השונים."
+    },
+    {
+      "key": "W2",
+      "statement_he": "במכתב מבקר המדינה לראש הממשלה מנובמבר 2023 צוינו פערי מיגון הנדרשים לטיפול מיידי בחדרי טיפול מצילי חיים.",
+      "year": 2023,
+      "by": "ORG-SCO",
+      "acted_upon": "PARTIAL",
+      "page": 3,
+      "quote": "עלו פערי מיגון הנדרשים לטיפול באופן מידי, בדגש על חדרי טיפול מצילי חיים."
+    }
+  ],
+  "assumptions": [
+    {"key": "A1", "statement_he": "נורמות המיגון בתקנות הג\"א (2013) חלות רק על מבנים חדשים, ומיגון קיים נועד להדף ורסיסים ולא לפגיעה ישירה של טילים.", "status": "REFUTED", "criticality": "HIGH", "page": 3}
+  ],
+  "legal_bases": [
+    {"ref_he": "חוק ההתגוננות האזרחית, התשי\"א-1951", "basis_type": "PRIMARY_LAW", "year": 1951, "page": 2},
+    {"ref_he": "תקנות ההתגוננות האזרחית (מפרטים לבניית מקלטים) (תיקון), התשע\"ג-2013", "basis_type": "REGULATION", "year": 2013, "page": 3},
+    {"ref_he": "צו הקורונה - פטור מהיתר בנייה במבני בתי חולים", "basis_type": "TEMPORARY_ORDER", "year": 2020, "page": 14}
+  ],
+  "systems": [],
+  "programs": [
+    {"name_he": "תוכנית משרד הבריאות לסגירת פערי המיגון בבתי החולים", "owner": "ORG-MOH", "budget_nis": 4800000000, "page": 11}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "רציפות תפקוד מערכת האשפוז בחירום תלויה במיגון שהוכן מראש בתקציב רב-שנתי ובנהלי מעבר מתורגלים, ולא בפתרונות נקודתיים.", "from": ["F1", "F6", "F8"]},
+    {"key": "L2", "statement_he": "לקוחות פגיעים במוסדות המשכיים מצריכים תכנון מיגון ייחודי לנגישות ולמגבלות תנועה.", "from": ["F4", "F5"]}
+  ]
+}

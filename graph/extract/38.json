@@ -1,0 +1,303 @@
+{
+  "unit": "2026-Evacuation-206",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": null,
+    "audit_period": "12.2023–07.2024",
+    "summary_he": "הביקורת בחנה את הליך פינוי האוכלוסייה מיישובי גבול הצפון ואת הקשר של שמונה רשויות מפונות עם תושביהן המפונים. נמצא שלא היה נוהל מחייב לרשות המפונה, שלא הוכנה תוכנית פינוי לקריית שמונה אף שהוצגה כצורך, שהשיבוץ במתקני האירוח היה לא מתוכנן, שמידע על מיקום המפונים נאסף באיחור, ושלא היה גורם מתכלל מהשלטון המרכזי.",
+    "domains": ["EVACUATION", "LOCAL_GOVERNMENT", "EMERGENCY_MANAGEMENT", "HOUSING"],
+    "audited_orgs": ["ORG-MOIN", "ORG-NEMA", "ORG-MOD", "ORG-IDF", "ORG-HFC", "ORG-MOTOUR", "LA:קריית שמונה", "LA:מטולה", "LA:שלומי", "LA:הגליל העליון", "LA:מבואות החרמון", "LA:מטה אשר", "LA:מעלה יוסף", "LA:מרום הגליל"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "משרד הפנים לא קבע נוהל מפורט לרשות המקומית המפנה: התארגנות לפינוי, ניהול הליך הפינוי או הסיוע לצה״ל, קשר עם התושבים והודעות להם, כוח אדם ייעודי, הסעות וקשר עם הרשות הקולטת; לכן כל רשות פעלה לפי יכולתה והבנתה.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": "PHS-2",
+      "orgs": ["ORG-MOIN", "ORG-NEMA"],
+      "places": [],
+      "population_groups": ["EVACUEES", "RESIDENTS_NORTH"],
+      "domains": ["EVACUATION", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 4,
+      "quote": "משרד הפנים לא קבע נוהל ובו הוראות מפורטות בנוגע להתארגנות הרשות המקומית לפינוי תושביה"
+    },
+    {
+      "key": "F2",
+      "statement_he": "משרד הביטחון וצה״ל נמנעו מלהכין תוכנית לפינוי קריית שמונה, אף שמבקר המדינה העיר על כך כבר ב-2010 לנוכח פערי המיגון וצפי לירי רציף; תפיסת ההפעלה קבעה שלא יפונו כל תושבי העיר, ולכן העירייה לא נערכה ולא הכינה תוכנית אופרטיבית, ופינוי העיר התאפיין בהיעדר מענה לתושבים.",
+      "finding_type": "GAP_REPEAT_FINDING",
+      "severity": "CRITICAL",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": "PHS-2",
+      "orgs": ["ORG-MOD", "ORG-IDF", "ORG-NEMA", "ORG-HFC", "LA:קריית שמונה"],
+      "places": ["קריית שמונה"],
+      "population_groups": ["EVACUEES", "RESIDENTS_NORTH"],
+      "domains": ["EVACUATION", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 300, "unit": "COUNT", "measure_he": "מתקני אירוח בשיא אליהם פוזרו תושבי קריית שמונה", "as_of": "2024-03"},
+        {"value": 180, "unit": "COUNT", "measure_he": "מתקני אירוח ב-100 יישובים בשלב הראשון (OCR לא ודאי)", "as_of": "2023-10"}
+      ],
+      "repeat_of": "דוח מבקר המדינה מעקב הגנת העורף מפני טילים 2010 (OCR לא ודאי)",
+      "page": 4,
+      "quote": "משרד הביטחון וצה\"ל נמנעו מלהכין תוכנית לפינוי העיר קריית שמונה"
+    },
+    {
+      "key": "F3",
+      "statement_he": "הפינוי בפועל התבצע בחיפזון וסטה מהתוכניות המוקדמות: התושבים ברובם פונו לרשויות שונות מאלה שתוכננו; השיבוץ למתקני אירוח נעשה שלא לפי תוכנית מוסדרת, חלק הופנו למתקנים שלא תאמו את צורכיהם, ויעדי הקליטה לא תמיד נקבעו.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": "PHS-2",
+      "orgs": ["ORG-MOIN", "ORG-MOTOUR", "ORG-MOD", "ORG-NEMA", "ORG-IDF"],
+      "places": [],
+      "population_groups": ["EVACUEES", "RESIDENTS_NORTH"],
+      "domains": ["EVACUATION", "HOUSING"],
+      "figures": [
+        {"value": 57000, "unit": "PERSONS", "measure_he": "תושבים מפונים מיישובי גבול הצפון (OCR לא ודאי)", "as_of": "2023-10"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "השיבוץ של המפונים במתקני האירוח נעשה שלא לפי תוכנית מוסדרת"
+    },
+    {
+      "key": "F4",
+      "statement_he": "נטל ניהול הליך הפינוי הוטל רובו ככולו על כתפי הרשויות המקומיות; משרד הפנים ואחר כך משרד התיירות עסקו בעיקר בהסדרת ההתקשרויות עם מתקני האירוח, וצה״ל ורח״ל היו מעורבים חלקית.",
+      "finding_type": "MISSING_SINGLE_OWNER",
+      "severity": "HIGH",
+      "layer": 1,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-2",
+      "orgs": ["ORG-MOIN", "ORG-MOTOUR", "ORG-NEMA", "ORG-IDF"],
+      "places": [],
+      "population_groups": ["EVACUEES", "RESIDENTS_NORTH"],
+      "domains": ["EVACUATION", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "נטל ניהול הליך הפינוי הוטל רובו ככולו על כתפי הרשויות המקומיות"
+    },
+    {
+      "key": "F5",
+      "statement_he": "הודעות הפינוי הגיעו לרשויות מגורמים שונים ובמתכונת לא אחידה, ללא הנחיות אופרטיביות על יעדי הפינוי ואנשי קשר ברשויות הקולטות ובשלטון המרכזי.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "MEDIUM",
+      "layer": 4,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-2",
+      "orgs": ["ORG-MOD", "ORG-IDF", "ORG-MOIN", "ORG-MOTOUR"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "הודעות הפינוי לא כללו הנחיות אופרטיביות או מידע מגורם בשלטון המרכזי"
+    },
+    {
+      "key": "F6",
+      "statement_he": "החלטת הממשלה 975 כיסתה פינוי עד 5 ק״מ, אך בפועל לא כללה כ-15 יישובים בגליל העליון ושניים במעלה יוסף שבטווח 5-9 ק״מ, ששהו עצמאית בתרומות ובמימון המועצות; אין תוכנית תקציבית מובנית לרשויות שלא פונו אך ספגו אש רציפה.",
+      "finding_type": "GAP_RESOURCE_ALLOCATION",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "MISSING",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOD", "ORG-MOIN", "ORG-MOF", "LA:הגליל העליון", "LA:מעלה יוסף", "LA:מבואות החרמון"],
+      "places": [],
+      "population_groups": ["RESIDENTS_NORTH", "EVACUEES"],
+      "domains": ["EVACUATION", "LOCAL_GOVERNMENT", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 5700, "unit": "PERSONS", "measure_he": "תושבי הגליל העליון שהתפנו עצמאית בהמלצת ראש המועצה (OCR לא ודאי)", "as_of": "2024-06"},
+        {"value": 300, "unit": "PERSONS", "measure_he": "תושבי שני יישובים במעלה יוסף שהתפנו עצמאית", "as_of": "2024-06"}
+      ],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "היעדר תוכנית תקציבית מובנית לתמיכה ברשויות שלא פונו אך עמדו תקופה ארוכה מול איום ממשי"
+    },
+    {
+      "key": "F7",
+      "statement_he": "הרשויות התחילו לנהל מאגר מיקום מפונים בזמנים שונים: קריית שמונה ומעלה יוסף רק בנובמבר 2023, ולחלקן לא היה מידע על המפונים בקהילה עד פברואר 2024; תדירות העדכון נעה מיומי עד חודשי. היעדר מידע מרוכז פגע בקשר הרציף עם התושבים.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "HIGH",
+      "layer": 4,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-2",
+      "orgs": ["LA:קריית שמונה", "LA:מעלה יוסף", "LA:מטולה", "LA:שלומי", "LA:הגליל העליון"],
+      "places": ["קריית שמונה"],
+      "population_groups": ["EVACUEES", "RESIDENTS_NORTH"],
+      "domains": ["EVACUATION", "INFORMATION_SYSTEMS"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "עיריית קריית שמונה והמועצה האזורית מעלה יוסף החלו לנהל מידע רק בחודש נובמבר 2023"
+    },
+    {
+      "key": "F8",
+      "statement_he": "עיריית קריית שמונה התקשתה לשמור על קשר עם תושביה, בשל פיזורם בכ-300 מתקנים ברחבי הארץ והיעדר מידע; רק כחודש מתחילת הפינוי הוקם מנגנון מענה, ובתחילת המלחמה לא היה לעירייה מידע מלא על מיקום התושבים.",
+      "finding_type": "GAP_SERVICE_CONTINUITY",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-2",
+      "orgs": ["LA:קריית שמונה"],
+      "places": ["קריית שמונה"],
+      "population_groups": ["EVACUEES", "RESIDENTS_NORTH"],
+      "domains": ["EVACUATION", "LOCAL_GOVERNMENT"],
+      "figures": [
+        {"value": 10000, "unit": "PERSONS", "measure_he": "תושבי קריית שמונה שהתפנו באופן עצמאי לפני החלטת הממשלה 975 (OCR לא ודאי)", "as_of": "2023-10"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "רק לאחר כחודש מתחילת הפינוי הקימה העירייה מנגנון למתן מענה לצורכי התושבים"
+    },
+    {
+      "key": "F9",
+      "statement_he": "לא הייתה הגדרה ברורה לתפקידי הרשות המפונה, וחסר היה גורם מתכלל מטעם השלטון המרכזי שיאגם מידע ויגביר סיוע לרשויות; ככל שהפינוי התארך, רח״ל ומשרד הפנים לא הקימו מנגנון מסייע לרשויות המפונות ליצור קשר עם התושבים.",
+      "finding_type": "MISSING_SINGLE_OWNER",
+      "severity": "HIGH",
+      "layer": 1,
+      "gap_type": "MISSING",
+      "phase": "PHS-3",
+      "orgs": ["ORG-NEMA", "ORG-MOIN"],
+      "places": [],
+      "population_groups": ["EVACUEES", "RESIDENTS_NORTH"],
+      "domains": ["EVACUATION", "LOCAL_GOVERNMENT", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 11,
+      "quote": "בהיעדר גורם מתכלל שייעודו היה לדאוג לטיפול במפונים מטעם השלטון המרכזי"
+    },
+    {
+      "key": "F10",
+      "statement_he": "הגופים האמונים על הפינוי דבקו בתוכנית שנועדה לפינוי קצר למתקני קליטה ולא בחנו חלופות לפינוי ממושך; לא ננקטו צעדים לשיפור איכות חיי המפונים, שיקום הקהילות ושמירת שגרה.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": "PHS-3",
+      "orgs": ["ORG-NEMA", "ORG-MOD", "ORG-MOIN"],
+      "places": [],
+      "population_groups": ["EVACUEES", "RESIDENTS_NORTH"],
+      "domains": ["EVACUATION", "HOUSING", "REHABILITATION"],
+      "figures": [
+        {"value": 12, "unit": "MONTHS", "measure_he": "פינוי הצפון נמשך למעלה משנה באי-ודאות", "as_of": "2024-09"}
+      ],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "אשר החליטו לדבוק בתכנית פינוי שהייתה מיועדת ככלל לתקופות פינוי קצרות"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "משרד הפנים, בהתייעצות עם רח״ל, יקבע נוהל לבניית מערך הפינוי ברשות המקומית ולהפעלתו בחירום, כולל התארגנות, הודעות לתושבים, הסעות, כוח אדם ייעודי וקשר עם הרשות הקולטת, ומתואם עם תוכניות צה״ל, הרווחה והבריאות.",
+      "directed_to": ["ORG-MOIN", "ORG-NEMA"],
+      "addresses": ["F1", "F9"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 8,
+      "quote": "על משרד הפנים לפעול לקביעת נוהל לבניית מערך הפינוי ברשות המקומית ולאופן הפעלתו בשעת חירום"
+    },
+    {
+      "key": "R2",
+      "action_he": "משרד הביטחון, בשיתוף משרדי הפנים והאוצר, יגבש ויעדכן תוכניות לאומיות לפינוי לזמן ממושך, כולל תושבי ערים, יבחן את השלכותיהן על החוסן, ורח״ל תעביר אותן לאישור הממשלה כך שיחייבו את כלל המשרדים.",
+      "directed_to": ["ORG-MOD", "ORG-MOIN", "ORG-MOF", "ORG-NEMA", "ORG-GOV"],
+      "addresses": ["F2", "F3", "F10"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 8,
+      "quote": "יגבשו ויעדכנו את התכניות הלאומיות הנדרשות לפינוי לזמן ממושך, לרבות של תושבי ערים"
+    },
+    {
+      "key": "R3",
+      "action_he": "משרד הביטחון יחזיק רשימות מעודכנות של אנשי קשר בשלטון המרכזי וברשויות, ויכלול בהודעות הפינוי יעדי קליטה ואנשי קשר.",
+      "directed_to": ["ORG-MOD"],
+      "addresses": ["F5"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 8,
+      "quote": "לכלול בהודעות הפינוי מידע הנוגע לשלב של לאחר הוצאת התושבים מאזור הסכנה"
+    },
+    {
+      "key": "R4",
+      "action_he": "משרדי הפנים והאוצר יגבשו תמונת צרכים של יישובים שלא התפנו ויביאו לממשלה מערכת מענים מדורגת וממוקדת לתושבים ולרשויות אלה.",
+      "directed_to": ["ORG-MOIN", "ORG-MOF", "ORG-GOV"],
+      "addresses": ["F6"],
+      "intervention_type": ["MITIGATE"],
+      "urgency": "HIGH",
+      "page": 8,
+      "quote": "יגבשו תמונה של הצרכים הייחודיים של יישובים שלא התפנו"
+    },
+    {
+      "key": "R5",
+      "action_he": "רח״ל, משרד הפנים, הרשויות ומשרד התיירות יגבשו תוכניות פינוי עתידיות סדורות על בסיס לקחים, עם יעדי קליטה שמאפשרים שגרה וקהילתיות, הימנעות מפיזור התושבים, קריטריונים לחלוקת חדרים וחשבון יכולת הרשות הקולטת.",
+      "directed_to": ["ORG-NEMA", "ORG-MOIN", "ORG-MOTOUR", "LA:הרשויות המפונות"],
+      "addresses": ["F3", "F8", "F10"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 8,
+      "quote": "לגיבוש תוכניות פינוי עתידיות סדורות, בהתבסס על הליך הפקת לקחים ממלחמת חרבות ברזל"
+    },
+    {
+      "key": "R6",
+      "action_he": "הרשויות המפונות, בסיוע משרד הפנים, רח״ל והמערך הדיגיטלי הלאומי, יפתחו מנגנון (הודעת טקסט או טופס מקוון) לקשר עם התושבים בחירום ולקבל מהם מידע על מקום שהותם, בדגש על ילדים, קשישים ואנשים עם צרכים מיוחדים.",
+      "directed_to": ["LA:הרשויות המפונות", "ORG-MOIN", "ORG-NEMA", "ORG-DIGITAL"],
+      "addresses": ["F7", "F8"],
+      "intervention_type": ["DETECT"],
+      "urgency": "HIGH",
+      "page": 9,
+      "quote": "לפיתוח מנגנון כגון הודעה טקסט או טופס מקוון שיאפשר להן להיות בקשר עם תושביהן גם בעת חירום"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "הרשויות שנערכו בשגרה לתרחיש פינוי התאימו את התנהלותן, ניהלו את הפינוי והעניקו מענה סביר; שבע רשויות מינו רכזים בכל מתקני האירוח ושמרו על קשר ישיר עם תושביהן, ונעשה שימוש במגוון אמצעי מידע.",
+      "orgs": ["LA:מטולה", "LA:שלומי", "LA:הגליל העליון", "LA:מבואות החרמון", "LA:מטה אשר", "LA:מעלה יוסף", "LA:מרום הגליל"],
+      "page": 7,
+      "quote": "מינו רכזים ועובדים בכל מתקני האירוח שבהם שהו תושביהן המפונים"
+    }
+  ],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "בדוח מבקר המדינה ב-2010 נקבע כי יש להשלים את תכנון פינוי קריית שמונה מבעוד מועד ולהאיץ את ההיערכות והקליטה, בשל פערי המיגון וצפי לירי רציף (OCR לא ודאי בשנה).",
+      "year": 2010,
+      "by": "ORG-SCO",
+      "acted_upon": "NO",
+      "page": 4,
+      "quote": "יש לסיים את התכנון לפינוי קריית שמונה מבעוד מועד ולא להמתין לשעת הצורך"
+    }
+  ],
+  "assumptions": [
+    {
+      "statement_he": "תפיסת ההפעלה שחלה על קריית שמונה בעשור האחרון קבעה שלא יהיה פינוי של כלל תושבי העיר מחוץ לתחומה, ולכן תרחיש הייחוס של פקע״ר לא כלל פינוי כזה.",
+      "assumed_by": "ORG-IDF",
+      "proved_wrong": true,
+      "page": 6,
+      "quote": "קבעה שלא יהיה פינוי של כל התושבים בעיר על כן תרחיש הייחוס שהכין פקע\"ר"
+    }
+  ],
+  "legal_bases": [
+    {"ref_he": "החלטת ממשלה 975 מ-18.10.23 - פינוי יישובי הצפון בטווח עד 5 ק״מ מהגבול", "basis_type": "GOV_DECISION", "year": 2023, "page": 2},
+    {"ref_he": "תוכנית ״מרחק בטוח״ של צה״ל והתוכנית הלאומית", "basis_type": "PROCEDURE", "year": null, "page": 4},
+    {"ref_he": "תוכנית ״מלון אורחים״", "basis_type": "PROCEDURE", "year": null, "page": 6}
+  ],
+  "systems": [
+    {"name_he": "מאגרי נתונים של הרשויות המפונות על מיקום תושבים", "operated_by": "LA:הרשויות המפונות", "issue_he": "הוקמו באיחור ובתדירות עדכון שונה בין הרשויות, חלקן ללא מידע על מפונים בקהילה", "page": 6}
+  ],
+  "programs": [
+    {"name_he": "תוכנית ״מרחק בטוח״ - פינוי יישובי גבול הצפון", "owner": "ORG-IDF", "budget_nis": null, "page": 2},
+    {"name_he": "תוכנית ״מלון אורחים״ - קליטת מפונים במתקני אירוח", "owner": "ORG-NEMA", "budget_nis": null, "page": 6}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "פינוי ממושך דורש נוהל מחייב לרשות המפנה, גורם מתכלל מרכזי ותוכנית שמותאמת לשהות ארוכה ולא לקצרה.", "from": ["F1", "F4", "F9", "F10"]},
+    {"key": "L2", "statement_he": "ערים גדולות בקו העימות, כקריית שמונה, חייבות תוכנית פינוי אופרטיבית מראש; תרחיש הייחוס שלא כלל פינוי התגלה כשגוי.", "from": ["F2", "F8"]},
+    {"key": "L3", "statement_he": "מאגר מיקום תושבים מפונים צריך להיות מוכן ופועל מרגע הפינוי, עם עדכון תכוף.", "from": ["F7", "F8"]}
+  ]
+}

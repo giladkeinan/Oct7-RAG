@@ -1,0 +1,189 @@
+{
+  "unit": "משרד ראש הממשלה - הצעת החלטה על הקמת ועדת חקירה ממלכתית",
+  "review": {
+    "review_type": "GOV_REPORT",
+    "issuer": "ORG-PMO",
+    "published_at": "2026-12-04",
+    "audit_period": "26.8.2014–26.1.2026",
+    "summary_he": "הצעת החלטה של ראש הממשלה להקמת ועדת חקירה ממלכתית בת חמישה חברים בעניין טבח 7 באוקטובר והמלחמה, עם מנדט הכולל היערכות, תפקוד, פינוי ושיקום ויישום המלצות קודמות, ועם הקצאת תקנים ותקציב.",
+    "domains": [
+      "GOVERNANCE",
+      "EMERGENCY_MANAGEMENT",
+      "EVACUATION",
+      "RECOVERY"
+    ],
+    "audited_orgs": []
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "ההצעה קובעת שמנדט הוועדה כולל את תפקוד הדרגים המדיניים והצבאיים והרשויות בטבח ובמלחמה, לרבות בנושא פינוי ושיקום התושבים והיישובים.",
+      "finding_type": "OTHER",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": null,
+      "phase": null,
+      "orgs": [
+        "ORG-GOV",
+        "ORG-IDF"
+      ],
+      "places": [],
+      "population_groups": [
+        "EVACUEES"
+      ],
+      "domains": [
+        "EVACUATION",
+        "RECOVERY",
+        "GOVERNANCE"
+      ],
+      "figures": [],
+      "repeat_of": null,
+      "page": 1,
+      "quote": "לרבות בנושא פינוי ושיקום התושבים והיישובים בעקבות המלחמה"
+    },
+    {
+      "key": "F2",
+      "statement_he": "המנדט כולל בחינת הפיקוח הפרלמנטרי של הכנסת על פעולות הממשלה והמערכות הצבאיות-ביטחוניות, כחלק מבדיקת ההיערכות והמוכנות.",
+      "finding_type": "OTHER",
+      "severity": "LOW",
+      "layer": 9,
+      "gap_type": null,
+      "phase": "PHS-0",
+      "orgs": [
+        "ORG-GOV",
+        "ORG-IDF"
+      ],
+      "places": [],
+      "population_groups": [
+        "GENERAL"
+      ],
+      "domains": [
+        "GOVERNANCE"
+      ],
+      "figures": [],
+      "repeat_of": null,
+      "page": 1,
+      "quote": "הוועדה תבחן גם את הפיקוח הפרלמנטרי של הכנסת אחר פעולות הממשלה והמערכות"
+    },
+    {
+      "key": "F3",
+      "statement_he": "ההצעה מכירה בכך שהזמן שחלף מאז 7 באוקטובר והעיכוב בהקמת ועדת חקירה מקשים על בירור אפקטיבי.",
+      "finding_type": "OTHER",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": null,
+      "phase": null,
+      "orgs": [
+        "ORG-GOV",
+        "ORG-PMO"
+      ],
+      "places": [],
+      "population_groups": [
+        "GENERAL"
+      ],
+      "domains": [
+        "GOVERNANCE"
+      ],
+      "figures": [],
+      "repeat_of": null,
+      "page": 4,
+      "quote": "הצורך באיזון זה מתחדד לנוכח הזמן שחלף מאז מתקפת 7 באוקטובר 2023 והעיכוב בהקמת"
+    },
+    {
+      "key": "F4",
+      "statement_he": "במתקפה נרצחו יותר מ-1,200 בני אדם, אלפים נפצעו ו-251 בני אדם נחטפו לרצועת עזה.",
+      "finding_type": "OTHER",
+      "severity": "CRITICAL",
+      "layer": 7,
+      "gap_type": null,
+      "phase": "PHS-1",
+      "orgs": [],
+      "places": [
+        "עוטף עזה",
+        "יער רעים"
+      ],
+      "population_groups": [
+        "GENERAL",
+        "HOSTAGES"
+      ],
+      "domains": [
+        "EMERGENCY_MANAGEMENT"
+      ],
+      "figures": [
+        {
+          "value": 1200,
+          "unit": "PERSONS",
+          "measure_he": "נרצחו במתקפה (יותר מ-)",
+          "as_of": "2023-10-07"
+        },
+        {
+          "value": 251,
+          "unit": "PERSONS",
+          "measure_he": "נחטפו לרצועת עזה",
+          "as_of": "2023-10-07"
+        }
+      ],
+      "repeat_of": null,
+      "page": 3,
+      "quote": "במתקפה נרצחו יותר מ-1,200 בני אדם, אלפים נפצעו ו-251 בני"
+    },
+    {
+      "key": "F5",
+      "statement_he": "מ-7 באוקטובר 2023 עד 4 באוקטובר 2026 נוספו למניין חללי מערכות ישראל 1,318 נופלים.",
+      "finding_type": "OTHER",
+      "severity": "HIGH",
+      "layer": 7,
+      "gap_type": null,
+      "phase": null,
+      "orgs": [
+        "ORG-MOD"
+      ],
+      "places": [],
+      "population_groups": [
+        "GENERAL"
+      ],
+      "domains": [
+        "EMERGENCY_MANAGEMENT"
+      ],
+      "figures": [
+        {
+          "value": 1318,
+          "unit": "PERSONS",
+          "measure_he": "חללי מערכות ישראל שנוספו למניין 7.10.23 עד 4.10.26",
+          "as_of": "2026-10-04"
+        }
+      ],
+      "repeat_of": null,
+      "page": 3,
+      "quote": "למניין חללי מערכות ישראל 1,318 נופלים. בכלל זה נמנים חללי צהייל, משטרת ישראל, שירות הביטחון"
+    }
+  ],
+  "recommendations": [],
+  "positive_aspects": [],
+  "prior_warnings": [],
+  "assumptions": [],
+  "legal_bases": [
+    {
+      "ref_he": "חוק ועדות חקירה, התשכ\"ט-1968, סעיפים 1, 2, 3, 23",
+      "basis_type": "PRIMARY_LAW",
+      "year": 1968,
+      "page": 1
+    },
+    {
+      "ref_he": "חוק יסודות התקציב, התשמ\"ה-1985, סעיף 40א",
+      "basis_type": "PRIMARY_LAW",
+      "year": 1985,
+      "page": 2
+    }
+  ],
+  "systems": [],
+  "programs": [
+    {
+      "name_he": "ועדת חקירה ממלכתית בעניין טבח 7 באוקטובר והמלחמה (25 תקנים; 35 מיליון ש\"ח ב-2027 ו-20 מיליון ש\"ח בשנה ב-2028 עד 2030)",
+      "owner": "ORG-PMO",
+      "budget_nis": 95000000,
+      "page": 2
+    }
+  ],
+  "lessons": []
+}

@@ -1,0 +1,444 @@
+{
+  "unit": "2025-Shilton-101-Special",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": "2025",
+    "audit_period": "01.2024–09.2024",
+    "summary_he": "הדוח בדק את טיפול חמש רשויות מקומיות שלא פונו (באר שבע, בת ים, נהריה, ראשון לציון, חצור הגלילית) באנשים עם מוגבלות ובאזרחים ותיקים בחירום, וכולל שיתוף ציבור ב-111 רשויות. נמצאו היעדר מאגר מידע מקיף, תקנות חירום שלא הותקנו, פערי מיגון, תומכים קהילתיים שהופעלו באיחור וחוסר ערכות חירום.",
+    "domains": ["LOCAL_GOVERNMENT", "WELFARE", "EMERGENCY_MANAGEMENT", "CIVIL_PROTECTION"],
+    "audited_orgs": ["LA:באר שבע", "LA:בת ים", "LA:נהרייה", "LA:ראשון לציון", "LA:חצור הגלילית", "ORG-MOW", "ORG-MOD", "ORG-MOH", "ORG-MOIN"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "בשיתוף הציבור ב-111 רשויות רוב המשיבים (70%) ציינו שלא קיבלו מענה מהרשות המקומית על צורכיהם במלחמה, ויותר ממחצית לא ראו ברשות כתובת לסיוע.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-MOIN", "ORG-MOW"],
+      "places": [],
+      "population_groups": ["DISABILITY", "ELDERLY"],
+      "domains": ["LOCAL_GOVERNMENT", "WELFARE"],
+      "figures": [
+        {"value": 70, "unit": "PERCENT", "measure_he": "משתתפים שלא קיבלו מענה מהרשות המקומית (מדגם לא מייצג)", "as_of": "2024-11"},
+        {"value": 52, "unit": "PERCENT", "measure_he": "משתתפים שלא ראו ברשות המקומית כתובת לסיוע", "as_of": "2024-11"}
+      ],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "רוב המשיבים (70%) ציינו שלא קיבלו מענה מהרשות המקומית על צורכיהם"
+    },
+    {
+      "key": "F2",
+      "statement_he": "משרד הביטחון לא התקין יותר מ-6 שנים אחרי המועד בחוק את תקנות צרכים קיומיים וחיוניים לאנשים עם מוגבלות בחירום, ולכן אין הנחיות מחייבות לרשויות להנגשת שירותים חיוניים.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOD"],
+      "places": [],
+      "population_groups": ["DISABILITY"],
+      "domains": ["WELFARE", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 6, "unit": "YEARS", "measure_he": "שנות איחור בהתקנת תקנות צרכים חיוניים (מועד בחוק מאי 2018)", "as_of": "2024-09"}
+      ],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "משרד הביטחון טרם התקין את התקנות"
+    },
+    {
+      "key": "F3",
+      "statement_he": "תקנות מאגר מידע לסיוע לאנשים עם מוגבלות בחירום אושרו רק באוגוסט 2024 (תחולה דצמבר 2024), והתשתית המשפטית למאגר מידע על אזרחים ותיקים טרם גובשה.",
+      "finding_type": "MISSING_POPULATION_REGISTRY",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOD", "ORG-MOW"],
+      "places": [],
+      "population_groups": ["DISABILITY", "ELDERLY"],
+      "domains": ["WELFARE", "EMERGENCY_MANAGEMENT", "INFORMATION_SYSTEMS"],
+      "figures": [
+        {"value": 1.1, "unit": "COUNT", "measure_he": "מיליון אנשים עם מוגבלות בישראל (כ-11.5%)", "as_of": "2022"},
+        {"value": 1.2, "unit": "COUNT", "measure_he": "מיליון אזרחים ותיקים בני 65 ומעלה (כ-12.5%)", "as_of": "2022"}
+      ],
+      "repeat_of": "דוח מבקר המדינה (הערה משנת 2021)",
+      "page": 6,
+      "quote": "טרם גובשה התשתית המשפטית להקמת מאגר מידע על"
+    },
+    {
+      "key": "F4",
+      "statement_he": "ערב המלחמה לא היה למשרד הרווחה מאגר מקיף ושלם של האוכלוסייה שעשויה להזדקק לסיוע בחירום, ואף רשות מהחמש לא החזיקה מאגר מקיף ועדכני; הרשויות השתמשו במקורות שונים ללא אחידות.",
+      "finding_type": "GAP_REGISTRY_FRAGMENTED",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-MOW", "LA:באר שבע", "LA:בת ים", "LA:נהרייה", "LA:ראשון לציון", "LA:חצור הגלילית"],
+      "places": ["באר שבע", "בת ים", "נהרייה", "ראשון לציון", "חצור הגלילית"],
+      "population_groups": ["DISABILITY", "ELDERLY"],
+      "domains": ["LOCAL_GOVERNMENT", "WELFARE"],
+      "figures": [],
+      "repeat_of": "דוח מבקר המדינה 2021 על התנהלות הרשויות בקורונה",
+      "page": 6,
+      "quote": "ערב המלחמה שום רשות מהרשויות המקומיות שנבדקו"
+    },
+    {
+      "key": "F5",
+      "statement_he": "קיימים פערים גדולים בין מאגר הכספת הנצורה לבין מטופלי המש\"ח (למשל פי 9 בבת ים), וכך נאלצו המש\"חים להשקיע זמן יקר באיתור האוכלוסיות במהלך המלחמה.",
+      "finding_type": "GAP_REGISTRY_FRAGMENTED",
+      "severity": "MEDIUM",
+      "layer": 4,
+      "gap_type": "CONTRADICTORY",
+      "phase": null,
+      "orgs": ["ORG-MOW", "LA:בת ים", "LA:באר שבע", "LA:ראשון לציון", "LA:חצור הגלילית"],
+      "places": ["בת ים", "באר שבע", "ראשון לציון", "חצור הגלילית"],
+      "population_groups": ["DISABILITY", "ELDERLY"],
+      "domains": ["LOCAL_GOVERNMENT", "WELFARE"],
+      "figures": [
+        {"value": 9, "unit": "COUNT", "measure_he": "פי כמה גדול הפער בבת ים במהלך המלחמה", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "נאלצו המש\"חים ברשויות המקומיות שנבדקו"
+    },
+    {
+      "key": "F6",
+      "statement_he": "התומכים הקהילתיים הוקצו בתחילת המלחמה רק ל-46 רשויות, והורחבו ל-72 רשויות באפריל 2024 לפי הסכמים עם הג'וינט (בנהריה רק מ-24.9.24); משרד הרווחה לא הכשיר אותם בשגרה.",
+      "finding_type": "GAP_WORKFORCE",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOW", "ORG-JDC"],
+      "places": ["נהרייה", "יישובי קו העימות בצפון", "עוטף עזה"],
+      "population_groups": ["DISABILITY", "ELDERLY"],
+      "domains": ["WELFARE", "LOCAL_GOVERNMENT"],
+      "figures": [
+        {"value": 46, "unit": "COUNT", "measure_he": "רשויות שקיבלו משרות תומכים קהילתיים בתחילת המלחמה", "as_of": "2023-10"},
+        {"value": 72, "unit": "COUNT", "measure_he": "רשויות לאחר ההרחבה באפריל 2024 (OCR לא ודאי)", "as_of": "2024-04"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "משרד הרווחה לא נערך בעיתות שגרה להכשרת תומכים קהילתיים"
+    },
+    {
+      "key": "F7",
+      "statement_he": "בראשון לציון ובחצור הגלילית לא היה רובד אוכלוסיות מיוחדות במערכת ה-GIS כנדרש בתורת ההפעלה של משרד הרווחה.",
+      "finding_type": "MISSING_CAPABILITY_OR_REQUIREMENT",
+      "severity": "LOW",
+      "layer": 3,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["LA:ראשון לציון", "LA:חצור הגלילית"],
+      "places": ["ראשון לציון", "חצור הגלילית"],
+      "population_groups": ["DISABILITY", "ELDERLY"],
+      "domains": ["LOCAL_GOVERNMENT", "INFORMATION_SYSTEMS"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "לא היה רובד של אוכלוסיות"
+    },
+    {
+      "key": "F8",
+      "statement_he": "לנהריה ולחצור הגלילית לא היו נהלים לסיוע לאוכלוסיות מיוחדות בחירום, ובבאר שבע ובבת ים הנהלים כיסו רק מטופלי המש\"ח ולא אוכלוסיות שאינן מוכרות.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["LA:נהרייה", "LA:חצור הגלילית", "LA:באר שבע", "LA:בת ים"],
+      "places": ["נהרייה", "חצור הגלילית", "באר שבע", "בת ים"],
+      "population_groups": ["DISABILITY", "ELDERLY"],
+      "domains": ["LOCAL_GOVERNMENT", "WELFARE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "לא היו נהלים בנושא הסיוע לאוכלוסיות המיוחדות בשעת חירום"
+    },
+    {
+      "key": "F9",
+      "statement_he": "באר שבע ובת ים לא מיפו פערי מיגון בקרב האוכלוסיות המיוחדות, ונהריה לא רשמה אותם במדויק; בשיתוף הציבור עלו טענות שאנשים עם מוגבלות וותיקים לא זכו לשהות בממ\"ד בעת אזעקה.",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["LA:באר שבע", "LA:בת ים", "LA:נהרייה"],
+      "places": ["באר שבע", "בת ים", "נהרייה"],
+      "population_groups": ["DISABILITY", "ELDERLY", "UNPROTECTED_HOUSING"],
+      "domains": ["CIVIL_PROTECTION", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "עיריות באר שבע ובת ים לא מיפו את פערי המיגון בקרב האוכלוסיות המיוחדות"
+    },
+    {
+      "key": "F10",
+      "statement_he": "תמיכה רגשית הייתה הצורך המהותי ביותר של האוכלוסיות המיוחדות, אך שלוש רשויות לא רשמו ולא תיעדו את פעולותיהן בתחום, והיקף מקבלי השירות במרכזי יום לא גדל.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["LA:בת ים", "LA:נהרייה", "LA:חצור הגלילית"],
+      "places": ["בת ים", "נהרייה", "חצור הגלילית"],
+      "population_groups": ["DISABILITY", "ELDERLY"],
+      "domains": ["MENTAL_HEALTH", "LOCAL_GOVERNMENT", "WELFARE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "תמיכה רגשית הייתה הצורך המהותי ביותר שהתעורר אצל האוכלוסיות המיוחדות"
+    },
+    {
+      "key": "F11",
+      "statement_he": "בהיעדר תקנות לא הוגדרו ערכות חירום ייעודיות לאוכלוסיות מיוחדות, ואין ברשויות שנבדקו ערכות כאלה; כל המענים ניתנו אד הוק.",
+      "finding_type": "MISSING_CAPABILITY_OR_REQUIREMENT",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOD", "ORG-ULG"],
+      "places": [],
+      "population_groups": ["DISABILITY", "ELDERLY"],
+      "domains": ["EMERGENCY_MANAGEMENT", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "אין ברשויות המקומיות"
+    },
+    {
+      "key": "F12",
+      "statement_he": "ארבע רשויות חילקו 665 צמידים רוטטים ללקויי שמיעה (144,100 ש\"ח) ללא וידוא התאמה ליישומון פקע\"ר, וחצור הגלילית לא חילקה; 43 מתוך 44 לקויי שמיעה בשיתוף הציבור לא קיבלו צמיד.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["LA:באר שבע", "LA:בת ים", "LA:נהרייה", "LA:ראשון לציון", "LA:חצור הגלילית", "ORG-HFC"],
+      "places": ["באר שבע", "בת ים", "נהרייה", "ראשון לציון", "חצור הגלילית"],
+      "population_groups": ["DISABILITY"],
+      "domains": ["CIVIL_PROTECTION", "LOCAL_GOVERNMENT"],
+      "figures": [
+        {"value": 665, "unit": "COUNT", "measure_he": "צמידים רוטטים שחולקו בארבע רשויות", "as_of": "2024"},
+        {"value": 144100, "unit": "NIS", "measure_he": "עלות כוללת של הצמידים", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "רובם המכריע של"
+    },
+    {
+      "key": "F13",
+      "statement_he": "שלוש רשויות לא קיימו הפקת לקחים מסודרת, ושתיים לא פרסמו הנחיות ייעודיות לאוכלוסיות מיוחדות; המוקדים בארבע רשויות לא קלטו מסרונים, ושתי רשויות לא הדריכו עובדי מוקד.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "LOW",
+      "layer": 9,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["LA:בת ים", "LA:נהרייה", "LA:חצור הגלילית", "LA:באר שבע", "LA:ראשון לציון"],
+      "places": ["בת ים", "נהרייה", "חצור הגלילית"],
+      "population_groups": ["DISABILITY", "ELDERLY"],
+      "domains": ["LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "לא קיימו תהליך סדור ומתועד של"
+    },
+    {
+      "key": "F14",
+      "statement_he": "ברשויות שדיווחו שבתי ספר הם מתקני קליטה נגישים לא נמצאו אישורי נגישות לפי תקנות נגישות פינוי אוכלוסייה; 69% מהמשתתפים בשיתוף הציבור לא ידעו לאן יפונו.",
+      "finding_type": "GAP_RECEPTION_CAPACITY",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-3",
+      "orgs": ["LA:בת ים", "LA:ראשון לציון", "LA:חצור הגלילית", "LA:נהרייה"],
+      "places": ["בת ים", "ראשון לציון", "חצור הגלילית", "נהרייה"],
+      "population_groups": ["DISABILITY", "ELDERLY"],
+      "domains": ["EVACUATION", "LOCAL_GOVERNMENT"],
+      "figures": [
+        {"value": 69, "unit": "PERCENT", "measure_he": "משתתפים שלא ידעו לאן יתפנו במרחבים מוגנים ביישוב (OCR לא ודאי)", "as_of": "2024-11"}
+      ],
+      "repeat_of": null,
+      "page": 11,
+      "quote": "לא נמצאו בהן אישורים לכך שנבדקה התאמתם של בתי ספר"
+    },
+    {
+      "key": "F15",
+      "statement_he": "לא היו מרכזי גנרציה בבת ים ובחצור הגלילית, ובבאר שבע ובראשון לציון לא תורגלה הפעלתם; 96% מהחולים עם מכשור חשמלי בשיתוף הציבור לא ידעו היכן מרכז גנרציה.",
+      "finding_type": "GAP_SERVICE_CONTINUITY",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["LA:בת ים", "LA:חצור הגלילית", "LA:באר שבע", "LA:ראשון לציון", "ORG-MOH"],
+      "places": ["בת ים", "חצור הגלילית", "באר שבע", "ראשון לציון"],
+      "population_groups": ["MEDICAL_DEPENDENT"],
+      "domains": ["HEALTH", "ENERGY", "LOCAL_GOVERNMENT"],
+      "figures": [
+        {"value": 96, "unit": "PERCENT", "measure_he": "חולים עם מכשור חשמלי שלא ידעו היכן מרכז גנרציה (70 מתוך 73)", "as_of": "2024-11"}
+      ],
+      "repeat_of": null,
+      "page": 12,
+      "quote": "נכון למועד סיום הביקורת לא היו מרכזי גנרציה בעיריית בת ים"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "משרד הביטחון ישלים ללא דיחוי את התקנת תקנות שוויון זכויות (צרכים קיומיים וחיוניים במצב חירום) ויגדיר ערכות חירום נדרשות לאוכלוסיות מיוחדות ואת האחריות להן.",
+      "directed_to": ["ORG-MOD", "ORG-MOW", "ORG-ULG"],
+      "addresses": ["F2", "F11"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 13,
+      "quote": "על משרד הביטחון להשלים ללא דיחוי את התקנת תקנות שוויון זכויות"
+    },
+    {
+      "key": "R2",
+      "action_he": "משרד הרווחה יפעל מיד להקמת מאגר המידע לפי תקנות מאגר מידע עד יוני 2026, יקדם תשתית חוקית למאגר אזרחים ותיקים ויעדכן בינתיים את הכספת הנצורה.",
+      "directed_to": ["ORG-MOW"],
+      "addresses": ["F3", "F4", "F5"],
+      "intervention_type": ["DETECT", "PREVENT"],
+      "urgency": "HIGH",
+      "page": 13,
+      "quote": "על משרד הרווחה להתחיל מייד בפעולות להקמת מאגר מידע שנקבעו בתקנות"
+    },
+    {
+      "key": "R3",
+      "action_he": "הרשויות שנבדקו יחזיקו באופן שוטף מאגר מקיף ועדכני של אנשים עם מוגבלות ואזרחים ותיקים ויעדכנו אותו אחת לשנה; משרד הפנים עם הרווחה ינחו על מקורות המידע לשם אחידות.",
+      "directed_to": ["ORG-MOIN", "ORG-MOW", "LA:באר שבע", "LA:בת ים", "LA:נהרייה", "LA:ראשון לציון", "LA:חצור הגלילית"],
+      "addresses": ["F4", "F5"],
+      "intervention_type": ["PREVENT", "DETECT"],
+      "urgency": "HIGH",
+      "page": 13,
+      "quote": "להקפיד להחזיק באופן שוטף במאגר מידע מקיף ועדכני על כל"
+    },
+    {
+      "key": "R4",
+      "action_he": "משרד הרווחה יפעיל תומכים קהילתיים ברשויות גם בשגרה, לצורך הכנה לחירום ואיתור אוכלוסיות שאינן מוכרות.",
+      "directed_to": ["ORG-MOW"],
+      "addresses": ["F6"],
+      "intervention_type": ["PREVENT", "DETECT"],
+      "urgency": "MEDIUM",
+      "page": 13,
+      "quote": "מומלץ למשרד הרווחה להפעיל, ולו באופן חלקי, תומכים קהילתיים בכלל הרשויות"
+    },
+    {
+      "key": "R5",
+      "action_he": "ראשון לציון וחצור הגלילית ייצרו רובד אוכלוסיות מיוחדות ב-GIS תוך הסדרת חיסיון המידע; הרשויות יסדירו בנהלים סיוע לכלל האוכלוסיות המיוחדות, לא רק מטופלי המש\"ח.",
+      "directed_to": ["LA:ראשון לציון", "LA:חצור הגלילית", "LA:נהרייה", "LA:באר שבע", "LA:בת ים"],
+      "addresses": ["F7", "F8"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 14,
+      "quote": "על עיריית ראשון לציון ועל המועצה המקומית חצור הגלילית ליצור רובד של אוכלוסיות"
+    },
+    {
+      "key": "R6",
+      "action_he": "באר שבע ובת ים ימפו פערי מיגון בקרב האוכלוסיות המיוחדות, נהריה תרשום אותם במדויק, ורשויות ישקלו את המיגון בהתחדשות עירונית.",
+      "directed_to": ["LA:באר שבע", "LA:בת ים", "LA:נהרייה"],
+      "addresses": ["F9"],
+      "intervention_type": ["PREVENT", "MITIGATE"],
+      "urgency": "HIGH",
+      "page": 14,
+      "quote": "לבדוק ולמפות את פערי המיגון הקיימים בקרב האוכלוסיות"
+    },
+    {
+      "key": "R7",
+      "action_he": "משרד הביטחון באמצעות פקע\"ר יפרסם הנחיות לגבי צמידים רוטטים ויבחן רכש וחלוקה מסודרים; חצור הגלילית תחלק צמידים והרשויות האחרות יעקבו אחר השימוש בהם.",
+      "directed_to": ["ORG-MOD", "ORG-HFC", "LA:חצור הגלילית", "ORG-ULG"],
+      "addresses": ["F12"],
+      "intervention_type": ["MITIGATE"],
+      "urgency": "MEDIUM",
+      "page": 15,
+      "quote": "יפרסם הנחיות והמלצות לרשויות המקומיות בנוגע לסוג הצמידים הרוטטים"
+    },
+    {
+      "key": "R8",
+      "action_he": "הרשויות יוודאו שמתקני הקליטה הנגישים עומדים בתקנות נגישות פינוי אוכלוסייה, יפרסמו הנחיות ייעודיות לאוכלוסיות מיוחדות ויקיימו הדרכת מוקד לשירות נגיש; משרד המשפטים יעדכן את תקנות ההתאמות לשירות.",
+      "directed_to": ["LA:בת ים", "LA:נהרייה", "LA:ראשון לציון", "LA:חצור הגלילית", "ORG-MOJ"],
+      "addresses": ["F13", "F14"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 15,
+      "quote": "לוודא שמתקני הקליטה שלהן שהוגדרו כנגישים עומדים בהוראות תקנות"
+    },
+    {
+      "key": "R9",
+      "action_he": "משרד הבריאות ימשיך לפעול מול הרשויות להקמת מרכזי גנרציה; בת ים תקים מרכז או תתאם עם סמוכות, חצור הגלילית תשלים את ההכנה, והרשויות יפרסמו את מיקומי המרכזים.",
+      "directed_to": ["ORG-MOH", "LA:בת ים", "LA:חצור הגלילית", "ORG-ULG"],
+      "addresses": ["F15"],
+      "intervention_type": ["BACKUP", "PREVENT"],
+      "urgency": "HIGH",
+      "page": 16,
+      "quote": "על עיריית בת ים לפעול להקמת מרכז גנרציה זמין בתחומה"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "כל הרשויות שנבדקו פעלו בתחילת המלחמה ליישוג ואיתור של אוכלוסיות שעשויות להזדקק לסיוע וסייעו באספקת מזון ותרופות.",
+      "orgs": ["LA:באר שבע", "LA:בת ים", "LA:נהרייה", "LA:ראשון לציון", "LA:חצור הגלילית"],
+      "page": 12,
+      "quote": "סייעו בתחילת המלחמה באספקת מזון ותרופות לאוכלוסיות"
+    },
+    {
+      "statement_he": "משרד הבריאות פרסם ביולי 2024 חוזר מנכ\"ל על היערכות מערכת הבריאות לתרחיש עלטה, כולל פינוי חולים הזקוקים לחשמל.",
+      "orgs": ["ORG-MOH"],
+      "page": 12,
+      "quote": "ביולי 2024 פרסם משרד הבריאות את הנוהל"
+    }
+  ],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "משרד מבקר המדינה העיר כבר ב-2021 על היעדר מאגר מידע אחוד ועדכני על אנשים עם מוגבלות.",
+      "year": 2021,
+      "by": "ORG-SCO",
+      "acted_upon": "NO",
+      "page": 6,
+      "quote": "היעדר מאגר מידע אחוד ועדכני על אנשים עם מוגבלות"
+    },
+    {
+      "key": "W2",
+      "statement_he": "בדוח הקורונה (2021) המליץ המבקר לתעד הערכות מצב הנוגעות לצורכי אוכלוסיות מיוחדות; בנהריה לא נמצאו מסמכים כאלה.",
+      "year": 2021,
+      "by": "ORG-SCO",
+      "acted_upon": "NO",
+      "page": 9,
+      "quote": "בנושא \"התנהלות הרשויות המקומיות בעת משבר הקורונה\""
+    }
+  ],
+  "assumptions": [
+    {
+      "key": "A1",
+      "statement_he": "ההנחה שמאגר הכספת הנצורה (נתוני ביטוח לאומי) מזהה את כלל האוכלוסייה הזקוקה לסיוע בחירום; בפועל המגבלות היו ידועות והוא חלקי.",
+      "status": "REFUTED",
+      "criticality": "HIGH",
+      "page": 6
+    }
+  ],
+  "legal_bases": [
+    {"ref_he": "חוק שוויון זכויות לאנשים עם מוגבלות, התשנ\"ח-1998", "basis_type": "PRIMARY_LAW", "year": 1998, "page": 6},
+    {"ref_he": "תקנות שוויון זכויות לאנשים עם מוגבלות (צרכים קיומיים וחיוניים במצב חירום) - טרם הותקנו", "basis_type": "REGULATION", "year": null, "page": 5},
+    {"ref_he": "תקנות שוויון זכויות לאנשים עם מוגבלות (מאגר מידע לסיוע לאנשים עם מוגבלות בחירום), התשפ\"ד-2024", "basis_type": "REGULATION", "year": 2024, "page": 6},
+    {"ref_he": "תקנות שוויון זכויות לאנשים עם מוגבלות (נגישות אירועי פינוי אוכלוסייה וקליטתה במצב חירום), התשפ\"ב-2022", "basis_type": "REGULATION", "year": 2022, "page": 5},
+    {"ref_he": "תקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות), התשע\"ג-2013", "basis_type": "REGULATION", "year": 2013, "page": 11},
+    {"ref_he": "חוזר מנכ\"ל משרד הבריאות 4/2024 - היערכות לתרחיש עלטה", "basis_type": "DIRECTIVE", "year": 2024, "page": 12}
+  ],
+  "systems": [
+    {"name_he": "הכספת הנצורה", "operated_by": "ORG-MOW", "issue_he": "אינה מזהה את כלל האוכלוסייה הזקוקה לסיוע; פערים ניכרים מול נתוני המש\"חים", "page": 6},
+    {"name_he": "מערכת GIS רשותית (רובד אוכלוסיות מיוחדות)", "operated_by": "ORG-MOIN", "issue_he": "ברשויות אחדות לא קיים רובד אוכלוסיות מיוחדות", "page": 8}
+  ],
+  "programs": [
+    {"name_he": "תומכים קהילתיים במש\"חים", "owner": "ORG-MOW", "budget_nis": null, "page": 7},
+    {"name_he": "מרכזי גנרציה לחולים הזקוקים לחשמל", "owner": "ORG-MOH", "budget_nis": null, "page": 11}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "רשויות שלא פונו מחויבות לשירות לאוכלוסיות מיוחדות בחירום, והדבר דורש מאגר מידע מקיף ועדכני ותקנות מחייבות שהותקנו מראש.", "from": ["F2", "F3", "F4", "F5"]},
+    {"key": "L2", "statement_he": "המענה לאוכלוסיות מיוחדות כולל מיגון נגיש, התראה מותאמת, תמיכה רגשית וגיבוי אנרגיה, ויש להיערך אליו בשגרה.", "from": ["F9", "F10", "F12", "F15"]}
+  ]
+}

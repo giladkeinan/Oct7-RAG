@@ -1,0 +1,189 @@
+{
+  "unit": "הכנסת - מפונים ומתפנים מגבול הצפון",
+  "review": {
+    "review_type": "PARLIAMENT_RESEARCH",
+    "issuer": "ORG-KNESSET",
+    "published_at": "2023-12-31",
+    "audit_period": "10.2023–12.2023",
+    "summary_he": "מסמך רקע של מרכז המחקר והמידע של הכנסת לדיון בוועדות הכנסת, המציג את החלטות הממשלה על פינוי יישובי גבול לבנון, נתוני מפונים ומתפנים עצמאית ואת ההשלכות על המועצות האזוריות. המסמך אינו כולל המלצות מפורשות.",
+    "domains": ["EVACUATION", "LOCAL_GOVERNMENT", "EMERGENCY_MANAGEMENT"],
+    "audited_orgs": ["ORG-MOD", "ORG-HFC", "ORG-NEMA", "ORG-GOV"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "נכון ל-26 בדצמבר 2023 פונו מהצפון כ-61,800 תושבים לפי החלטות ממשלה (כמחצית במלונות וכמחצית בקהילה), ועוד כ-9,500 (16%) החליטו להישאר ביישוביהם; סך המפונים משתי הזירות כ-115,000.",
+      "finding_type": "OTHER",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": null,
+      "phase": "PHS-3",
+      "orgs": ["ORG-GOV", "ORG-HFC"],
+      "places": ["קריית שמונה", "מטולה", "שלומי", "ע'ג'ר"],
+      "population_groups": ["EVACUEES_NORTH", "RESIDENTS_NORTH"],
+      "domains": ["EVACUATION"],
+      "figures": [
+        {"value": 61800, "unit": "PERSONS", "measure_he": "מפונים מהצפון לפי החלטות ממשלה", "as_of": "2023-12-26"},
+        {"value": 115000, "unit": "PERSONS", "measure_he": "סך המפונים על ידי המדינה משתי הזירות", "as_of": "2023-12-26"},
+        {"value": 9500, "unit": "PERSONS", "measure_he": "תושבים שהחליטו להישאר ביישובים הכלולים בפינוי (16%)", "as_of": "2023-12-26"}
+      ],
+      "repeat_of": null,
+      "page": 1,
+      "quote": "פונו במסגרת זו כ-61,800 תושבים בסה\"כ"
+    },
+    {
+      "key": "F2",
+      "statement_he": "בנוסף לפינוי המאורגן התפנו עצמאית כ-6,000 תושבים לפחות מיישובים בטווח 3.5 עד 7 ק\"מ מהגבול; הם אינם זכאים לסיוע מהמדינה, ואין להם תמריץ לדווח, ולכן הנתון הוא אומדן בלבד.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-3",
+      "orgs": ["ORG-HFC", "ORG-GOV"],
+      "places": [],
+      "population_groups": ["EVACUEES_NORTH", "RESIDENTS_NORTH"],
+      "domains": ["EVACUATION", "WELFARE"],
+      "figures": [
+        {"value": 6000, "unit": "PERSONS", "measure_he": "מתפנים עצמאית מיישובים בטווח 3.5 עד 7 ק\"מ (לפחות)", "as_of": "2023-12-18"},
+        {"value": 4500, "unit": "PERSONS", "measure_he": "מתפנים עצמאית מיישובים בטווח 5 עד 7 ק\"מ", "as_of": "2023-12-18"},
+        {"value": 1500, "unit": "PERSONS", "measure_he": "מתפנים עצמאית מיישובים בטווח 3.5 עד 5 ק\"מ", "as_of": "2023-12-18"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "אין למתפנים עצמאית תמריץ דיווח כיוון שהם לא זכאים לקבל סיוע כלשהו"
+    },
+    {
+      "key": "F3",
+      "statement_he": "רק תושבי יישובים שהתקבלה לגביהם החלטת פינוי זכאים לאירוח במלון או לשיפוי כספי; התושבים שהתפנו עצמאית אינם זכאים לסיוע המדינה.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "MEDIUM",
+      "layer": 5,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-3",
+      "orgs": ["ORG-GOV", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["EVACUEES_NORTH"],
+      "domains": ["EVACUATION", "WELFARE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 2,
+      "quote": "רק מי שמתגוררים ביישובים"
+    },
+    {
+      "key": "F4",
+      "statement_he": "החלטות הפינוי התקבלו ברמת היישוב ולא המועצה האזורית, ולכן במועצות אזוריות חלק מהיישובים פונו וחלק לא; הדבר עלול לפגוע ברציפות התפקודית ובשירותים לתושבים שנותרו.",
+      "finding_type": "GAP_LOCAL_AUTHORITIES",
+      "severity": "HIGH",
+      "layer": 5,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-3",
+      "orgs": ["ORG-GOV", "ORG-MOD"],
+      "places": ["מועצה אזורית גליל עליון", "מועצה אזורית מרום הגליל", "מועצה אזורית מטה אשר", "מועצה אזורית מעלה יוסף", "מועצה אזורית מבואות החרמון"],
+      "population_groups": ["RESIDENTS_NORTH", "EVACUEES_NORTH"],
+      "domains": ["LOCAL_GOVERNMENT", "EVACUATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 3,
+      "quote": "ההחלטות בנוגע לפינוי התקבלו ברמת היישוב, ולא ברמת המועצה האזורית"
+    },
+    {
+      "key": "F5",
+      "statement_he": "אחוז הפינוי בפועל בתוכניות \"מרחק בטוח צפון\" היה גבוה (כ-80% עד 91%), אך נמוך משמעותית ביישובים הערביים; במועצה המקומית ע'ג'ר רק 64% התפנו.",
+      "finding_type": "GAP_INEQUITY",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-3",
+      "orgs": ["ORG-HFC", "ORG-MOD"],
+      "places": ["ע'ג'ר", "קריית שמונה"],
+      "population_groups": ["EVACUEES_NORTH", "ARAB_CITIZENS"],
+      "domains": ["EVACUATION"],
+      "figures": [
+        {"value": 80, "unit": "PERCENT", "measure_he": "פינוי בפועל בתוכנית מרחק בטוח 0 עד 2 ק\"מ", "as_of": "2023-12-04"},
+        {"value": 85, "unit": "PERCENT", "measure_he": "פינוי בפועל בקריית שמונה", "as_of": "2023-12-04"},
+        {"value": 91, "unit": "PERCENT", "measure_he": "פינוי בפועל בתוכנית 2 עד 3.5 ק\"מ", "as_of": "2023-12-04"},
+        {"value": 64, "unit": "PERCENT", "measure_he": "שיעור ההתפנות במועצה המקומית ע'ג'ר", "as_of": "2023-12-04"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "במועצה המקומית ע'ג'ר שיעור ההתפנות עומד על 64% בלבד"
+    },
+    {
+      "key": "F6",
+      "statement_he": "תוכנית \"מרחק בטוח צפון\" של צה\"ל סווגה כסודית; גורמים במשרד הביטחון נתנו נתונים שונים על קו הגבול שעד אליו פונו תושבים (3 או 3.5 ק\"מ).",
+      "finding_type": "GAP_INFO_FLOW",
+      "severity": "LOW",
+      "layer": 4,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOD", "ORG-IDF"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["EVACUATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 3,
+      "quote": "גורמים שונים במשרד הביטחון מסרו נתונים שונים על גבול הקו"
+    },
+    {
+      "key": "F7",
+      "statement_he": "תוקף תוכניות הפינוי הוארך שוב ושוב בהחלטות ממשלה קצרות מועד (האחרונה ב-29 בדצמבר 2023 עד 29 בפברואר 2024), ובמועד הכתיבה מועד ההארכה הקודם עמד לפוג בלי החלטה חדשה.",
+      "finding_type": "GAP_PLAN_OUTDATED",
+      "severity": "MEDIUM",
+      "layer": 5,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-3",
+      "orgs": ["ORG-GOV"],
+      "places": [],
+      "population_groups": ["EVACUEES_NORTH"],
+      "domains": ["EVACUATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 3,
+      "quote": "תוקף תכניות הפינוי הוארך מעת לעת בהחלטות ממשלה שונות"
+    },
+    {
+      "key": "F8",
+      "statement_he": "בדוח המבקר 2020 צוין שרח\"ל לא גיבשה תפיסה לאומית לטיפול במתפנים עצמאיים; משרד הביטחון השיב שגובשו עקרונות שיאושרו, ומחבר המסמך אינו יודע אם אושרו.",
+      "finding_type": "GAP_STRATEGY",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": "PHS-3",
+      "orgs": ["ORG-NEMA", "ORG-MOD"],
+      "places": [],
+      "population_groups": ["EVACUEES_NORTH"],
+      "domains": ["EVACUATION", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": "דוח מבקר המדינה 2020 - ההיערכות להגנת העורף מפני איום טילים ורקטות",
+      "page": 7,
+      "quote": "רשות החירום הלאומית (רח\"ל) טרם גיבשה תפיסה לאומית לטיפול במתפנים עצמאיים"
+    }
+  ],
+  "recommendations": [],
+  "positive_aspects": [],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "דוח מבקר המדינה משנת 2020 העיר שרח\"ל טרם גיבשה תפיסה לאומית לטיפול במתפנים עצמאיים כדי למנוע פגיעה בשירותים הבסיסיים; משרד הביטחון השיב שהעקרונות יובאו לאישור מנכ\"ל המשרד.",
+      "year": 2020,
+      "by": "ORG-SCO",
+      "acted_upon": "UNKNOWN",
+      "page": 8,
+      "quote": "לא ידוע לנו אם עקרונות אלו אכן גובשו ואושרו"
+    }
+  ],
+  "assumptions": [],
+  "legal_bases": [
+    {"ref_he": "החלטת ממשלה 975 - תוכנית פעולה לאומית לביצוע פינוי אוכלוסייה בגזרת הצפון (0 עד 5 ק\"מ מהגבול) וקליטתה", "basis_type": "GOV_DECISION", "year": 2023, "page": 2},
+    {"ref_he": "החלטות ממשלה 988, 1006 ו-1074 בדבר הארכת סיוע המדינה למפונים", "basis_type": "GOV_DECISION", "year": 2023, "page": 5},
+    {"ref_he": "החלטת ממשלה מ-29 בדצמבר 2023 להארכת הפינוי עד 29 בפברואר 2024", "basis_type": "GOV_DECISION", "year": 2023, "page": 3}
+  ],
+  "systems": [],
+  "programs": [
+    {"name_he": "תוכנית \"מרחק בטוח צפון\" של צה\"ל (פינוי 0 עד 2, קריית שמונה, 2 עד 3.5 ק\"מ)", "owner": "ORG-IDF", "budget_nis": null, "page": 3}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "החלטות פינוי ברמת היישוב בלבד מייצרות מועצות אזוריות מפוצלות ופוגעות באספקת שירותים לנותרים, ואי-הכללת מתפנים עצמאיים בסיוע מקשה על ניהול התופעה ועל מדידתה.", "from": ["F2", "F3", "F4"]}
+  ]
+}

@@ -1,0 +1,355 @@
+{
+  "unit": "2025-102025.10-101-Mazon",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": "2025-10",
+    "audit_period": "01.2024–10.2024",
+    "summary_he": "הדוח בדק את היערכות הממשלה להבטחת אספקת מזון בחירום: ארגון האחריות, אסטרטגיית ביטחון מזון, מלאי החירום, תלות ביבוא, מצב החקלאות, מוכנות המפעלים החיוניים והכנת הציבור. נמצא שאין גוף מתכלל ואין אסטרטגיה לביטחון מזון, שבמחסני החירום יש מחסורים, שהפיקוח על המפעלים החיוניים חלקי, ושהמדינה תלויה מאוד ביבוא דגנים.",
+    "domains": ["FOOD_SECURITY", "EMERGENCY_MANAGEMENT", "AGRICULTURE", "NATIONAL_STRATEGY"],
+    "audited_orgs": ["ORG-NEMA", "ORG-MOEC", "ORG-MOAG", "ORG-MOH", "NEW:רשות הספנות והנמלים", "NEW:משרד העבודה", "ORG-MOF", "ORG-NSC"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "האחריות לביטחון מזון מפוזרת בין משרד החקלאות, משרד הכלכלה, משרד הבריאות ורח״ל, ואין גוף מתכלל בעל סמכויות; כל משרד נערך לחירום לבדו ולעיתים בלי תיאום.",
+      "finding_type": "MISSING_SINGLE_OWNER",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOAG", "ORG-MOEC", "ORG-MOH", "ORG-NEMA"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["FOOD_SECURITY", "GOVERNANCE", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "תחום המזון בישראל, שהוא גם יעד לאומי בהיערכות העורף לחירום, אינו מוסדר ולא קיימת מסגרת ממשלתית מתכללת"
+    },
+    {
+      "key": "F2",
+      "statement_he": "אין תוכנית אסטרטגית לביטחון מזון; יעד משרד החקלאות לגבש מסמך מדיניות עד דצמבר 2022 לא הושג, ההצעה לממשלה במרץ 2024 לא הושלמה, וגם אחרי פרוץ המלחמה התוכנית לא הושלמה.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "HIGH",
+      "layer": 1,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOAG", "ORG-MOEC", "ORG-MOH"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["FOOD_SECURITY", "NATIONAL_STRATEGY"],
+      "figures": [{"value": 180, "unit": "DAYS", "measure_he": "מועד שנקבע להבאת התוכנית הלאומית לאישור הממשלה (במרץ 2024)", "as_of": "2024-03"}],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "טרם גיבשו תכנית אסטרטגית לביטחון מזון"
+    },
+    {
+      "key": "F3",
+      "statement_he": "ביולי 2024 היה מחסור במוצרים חיוניים במלאי החירום של משרד הכלכלה: בשני מוצרים לא נכרתו הסכמים בהיקף הנדרש, ובמוצר נוסף חסרו כ-15.9% מהכמות; המחסור נע בין 12.2% ל-56.8% (OCR לא ודאי).",
+      "finding_type": "GAP_SUPPLY_CHAIN",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOEC"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["FOOD_SECURITY", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 15.9, "unit": "PERCENT", "measure_he": "מחסור במלאי מוצר חיוני אחד במחסני החירום (OCR לא ודאי)", "as_of": "2024-07"},
+        {"value": 56.8, "unit": "PERCENT", "measure_he": "מחסור מרבי במוצרים חיוניים במחסני החירום (OCR לא ודאי)", "as_of": "2024-07"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "מתוך עשרת המוצרים החיוניים שבאחריות משרד הכלכלה, לגבי שני מוצרים לא נכרתו הסכמי התקשרות"
+    },
+    {
+      "key": "F4",
+      "statement_he": "משרד הכלכלה לא קבע מקורות אספקה וכמויות נדרשות לכל המוצרים, ולמשרדי הכלכלה והחקלאות אין תמונת מצב של המלאי התפעולי במשק, אלא רק של מלאי החירום במחסנים.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "MEDIUM",
+      "layer": 4,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOEC", "ORG-MOAG", "ORG-NEMA"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["FOOD_SECURITY", "INFORMATION_SYSTEMS"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "אין להם תמונת מצב כוללת של מלאי המזון התפעולי של המוצרים החיוניים במשק"
+    },
+    {
+      "key": "F5",
+      "statement_he": "ארבעה מוצרים מעשרת המוצרים במחסני החירום מאוחסנים באזור גיאוגרפי אחד וארבעה נוספים בשניים בלבד, ושיבוש בהובלה עלול למנוע אספקה לאזורים.",
+      "finding_type": "GAP_RECEPTION_CAPACITY",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "SPOF",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOEC"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["FOOD_SECURITY", "INFRASTRUCTURE"],
+      "figures": [{"value": 4, "unit": "COUNT", "measure_he": "מוצרים חיוניים המאוחסנים באזור גיאוגרפי אחד", "as_of": "2024-07"}],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "ארבעה מוצרים מתוך עשרת המוצרים הנכללים במחסני החירום שבאחריות משרד הכלכלה ממוקמים באזור גיאוגרפי אחד"
+    },
+    {
+      "key": "F6",
+      "statement_he": "בביקורות משרד החקלאות ב-10 אתרי אחסון (ינואר 2023 עד אוגוסט 2024) נמצאה חיטה נגועה בחרקים, מעופשת ומאובקת, ואין תמונת מצב של היקף החיטה הפגומה, ולכן המלאי אינו בהכרח שמיש.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOAG"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["FOOD_SECURITY", "AGRICULTURE"],
+      "figures": [{"value": 10, "unit": "COUNT", "measure_he": "אתרי אחסון חיטה שנבדקו על ידי משרד החקלאות", "as_of": "2024-08"}],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "למשרד החקלאות אין למעשה תמונת מצב של ההיקף והכמות של החיטה הפגומה במחסנים"
+    },
+    {
+      "key": "F7",
+      "statement_he": "קיים פער של כ-50% בין מלאי המספוא למלאי הנדרש כבר לפני המלחמה, ולפי התרחיש המעודכן נדרשת הגדלה של 300%; במלאי חסרים שמנים וויטמינים חיוניים.",
+      "finding_type": "GAP_SUPPLY_CHAIN",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOAG", "ORG-NEMA"],
+      "places": [],
+      "population_groups": ["FARMERS_AND_LIVESTOCK"],
+      "domains": ["FOOD_SECURITY", "AGRICULTURE"],
+      "figures": [
+        {"value": 50, "unit": "PERCENT", "measure_he": "פער במלאי המספוא לעומת הנדרש לפי תרחיש הייחוס לפני המלחמה", "as_of": "2023-10-06"},
+        {"value": 300, "unit": "PERCENT", "measure_he": "הגדלה נדרשת של מלאי המספוא לפי התרחיש המעודכן", "as_of": "2024-07"}
+      ],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "היה קיים פער ניכר של כ- 50% בין היקף מלאי המספוא במחסנים למלאי הנדרש בהתאם לתרחיש הייחוס"
+    },
+    {
+      "key": "F8",
+      "statement_he": "אספקת המזון המבוססת על יבוא עלתה כ-16% בין 2011 ל-2021 לעומת 1.5% בייצור מקומי, ומשרדי הכלכלה והחקלאות לא ערכו סקר סיכונים להשפעת התלות ביבוא ולא גיבשו פתרונות; יותר מ-97% מהדגנים מיובאים, והחיטה מגיעה מרוסיה, אוקראינה ורומניה.",
+      "finding_type": "GAP_STRATEGY",
+      "severity": "HIGH",
+      "layer": 1,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOEC", "ORG-MOAG"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["FOOD_SECURITY", "NATIONAL_STRATEGY"],
+      "figures": [
+        {"value": 97, "unit": "PERCENT", "measure_he": "שיעור הדגנים הנצרכים בישראל שמקורם ביבוא", "as_of": "2020"},
+        {"value": 16, "unit": "PERCENT", "measure_he": "גידול באספקת מזון מיבוא בין 2011 ל-2021", "as_of": "2021"}
+      ],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "משרדי הכלכלה והחקלאות לא ערכו סקר סיכונים מקיף לבחינת השפעות התלות ביבוא מזון"
+    },
+    {
+      "key": "F9",
+      "statement_he": "ענף החקלאות נחלש: ירידה שנתית של 1.3% בפריון וקיפאון בייצור המקומי; 89% מהתמיכות בענף עקיפות לעומת 44% בממוצע ב-OECD, והצעדים להפחתתן לא לוו בהגדלת תמיכות ישירות.",
+      "finding_type": "GAP_STRATEGY",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOAG", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["FARMERS_AND_LIVESTOCK"],
+      "domains": ["AGRICULTURE", "FOOD_SECURITY", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 89, "unit": "PERCENT", "measure_he": "שיעור התמיכות העקיפות מסך התמיכות בחקלאות (OCR לא ודאי)", "as_of": "2022"},
+        {"value": 1.3, "unit": "PERCENT", "measure_he": "ירידה שנתית ממוצעת בפריון החקלאות (OCR לא ודאי)", "as_of": "2020"}
+      ],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "ענף החקלאות נמצא במגמת היחלשות מאז תחילת העשור הקודם"
+    },
+    {
+      "key": "F10",
+      "statement_he": "לגופים הממונים על ההיערכות (רח״ל, משרד הכלכלה, משרד החקלאות) אין כלי אכיפה או תמריצים כדי להבטיח מוכנות המפעלים החיוניים, והנושא לא הוסדר בחקיקה אף שדוחות קודמים העירו על כך; מפעלים אושרו כחיוניים בלי שהיו להם המשאבים הנדרשים.",
+      "finding_type": "GAP_LEGAL_BASIS_WEAK",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-NEMA", "ORG-MOEC", "ORG-MOAG", "NEW:משרד העבודה"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["FOOD_SECURITY", "EMERGENCY_MANAGEMENT", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": "דוחות מבקר המדינה על היערכות לחירום בעורף (2021, 2015)",
+      "page": 10,
+      "quote": "בהיעדר אסדרה חוקית מתאימה בנושא מוכנות המשק, או למצער בנושא היערכות המפעלים החיוניים"
+    },
+    {
+      "key": "F11",
+      "statement_he": "משרד החקלאות לא עוקב אחר ביקורות המחוזות במפעלים חיוניים; לחלק מהמפעלים שנבדקו אין גנרציה, איגום מים, תיק חירום ורשימת ספקים, ואין מיפוי מצרפי של המוכנות.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOAG"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["FOOD_SECURITY", "AGRICULTURE", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "מטה משרד החקלאות לא עוקב אחר ביצוע הביקורות במפעלים החיוניים על ידי המחוזות"
+    },
+    {
+      "key": "F12",
+      "statement_he": "הרשויות הייעודיות (משרד העבודה, הכלכלה והחקלאות) לא מבצעות ביקורות בתדירות הנדרשת ולא מוודאות תיקון פערים, ורח״ל לא ביצעה ביקורות סדירות בהן; בכ-12.3% מהמפעלים החיוניים אין מיגון תקני.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOEC", "ORG-MOAG", "NEW:משרד העבודה", "ORG-NEMA"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["FOOD_SECURITY", "CIVIL_PROTECTION", "EMERGENCY_MANAGEMENT"],
+      "figures": [{"value": 12.3, "unit": "PERCENT", "measure_he": "מפעלים חיוניים בתחום המזון ללא מיגון תקני (OCR לא ודאי)", "as_of": "2024"}],
+      "repeat_of": null,
+      "page": 11,
+      "quote": "הפיקוח של הרשויות הייעודיות על המפעלים החיוניים בתחום המזון לוקה בחסר"
+    },
+    {
+      "key": "F13",
+      "statement_he": "לפני המלחמה לא ניתנו הנחיות ולא נעשתה הסברה לציבור על היערכות לשיבוש אספקת מזון; הנחיות משרד הבריאות ל״סל מזון לחירום״ (מיולי 2022, ועודכנו באפריל 2024) לא פורסמו, ולא הועברו לפיקוד העורף.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "MEDIUM",
+      "layer": 5,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOH", "ORG-HFC", "ORG-NEMA"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["FOOD_SECURITY", "CIVIL_PROTECTION", "HEALTH"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 11,
+      "quote": "לפני פרוץ מלחמת חרבות ברזל לא ניתנו הנחיות ולא נעשתה הסברה לאוכלוסייה לצורך היערכות"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "המל״ל ורח״ל יערכו עבודת מטה לקביעת גורם מתכלל בעל סמכויות בתחום המזון בחירום ויציגו אותה לממשלה; הגוף ינהל מדיניות ארוכת טווח.",
+      "directed_to": ["ORG-NSC", "ORG-NEMA"],
+      "addresses": ["F1", "F10"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 12,
+      "quote": "המטה לביטחון לאומי יערוך ביחד עם רח\"ל עבודת מטה שבמסגרתה יבחן קביעת גורם מתכלל"
+    },
+    {
+      "key": "R2",
+      "action_he": "להשלים את התוכנית הלאומית לביטחון מזון ולהביאה לאישור הממשלה, על בסיס ניתוח סיכונים, יעדים, תמהיל ייצור-יבוא, תקציב ומדדים.",
+      "directed_to": ["ORG-MOAG", "ORG-NSC", "ORG-NEMA", "ORG-MOEC", "ORG-MOH", "ORG-MOF"],
+      "addresses": ["F2", "F8"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 12,
+      "quote": "יסיים את גיבוש התוכנית הלאומית לביטחון המזון ויפעל לאישורה בממשלה"
+    },
+    {
+      "key": "R3",
+      "action_he": "להשלים ללא דיחוי את המלאים החסרים במחסני החירום, לוודא איכות ואחסון תקינים של החיטה, ולהשלים את מלאי המספוא על כל מרכיביו.",
+      "directed_to": ["ORG-MOEC", "ORG-MOAG"],
+      "addresses": ["F3", "F5", "F6", "F7"],
+      "intervention_type": ["MITIGATE", "BACKUP"],
+      "urgency": "CRITICAL",
+      "page": 12,
+      "quote": "על משרד הכלכלה להשלים ללא דיחוי את המלאים החסרים במחסני החירום"
+    },
+    {
+      "key": "R4",
+      "action_he": "לבחון במסגרת האסטרטגיה את סיכוני התלות ביבוא מוצרים חיוניים ולגבש צעדים לצמצום הסיכונים.",
+      "directed_to": ["ORG-MOAG", "ORG-MOEC"],
+      "addresses": ["F8"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 12,
+      "quote": "יבחנו במסגרת התוכנית האסטרטגית לביטחון המזון את הסיכונים הכרוכים בתלות הגבוהה של מדינת ישראל ביבוא"
+    },
+    {
+      "key": "R5",
+      "action_he": "להגדיר דרכים לחיזוק החקלאות כענף אסטרטגי, לקבוע לו יעדים ואסטרטגיה שתצמצם עיוותים בתמיכות.",
+      "directed_to": ["ORG-MOAG", "ORG-MOF"],
+      "addresses": ["F9"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 13,
+      "quote": "להגדיר דרכים לחיזוק מעמדה של החקלאות ולשמירה על החקלאות כענף אסטרטגי"
+    },
+    {
+      "key": "R6",
+      "action_he": "לגבש תמונת מצב מלאה ועדכנית של מוכנות המפעלים החיוניים, לזהות פערים ולהכין עם המפעלים תוכניות לסגירתם; ולמצוא פתרונות לחסמי סמכות ותמריצים, כולל בחקיקה.",
+      "directed_to": ["ORG-MOEC", "ORG-MOAG", "ORG-NEMA", "NEW:משרד העבודה", "ORG-NSC", "ORG-MOF"],
+      "addresses": ["F10", "F11", "F12"],
+      "intervention_type": ["DETECT", "PREVENT"],
+      "urgency": "HIGH",
+      "page": 13,
+      "quote": "לגבש תמונת מצב מלאה, מפורטת ועדכנית של מוכנות המפעלים החיוניים למצבי חירום"
+    },
+    {
+      "key": "R7",
+      "action_he": "עד לחקיקה בנושא מוכנות העורף, לשלב ידיים לתכלול ותכנון מדיניות המזון בשגרה ובחירום, למפות פערים ולסגור אותם.",
+      "directed_to": ["ORG-NSC", "ORG-NEMA", "ORG-MOAG", "ORG-MOEC", "ORG-MOH", "ORG-MOF"],
+      "addresses": ["F1", "F2", "F13"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 16,
+      "quote": "ישלבו ידיים, יפעלו לאלתר לתכלול ולתכנון של מדיניות המזון של מדינת ישראל בשגרה ובחירום"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "תוכנית ״סניפי ברזל״ של משרד הכלכלה עם רח״ל ורשתות השיווק (555 סניפים שיפעלו גם בלחימה קשה), כולל הגדרת תנאים וביקורות.",
+      "orgs": ["ORG-MOEC", "ORG-NEMA"],
+      "page": 12,
+      "quote": "משרד מבקר המדינה רואה בחיוב את יוזמת משרד הכלכלה, בשיתוף רח\"ל ורשתות השיווק"
+    }
+  ],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "הוועדה להיערכות מערכת המזון לשינויי האקלים המליצה לגבש אסטרטגיה לביטחון מזון, ודוחות קודמים של המבקר העירו על אי-אסדרת מוכנות המשק לחירום; ההמלצות לא יושמו.",
+      "year": null,
+      "by": "ORG-SCO",
+      "acted_upon": "NO",
+      "page": 5,
+      "quote": "בניגוד להמלצת הוועדה להיערכות מערכת המזון לשינויי האקלים"
+    }
+  ],
+  "assumptions": [],
+  "legal_bases": [
+    {"ref_he": "החלטת ממשלה 1716 (1986) - הסמכת משרדים להכין את המשק לחירום", "basis_type": "GOV_DECISION", "year": 1986, "page": 9},
+    {"ref_he": "החלטת ממשלה 2017 (OCR לא ודאי) - הכנת המשק לחירום", "basis_type": "GOV_DECISION", "year": 2016, "page": 9},
+    {"ref_he": "חוק שירות עבודה בשעת חירום, התשכ״ז-1967", "basis_type": "PRIMARY_LAW", "year": 1967, "page": 10},
+    {"ref_he": "נוהל משותף של רח״ל ומשרד הכלכלה (״קונטרס המזון״, 2020)", "basis_type": "PROCEDURE", "year": 2020, "page": 6}
+  ],
+  "systems": [],
+  "programs": [
+    {"name_he": "תוכנית ״סניפי ברזל״", "owner": "ORG-MOEC", "budget_nis": null, "page": 12},
+    {"name_he": "התוכנית הלאומית לביטחון מזון (בהכנה)", "owner": "ORG-MOAG", "budget_nis": null, "page": 6}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "ביטחון מזון בחירום דורש גוף מתכלל בעל סמכויות ואסטרטגיה ארוכת טווח, ולא היערכות נפרדת של כל משרד.", "from": ["F1", "F2", "F10"]},
+    {"key": "L2", "statement_he": "תלות גבוהה ביבוא דגנים ומחסור במלאי חירום הם נקודת תורפה שיש לתקן בשגרה, לפי תרחישי ייחוס מעודכנים.", "from": ["F3", "F7", "F8"]},
+    {"key": "L3", "statement_he": "אישור מפעל כחיוני בלי מעקב על מוכנותו אינו מבטיח אספקה בחירום, ולכן נדרשים פיקוח, כלי אכיפה ותמריצים.", "from": ["F11", "F12"]}
+  ]
+}

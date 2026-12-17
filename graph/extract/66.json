@@ -1,0 +1,310 @@
+{
+  "unit": "מנהלת תקומה - דוח ביצוע לשיקום ופיתוח החבל",
+  "review": {
+    "review_type": "GOV_REPORT",
+    "issuer": "ORG-TKUMA",
+    "published_at": null,
+    "audit_period": "10.2023–12.2025",
+    "summary_he": "דוח ביצוע שנתי של מנהלת תקומה לשנים 2023-2025 לפי חוק שיקום נרחב, המציג מדדי השפעה, פינוי ודיור זמני, שיקום פיזי של היישובים, תחומי פעילות ותכנית עבודה ל-2026. כ-92% מהתושבים שבו, שישה מתוך עשרה יישובים שנפגעו קשה סיימו את השיקום החיוני, וארבע קהילות עדיין מחוץ ליישוביהן.",
+    "domains": ["REHABILITATION", "EVACUATION", "ECONOMY_BUDGET", "LOCAL_GOVERNMENT"],
+    "audited_orgs": ["ORG-TKUMA"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "שיעור החזרה לחבל עומד על כ-92% מהתושבים ביישובים ללא מניעה ביטחונית, נמוך מהיעד (96%); המנהלת מעדכנת את היעד.",
+      "finding_type": "OTHER",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-5",
+      "orgs": ["ORG-TKUMA"],
+      "places": ["חבל תקומה"],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "REHABILITATION"],
+      "figures": [
+        {"value": 92, "unit": "PERCENT", "measure_he": "שיעור החזרה לחבל", "as_of": "2025-12"},
+        {"value": 96, "unit": "PERCENT", "measure_he": "יעד שיעור החזרה", "as_of": "2025"}
+      ],
+      "repeat_of": null,
+      "page": 18,
+      "quote": "המתגוררים ביישובים שאין מניעה ביטחונית לחזור להתגורר בהם, נמוך מהיעד (96%)"
+    },
+    {
+      "key": "F2",
+      "statement_he": "אוכלוסיית החבל גדלה ב-2% ל-65.4 אלף, אך הגידול לא אחיד: עיקרו בשדרות (כ-3.8%, כ-1,400 תושבים) ואילו במרחב הכפרי יציבות או ירידה קלה.",
+      "finding_type": "GAP_INEQUITY",
+      "severity": "MEDIUM",
+      "layer": 5,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA"],
+      "places": ["שדרות", "מרחב כפרי בחבל תקומה"],
+      "population_groups": ["RESIDENTS_SOUTH"],
+      "domains": ["REHABILITATION", "LOCAL_GOVERNMENT"],
+      "figures": [
+        {"value": 65400, "unit": "PERSONS", "measure_he": "אוכלוסיית חבל תקומה", "as_of": "2025-12"},
+        {"value": 3.8, "unit": "PERCENT", "measure_he": "גידול האוכלוסייה בשדרות", "as_of": "2025-12"}
+      ],
+      "repeat_of": null,
+      "page": 18,
+      "quote": "עיקר הגידול התרחש בעיר שדרות, עם עלייה"
+    },
+    {
+      "key": "F3",
+      "statement_he": "שיעור התעסוקה (כ-81%) ירד מעט ונותר מתחת ליעד, השכר הממוצע ירד קלות ולא הושגה צמיחה בהכנסה; התמונה הכלכלית היא של יציבות ללא צמיחה משמעותית.",
+      "finding_type": "OTHER",
+      "severity": "MEDIUM",
+      "layer": 5,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA"],
+      "places": ["חבל תקומה"],
+      "population_groups": ["RESIDENTS_SOUTH"],
+      "domains": ["BUSINESS_EMPLOYMENT", "REHABILITATION"],
+      "figures": [
+        {"value": 81, "unit": "PERCENT", "measure_he": "שיעור התעסוקה בגילאי 25-64", "as_of": "2025"}
+      ],
+      "repeat_of": null,
+      "page": 19,
+      "quote": "במעט מהשנה שלפני, וכן מתחת ליעד השנתי. במקביל, נרשמה"
+    },
+    {
+      "key": "F4",
+      "statement_he": "האמון במערכת החינוך בחבל ירד מ-64% ב-2024 ל-51% ב-2025, מתחת ליעד של 66%.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "MEDIUM",
+      "layer": 5,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA", "ORG-MOE"],
+      "places": ["חבל תקומה"],
+      "population_groups": ["STUDENTS"],
+      "domains": ["EDUCATION"],
+      "figures": [
+        {"value": 51, "unit": "PERCENT", "measure_he": "אמון במערכת החינוך", "as_of": "2025"},
+        {"value": 64, "unit": "PERCENT", "measure_he": "אמון במערכת החינוך", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 23,
+      "quote": "במדד האמון במערכת החינוך נרשמה בשנת 2025 ירידה, מ-64% בשנת 2024 ל-51% בשנת"
+    },
+    {
+      "key": "F5",
+      "statement_he": "תחושת הביטחון של תושבי החבל ירדה מ-35% ל-28% והאמון במוסדות המדינה עומד על 40% בלבד, לעומת כ-76%-79% באמון ברשויות המקומיות.",
+      "finding_type": "OTHER",
+      "severity": "HIGH",
+      "layer": 5,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA", "ORG-GOV"],
+      "places": ["חבל תקומה"],
+      "population_groups": ["RESIDENTS_SOUTH"],
+      "domains": ["SECURITY", "REHABILITATION"],
+      "figures": [
+        {"value": 28, "unit": "PERCENT", "measure_he": "תחושת ביטחון לגור בחבל", "as_of": "2025"},
+        {"value": 35, "unit": "PERCENT", "measure_he": "תחושת ביטחון לגור בחבל", "as_of": "2024"},
+        {"value": 40, "unit": "PERCENT", "measure_he": "אמון במוסדות המדינה", "as_of": "2025"}
+      ],
+      "repeat_of": null,
+      "page": 23,
+      "quote": "חלה ירידה בתחושת הביטחון, מ-35% בשנת 2024 ל-28% בשנת 2025."
+    },
+    {
+      "key": "F6",
+      "statement_he": "זמינות שירותי הבריאות עלתה, אך העלייה התרכזה בשדרות ונותרו אתגרים משמעותיים במועצה האזורית אשכול ובדרום החבל הרחוק מעיר.",
+      "finding_type": "GAP_INEQUITY",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-MOH"],
+      "places": ["שדרות", "מועצה אזורית אשכול", "דרום החבל"],
+      "population_groups": ["RESIDENTS_SOUTH", "CHILDREN"],
+      "domains": ["HEALTH"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 21,
+      "quote": "נרשמה בעיקר בעיר שדרות וניכר כי ישנם עדיין אתגרים משמעותיים בתחום, בעיקר במועצה אזורית"
+    },
+    {
+      "key": "F7",
+      "statement_he": "המנהלת הוקמה ללא ספר הפעלה וללא מדיניות ממשלתית לדיור זמני: לא היו אתרים מתוכננים לשכונות למפונים ולא מכרזי מגירה, בעת מחסור בכוח אדם ובחומרי בנייה.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-TKUMA", "ORG-GOV"],
+      "places": ["חבל תקומה"],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 28,
+      "quote": "לא היו אתרים מתוכננים להקמת שכונות למפונים ולא היו מכרזי מגירה"
+    },
+    {
+      "key": "F8",
+      "statement_he": "שהות ממושכת בבתי מלון פגעה בפרטיות, בחיי משפחה וקהילה ובנגישות לחינוך ותעסוקה; פתרונות הדיור הכפריים הזמניים נדרשו לעלויות גבוהות ולוחות זמנים ארוכים, ושהות הקהילות במלונות התארכה.",
+      "finding_type": "GAP_SERVICE_CONTINUITY",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-4",
+      "orgs": ["ORG-TKUMA"],
+      "places": ["חבל תקומה", "בתי מלון"],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "WELFARE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 27,
+      "quote": "השהות בבתי המלון לא אפשרה פרטיות לתושבים, הקשתה על ניהול חיי משפחה וזוגיות"
+    },
+    {
+      "key": "F9",
+      "statement_he": "ארבע קהילות מתוך 47 (בארי, כפר עזה, ניר עוז, חולית) עדיין מחוץ ליישובי הקבע בשל מניעה שיקומית; סיום העבודות החיוניות צפוי בין אוגוסט 2026 לסוף 2027.",
+      "finding_type": "GAP_SERVICE_CONTINUITY",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-5",
+      "orgs": ["ORG-TKUMA"],
+      "places": ["בארי", "כפר עזה", "ניר עוז", "חולית"],
+      "population_groups": ["EVACUEES"],
+      "domains": ["REHABILITATION", "EVACUATION"],
+      "figures": [
+        {"value": 4, "unit": "COUNT", "measure_he": "קהילות שטרם חזרו ליישוב הקבע", "as_of": "2026-02"},
+        {"value": 47, "unit": "COUNT", "measure_he": "יישובי החבל", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 38,
+      "quote": "נותרו רק 4 קהילות מתוך 47 קהילות יישובי"
+    },
+    {
+      "key": "F10",
+      "statement_he": "בניר עוז הביצוע התקציבי נמוך (6% עד פברואר 2026) עקב אישור מאוחר של תכנית השיקום באוגוסט 2025 לאחר שיח ממושך מול היישוב.",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA"],
+      "places": ["ניר עוז"],
+      "population_groups": ["EVACUEES"],
+      "domains": ["REHABILITATION"],
+      "figures": [
+        {"value": 232000000, "unit": "NIS", "measure_he": "תקציב השיקום של ניר עוז", "as_of": "2026-02"},
+        {"value": 6, "unit": "PERCENT", "measure_he": "ביצוע בפועל מתקציב השיקום בניר עוז", "as_of": "2026-02"}
+      ],
+      "repeat_of": null,
+      "page": 38,
+      "quote": "הביצוע התקציבי הנמוך נובע ממועד האישור"
+    },
+    {
+      "key": "F11",
+      "statement_he": "קיצוץ תקציבי של 1.5 מיליארד ש\"ח בתקציב המנהלת, לצד כניסת חוק שיקום נרחב, חייב עדכון של התכנית האסטרטגית; ביצוע 2025 החל באיחור.",
+      "finding_type": "GAP_BUDGET_SOURCE_MISSING",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA", "ORG-MOF"],
+      "places": ["חבל תקומה"],
+      "population_groups": ["GENERAL"],
+      "domains": ["ECONOMY_BUDGET", "REHABILITATION"],
+      "figures": [
+        {"value": 1500000000, "unit": "NIS", "measure_he": "קיצוץ בתקציב המנהלת", "as_of": "2025"}
+      ],
+      "repeat_of": null,
+      "page": 13,
+      "quote": "התוכנית לקיצוץ תקציבי של ב-1.5 מיליארד"
+    },
+    {
+      "key": "F12",
+      "statement_he": "עד סוף 2025 הושקעו (חויבו) מעל 11.6 מיליארד ש\"ח, כ-67% מתקציב החומש, אך רק כ-5.4 מיליארד ש\"ח (46%) נוצלו בפועל.",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA"],
+      "places": ["חבל תקומה"],
+      "population_groups": ["GENERAL"],
+      "domains": ["ECONOMY_BUDGET", "REHABILITATION"],
+      "figures": [
+        {"value": 11600000000, "unit": "NIS", "measure_he": "השקעה מצטברת עד סוף 2025", "as_of": "2025-12"},
+        {"value": 5400000000, "unit": "NIS", "measure_he": "ניצול בפועל (שולם)", "as_of": "2025-12"},
+        {"value": 46, "unit": "PERCENT", "measure_he": "ניצול מסך ההשקעה", "as_of": "2025-12"}
+      ],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "עם אחוזי ניצול ביצועי שעומדים על כ-5.4 מיליארד"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "עדכון יעד שיעור החזרה לחבל כך שיתחשב בתנודתיות הקבועה של 3-4% בשנה במספר התושבים.",
+      "directed_to": ["ORG-TKUMA"],
+      "addresses": ["F1"],
+      "intervention_type": ["RECOVER"],
+      "urgency": "LOW",
+      "page": 18,
+      "quote": "המנהלת בימים אלה לעדכן את היעד במדד זה"
+    },
+    {
+      "key": "R2",
+      "action_he": "ביצוע תכנית העבודה לשנת 2026: 116 פרויקטים, ובהם מעונות סטודנטים, השקעות הון בתעסוקה, סל תקומה לחינוך, שירותי בריאות בקהילה ורכיבי ביטחון ביישובים.",
+      "directed_to": ["ORG-TKUMA"],
+      "addresses": ["F2", "F3", "F4", "F5", "F6"],
+      "intervention_type": ["RECOVER", "MITIGATE"],
+      "urgency": "MEDIUM",
+      "page": 9,
+      "quote": "התכנית כוללת תכנון של 116 פרויקטים בהיקף תקציבי"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "המניעה השיקומית הוסרה בשישה מתוך עשרה היישובים שנפגעו הכי קשה, והושלמו עבודות חיוניות לחזרת תושביהם.",
+      "orgs": ["ORG-TKUMA"],
+      "page": 36,
+      "quote": "ובהתאם הוסרה המניעה השיקומית בשישה מתוך עשרה"
+    },
+    {
+      "statement_he": "שיעור מבני המגורים ששיקומם הושלם עלה מ-20% בתחילת 2025 ל-60% בדצמבר 2025.",
+      "orgs": ["ORG-TKUMA"],
+      "page": 36,
+      "quote": "ל-60% בדצמבר 2025, בעוד שיעור מבני המגורים שטרם החל שיקומם ירד מ-45%"
+    },
+    {
+      "statement_he": "ירידה בשיעור התושבים המדווחים על תסמיני דחק (מ-45% ל-39%) ועלייה בשביעות הרצון מהחיים.",
+      "orgs": ["ORG-TKUMA"],
+      "page": 22,
+      "quote": "אשר בא לידי ביטוי בירידה בשיעור התושבים המדווחים על תסמיני דחק (מ-45% ל-39%"
+    }
+  ],
+  "prior_warnings": [],
+  "assumptions": [],
+  "legal_bases": [
+    {"ref_he": "החלטת ממשלה 980 (הקמת מנהלת תקומה)", "basis_type": "GOV_DECISION", "year": 2023, "page": 10},
+    {"ref_he": "החלטת ממשלה 1127 (מתווה התכנית האסטרטגית)", "basis_type": "GOV_DECISION", "year": 2023, "page": 13},
+    {"ref_he": "החלטת ממשלה 1699 (הקצאה לתכנית האסטרטגית)", "basis_type": "GOV_DECISION", "year": 2024, "page": 13},
+    {"ref_he": "חוק שיקום נרחב לחבל התקומה כאזור מיקוד לאומי וסיוע ליישובים הסמוכים אליו, התשפ\"ה-2025", "basis_type": "PRIMARY_LAW", "year": 2025, "page": 11},
+    {"ref_he": "סעיף 266ו לחוק התכנון והבנייה (פטור מתכנית והיתר למתחמי מגורים למפונים)", "basis_type": "PRIMARY_LAW", "year": null, "page": 34},
+    {"ref_he": "החלטת ממשלה 1890 (המשך שהות מחוץ לחבל)", "basis_type": "GOV_DECISION", "year": 2024, "page": 39}
+  ],
+  "systems": [],
+  "programs": [
+    {"name_he": "התכנית האסטרטגית של מנהלת תקומה (עדכון 2025, כ-17.5 מיליארד ש\"ח)", "owner": "ORG-TKUMA", "budget_nis": 17500000000, "page": 8},
+    {"name_he": "מתווה שיקום והבנייה מחדש של יישובי חבל תקומה (מבחן תמיכה)", "owner": "ORG-TKUMA", "budget_nis": 4665000000, "page": 8},
+    {"name_he": "מתווי דיור זמני קהילתי (עירוני, כפרי ומשולב)", "owner": "ORG-TKUMA", "budget_nis": null, "page": 28},
+    {"name_he": "חלף דיור", "owner": "ORG-TKUMA", "budget_nis": null, "page": 36},
+    {"name_he": "סלי חינוך בפלטפורמת גפ\"ן", "owner": "ORG-TKUMA", "budget_nis": null, "page": 49},
+    {"name_he": "אזור התעשייה ספירים", "owner": "ORG-TKUMA", "budget_nis": 70000000, "page": 8}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "נדרשת מדינת היערכות מראש לדיור זמני קהילתי (אתרים, מכרזי מגירה, מדיניות) כדי לקצר שהות מפונים במלונות.", "from": ["F7", "F8"]},
+    {"key": "L2", "statement_he": "שיקום פיזי ושיבה אינם מבטיחים לבדם תחושת ביטחון ואמון; נדרש מעקב מדדים רחב וטיפול בפערים בין יישובים.", "from": ["F2", "F4", "F5", "F6"]}
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "unit": "2025-Security-Conception",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": null,
+    "audit_period": "12.2023–06.2025",
+    "summary_he": "הביקורת בחנה את הניסיונות לגבש ולאשר תפיסת ביטחון לאומי רשמית, את תפקוד המל\"ל בנושא ואת השפעת היעדר התפיסה על הכוונת צה\"ל בידי הדרג המדיני. נמצא שישראל פועלת ללא תפיסה רשמית ומחייבת, שהמל\"ל לא הביא תפיסה מעודכנת לקבינט, ושקריסת עקרונות ההרתעה, ההתרעה וההגנה ב-7.10 מחייבת בחינה מחדש.",
+    "domains": ["NATIONAL_STRATEGY", "SECURITY", "GOVERNANCE"],
+    "audited_orgs": ["ORG-NSC", "ORG-MOD", "ORG-PMO", "ORG-CABINET", "ORG-IDF"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "נכון לסיום הביקורת למדינת ישראל אין תפיסת ביטחון לאומי מאושרת רשמית ובעלת תוקף מחייב, וגם לא הוקצו משאבים לאומיים בהתאם לסדרי עדיפויות שנקבעו בה; מוסכמות בן-גוריון מ-1953 משמשות כתורה בלתי רשמית.",
+      "finding_type": "GAP_STRATEGY",
+      "severity": "CRITICAL",
+      "layer": 1,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-PMO", "ORG-CABINET", "ORG-GOV"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["NATIONAL_STRATEGY", "SECURITY"],
+      "figures": [{"value": 70, "unit": "YEARS", "measure_he": "שנים מאז הפעולה הראשונה לגיבוש תפיסה על בסיס תפיסת בן-גוריון (1953) ללא תפיסה מעודכנת מאושרת", "as_of": "2025"}],
+      "repeat_of": "דוח ועדת וינוגרד (2008)",
+      "page": 7,
+      "quote": "מדינת ישראל פועלת ללא תפיסת ביטחון לאומי מאושרת באופן רשמי ובעלת תוקף מחייב"
+    },
+    {
+      "key": "F2",
+      "statement_he": "הניסיונות לגבש תפיסה (1998, 2006, 2011, 2021 ועוד) לא הגיעו לאישור הקבינט או הממשלה: אחת לא נדונה בקבינט, אחת נדונה ללא הצבעה, ושתיים לא טופלו מעבר למשרד הביטחון.",
+      "finding_type": "GAP_STRATEGY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-MOD", "ORG-CABINET", "ORG-IDF"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["NATIONAL_STRATEGY", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "מעולם לא אישרו תפיסת ביטחון לאומי רשמית, זאת חרף המלצות ועדת וינוגרד"
+    },
+    {
+      "key": "F3",
+      "statement_he": "ראש הממשלה נתניהו גיבש ב-2018 את \"תפיסת הביטחון הלאומי 2030\" והציגה לקבינט ולגופי הביטחון, אך לא הביא אותה לאישור ולא להחלטה מחייבת על שינוי סדרי עדיפויות ותוספות תקציב לביטחון.",
+      "finding_type": "NOT_EXECUTABLE_PAPER_PLAN",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-PMO", "ORG-CABINET"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["NATIONAL_STRATEGY", "ECONOMY_BUDGET"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "הוא לא סיים את אשר החל ולא הביא לאישור של תפיסת ביטחון לאומי"
+    },
+    {
+      "key": "F4",
+      "statement_he": "המל\"ל לא מימש את תפקידו לפי חוק המל\"ל לבחון את תפיסת הביטחון ולהציע עדכונים, ובשנות כהונתם של ראשיו השונים לא הביא לקבינט תפיסה מעודכנת לדיון והחלטה.",
+      "finding_type": "MISSING_SINGLE_OWNER",
+      "severity": "HIGH",
+      "layer": 1,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-NSC"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["NATIONAL_STRATEGY", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "המל\"ל לא מימש את תפקידו: בשנים"
+    },
+    {
+      "key": "F5",
+      "statement_he": "בשונה ממדינות מערביות כמו בריטניה, גרמניה, צרפת, יפן וארה\"ב, הדרג המדיני בישראל לא אישר ולא פרסם מסמך תפיסה או אסטרטגיית ביטחון לאומי.",
+      "finding_type": "GAP_STRATEGY",
+      "severity": "MEDIUM",
+      "layer": 1,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-PMO", "ORG-GOV"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["NATIONAL_STRATEGY"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 11,
+      "quote": "הדרג המדיני בישראל מעולם לא אישר תפיסת ביטחון לאומי או אסטרטגיית ביטחון לאומי"
+    },
+    {
+      "key": "F6",
+      "statement_he": "בהיעדר תפיסה רשמית יכולת הדרג המדיני להכווין את צה\"ל, לאתגר אותו ולפקח עליו לוקה בחסר; בכירים לשעבר מעידים שגופי הביטחון קובעים את תוכניות העבודה וסדרי העדיפויות לפי ראייתם.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "HIGH",
+      "layer": 1,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-CABINET", "ORG-IDF", "ORG-MOD"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["NATIONAL_STRATEGY", "SECURITY", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": "דוח ועדת נגל (דצמבר 2018)",
+      "page": 11,
+      "quote": "יכולתו של הדרג המדיני להכווין את צה\"ל בראייה אסטרטגית ארוכת טווח, לאתגר אותו"
+    },
+    {
+      "key": "F7",
+      "statement_he": "צה\"ל תכנן תוכניות רב-שנתיות (תר\"ש גדעון ותנופה) ושינויי סד\"כ, כולל צמצום סד\"כ טנקים, ללא תפיסה לאומית מחייבת; תר\"ש תנופה לא אושרה בידי הדרג המדיני.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-IDF", "ORG-CABINET"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["SECURITY", "NATIONAL_STRATEGY"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 12,
+      "quote": "צה\"ל נדרש לתכנן את תוכניות העבודה שלו ואת בניין כוחו ללא תפיסת ביטחון לאומי"
+    },
+    {
+      "key": "F8",
+      "statement_he": "יכולת הדרג המדיני לתאם בין גופי הביטחון לוקה בחסר, וקיימים פערים בתיאום ובשיתוף הפעולה בין הגופים הפוגעים במיצוי היכולות המודיעיניות והמבצעיות.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "MEDIUM",
+      "layer": 5,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-CABINET", "ORG-IDF", "ORG-MOD"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["SECURITY", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 13,
+      "quote": "יכולתו של הדרג המדיני לבצע תיאום בין גופי הביטחון לוקה בחסר"
+    },
+    {
+      "key": "F9",
+      "statement_he": "ב-7.10.23 קרסו שלושה מארבעת עקרונות התפיסה הבלתי רשמית: ההרתעה (ההנחה שחמאס מורתע), ההתרעה (גופי המודיעין לא התריעו) וההגנה (קווי ההגנה נפרצו כמעט באין מפריע); הסקירה אינה קובעת את הסיבות או האחריות.",
+      "finding_type": "GAP_SCENARIO_NOT_COVERED",
+      "severity": "CRITICAL",
+      "layer": 7,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": null,
+      "orgs": ["ORG-IDF", "ORG-CABINET", "ORG-PMO"],
+      "places": ["עוטף עזה"],
+      "population_groups": ["RESIDENTS_SOUTH", "HOSTAGES_AND_FAMILIES", "VICTIMS_AND_BEREAVED"],
+      "domains": ["SECURITY", "NATIONAL_STRATEGY"],
+      "figures": [
+        {"value": 1200, "unit": "PERSONS", "measure_he": "נרצחים ב-7.10.23 (יותר מ-1,200)", "as_of": "2023-10-07"},
+        {"value": 251, "unit": "PERSONS", "measure_he": "חטופים לרצועת עזה (OCR לא ודאי: 751)", "as_of": "2023-10-07"}
+      ],
+      "repeat_of": null,
+      "page": 13,
+      "quote": "קריסה באחת של שלושה עקרונות יסוד: ההרתעה, ההתרעה וההגנה"
+    },
+    {
+      "key": "F10",
+      "statement_he": "הדרג המדיני והביטחוני הצהירו חודשים לפני המתקפה שחמאס מורתע, מרוסן ואינו חותר למלחמה, וסברו שטכנולוגיה וחומה מגינה יספקו התרעה והגנה; הנחות אלו קרסו ב-7.10.",
+      "finding_type": "GAP_SCENARIO_NOT_COVERED",
+      "severity": "CRITICAL",
+      "layer": 7,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": null,
+      "orgs": ["ORG-PMO", "ORG-IDF", "ORG-MOD"],
+      "places": ["רצועת עזה"],
+      "population_groups": [],
+      "domains": ["SECURITY", "NATIONAL_STRATEGY"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 14,
+      "quote": "ולפיה ארגון החמאס מורתע מעימות עם מדינת ישראל."
+    },
+    {
+      "key": "F11",
+      "statement_he": "הסתמכות על התרעה ללא היערכות מספקת להגנה על הגבולות היא איזון שגוי בין עקרונות התפיסה; קו המגע עלול להיפרץ ולא תמיד תהיה התרעה.",
+      "finding_type": "GAP_STRATEGY",
+      "severity": "HIGH",
+      "layer": 1,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": null,
+      "orgs": ["ORG-CABINET", "ORG-IDF"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["SECURITY", "NATIONAL_STRATEGY"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 15,
+      "quote": "הישענות על התרעה ללא היערכות מספקת להגנה על גבולות המדינה עלולה להביא לתוצאות טרגיות"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "ראש הממשלה יוביל עם הקבינט המדיני-ביטחוני או הממשלה תהליך סדור לגיבוש תפיסת ביטחון לאומי כתובה, יביא אותה לאישור ויתן לה תוקף רשמי; התפיסה תכלול אינטרסים, יעדי-על, איומים, יכולות וסדרי עדיפויות.",
+      "directed_to": ["ORG-PMO", "ORG-CABINET", "ORG-GOV"],
+      "addresses": ["F1", "F2", "F3", "F5"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 16,
+      "quote": "תהליך סדור של גיבוש תפיסת ביטחון לאומי כתובה, להביא לאישורה ולתת לה תוקף רשמי"
+    },
+    {
+      "key": "R2",
+      "action_he": "ראש הממשלה ידרוש מהמל\"ל להציג את ממצאי בחינתו, וראש המל\"ל יקיים את התהליכים כדי שהקבינט ידון ויחליט בהצעת עדכון התפיסה; יש לבחון אם דרושים למל\"ל משאבים נוספים.",
+      "directed_to": ["ORG-NSC", "ORG-PMO"],
+      "addresses": ["F4"],
+      "intervention_type": ["ESCALATE"],
+      "urgency": "HIGH",
+      "page": 16,
+      "quote": "על ראש המל\"ל לקיים את כל התהליכים הנדרשים כדי שהקבינט המדיני-ביטחוני ידון בהצעתו"
+    },
+    {
+      "key": "R3",
+      "action_he": "לפרסם את התפיסה הרשמית לציבור בחתימת ראש הממשלה (בכפוף לחיסיון) ולבחון אותה מעת לעת, כחלק מעקרון האחריותיות.",
+      "directed_to": ["ORG-PMO"],
+      "addresses": ["F5"],
+      "intervention_type": ["DETECT"],
+      "urgency": "MEDIUM",
+      "page": 16,
+      "quote": "ראש הממשלה יפרסם אותה לציבור בחתימתו בכפוף לכללי החיסיון"
+    },
+    {
+      "key": "R4",
+      "action_he": "להשתמש בתפיסה המאושרת כמצפן להכוונת גופי הביטחון: בניין הכוח והפעלתו, הקצאת תקציבים, בדיקת התר\"ש מול היעדים, תיאום בין הגופים ושפה משותפת.",
+      "directed_to": ["ORG-CABINET", "ORG-GOV", "ORG-IDF", "ORG-MOD"],
+      "addresses": ["F6", "F7", "F8"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 17,
+      "quote": "ישתמשו בה כמצפן להכוונת כלל גופי הביטחון לרבות צה\"ל"
+    },
+    {
+      "key": "R5",
+      "action_he": "במסגרת גיבוש התפיסה לבחון את האיזון הנכון בין עקרונות ההרתעה, ההתרעה וההגנה, מתוך הבנה שלא תמיד תהיה התרעה ושקו המגע עלול להיפרץ.",
+      "directed_to": ["ORG-PMO", "ORG-CABINET"],
+      "addresses": ["F9", "F10", "F11"],
+      "intervention_type": ["PREVENT", "BLOCK"],
+      "urgency": "HIGH",
+      "page": 17,
+      "quote": "את האיזונים הנכונים בין עקרון ההרתעה, עקרון ההתרעה ועקרון ההגנה"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "המבקר מציין את חקיקת חוק אסטרטגיית הביטחון הלאומי, התשפ\"ה-2025, שמחייב את המל\"ל לגבש הצעת אסטרטגיה ואת הממשלה לאשרה בתוך חמישה חודשים מכינון ממשלה חדשה.",
+      "orgs": ["ORG-NSC", "ORG-KNESSET"],
+      "page": 15,
+      "quote": "חקיקתו של חוק אסטרטגיית הביטחון הלאומי, התשפ\"ה-2025 שחוקק ביוני 2025"
+    }
+  ],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "ועדת וינוגרד קבעה בינואר 2008 שאחד הכשלים העיקריים היה היעדר נכונות לעדכן את התפיסה המדינית-ביטחונית, והמליצה שהדרג המדיני ידרוש ויאשר מסמכי יסוד אסטרטגיים.",
+      "year": 2008,
+      "by": "ועדת וינוגרד",
+      "acted_upon": "PARTIAL",
+      "page": 3,
+      "quote": "אחד הכשלים העיקריים של ישראל היה חוסר הנכונות שלה לעדכן את"
+    },
+    {
+      "key": "W2",
+      "statement_he": "דוח ועדת נגל (דצמבר 2018) קבע שהכיוונים בתוכניות העבודה של צה\"ל מוכוונים בעיקר בידי ראשי מערכת הביטחון והשפעת הדרג המדיני אינה מספקת.",
+      "year": 2018,
+      "by": "ועדת נגל",
+      "acted_upon": "UNKNOWN",
+      "page": 13,
+      "quote": "ההשפעה של הדרג המדיני אינה מספקת, והיא ממוקדת בתחומים מצומצמים מאוד"
+    }
+  ],
+  "assumptions": [
+    {"key": "A1", "statement_he": "חמאס מורתע, מרוסן ואינו חותר למלחמה.", "status": "REFUTED", "criticality": "CRITICAL", "page": 14},
+    {"key": "A2", "statement_he": "גופי המודיעין יספקו התרעה על מתקפה.", "status": "REFUTED", "criticality": "CRITICAL", "page": 14},
+    {"key": "A3", "statement_he": "מערך ההגנה בגבול עזה (מכשול, חומה, אוגדה מרחבית וטכנולוגיה) יבלום חדירה.", "status": "REFUTED", "criticality": "CRITICAL", "page": 14}
+  ],
+  "legal_bases": [
+    {"ref_he": "חוק המטה לביטחון לאומי, התשס\"ח-2008", "basis_type": "PRIMARY_LAW", "year": 2008, "page": 4},
+    {"ref_he": "חוק אסטרטגיית הביטחון הלאומי, התשפ\"ה-2025", "basis_type": "PRIMARY_LAW", "year": 2025, "page": 15}
+  ],
+  "systems": [],
+  "programs": [
+    {"name_he": "תר\"ש תנופה (תוכנית רב-שנתית של צה\"ל)", "owner": "ORG-IDF", "budget_nis": null, "page": 12},
+    {"name_he": "תפיסת הביטחון הלאומי 2030 (יוזמת ראש הממשלה)", "owner": "ORG-PMO", "budget_nis": null, "page": 9}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "היעדר תפיסה רשמית וסדורה מותיר את קביעת סדרי העדיפויות לגופי הביטחון עצמם ומחליש את אחריותיות הדרג המדיני.", "from": ["F1", "F6", "F7"]},
+    {"key": "L2", "statement_he": "תפיסה שמבוססת על התרעה והרתעה בלבד, בלי הגנה עצמאית ובדיקה תקופתית של ההנחות, חשופה לקריסה.", "from": ["F9", "F10", "F11"]}
+  ]
+}

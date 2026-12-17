@@ -1,0 +1,82 @@
+{
+  "unit": "ברוקדייל - בריאות הנפש במלחמה ודפוסי פנייה לטיפול",
+  "review": {
+    "review_type": "RESEARCH",
+    "issuer": "NEW:מאיירס-ג'וינט-מכון ברוקדייל",
+    "published_at": "2024-10",
+    "audit_period": "01.2024–10.2024",
+    "summary_he": "תקציר מחקר פאנל מייצג בשלוש נקודות זמן (ינואר, אפריל וספטמבר-אוקטובר 2024) שבחן את הצורך בטיפול נפשי, את הפנייה לטיפול ואת קבלתו. נמצא ששיעור ניכר מבעלי התסמינים החמורים חשים צורך בטיפול אך אינם פונים, ושהפער גדל לאורך זמן.",
+    "domains": ["MENTAL_HEALTH"],
+    "audited_orgs": []
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "מבין בעלי התסמינים החמורים (חוצי סף קליני) שיעור גבוה חש צורך בטיפול נפשי אך אינו פונה לקבלתו, ושיעור הפנייה והקבלה עולה עם חומרת התסמינים; הפער בין חוצי הסף לכלל האוכלוסייה גדל בין נקודות הזמן.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOH"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["MENTAL_HEALTH"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 1,
+      "quote": "שיעור גבוה יותר של פנייה לטיפול נפשי קשור לחומרת"
+    },
+    {
+      "key": "F2",
+      "statement_he": "בקרב מי שחשו צורך בטיפול ולא פנו, סיבות אי-הפנייה כללו מחסומי נגישות: אי-יכולת לשלם, זמני המתנה ארוכים, והיעדר מטפל קרוב לבית.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOH"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["MENTAL_HEALTH"],
+      "figures": [
+        {"value": 18, "unit": "PERCENT", "measure_he": "לא יכלו לשלם עבור העזרה (OCR לא ודאי)", "as_of": "2024-10"},
+        {"value": 17, "unit": "PERCENT", "measure_he": "זמני המתנה ארוכים מדי (OCR לא ודאי)", "as_of": "2024-10"}
+      ],
+      "repeat_of": null,
+      "page": 1,
+      "quote": "לא יכולתי לשלם עבור העזרה זמני המתנה ארוכבים מדי לא היה מטפל קרוב לביתי"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "לאתר באופן יזום את בעלי התסמינים החמורים שחשים צורך בטיפול ואינם פונים, ולפנות אליהם.",
+      "directed_to": ["ORG-MOH"],
+      "addresses": ["F1"],
+      "intervention_type": ["DETECT"],
+      "urgency": "HIGH",
+      "page": 1,
+      "quote": "יש לפעול לאיתורם ולפנייה יזומה אליהם"
+    },
+    {
+      "key": "R2",
+      "action_he": "להרחיב את היקף וסוג המענים בשירות הציבורי ולהנגיש אותם, בעיקר למי שאינם פונים למסגרות הקיימות.",
+      "directed_to": ["ORG-MOH"],
+      "addresses": ["F1", "F2"],
+      "intervention_type": ["MITIGATE"],
+      "urgency": "HIGH",
+      "page": 1,
+      "quote": "יש להוסיף ולהרחיב את היקף וסוג המענים בשירות הציבורי ולהנגישם"
+    }
+  ],
+  "positive_aspects": [],
+  "prior_warnings": [],
+  "assumptions": [],
+  "legal_bases": [],
+  "systems": [],
+  "programs": [],
+  "lessons": [
+    {"key": "L1", "statement_he": "תסמינים נפשיים חמורים אינם מבטיחים פנייה לטיפול; נדרשת פנייה יזומה והנגשה כלכלית ומרחבית של טיפול.", "from": ["F1", "F2"]}
+  ]
+}

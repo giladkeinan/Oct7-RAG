@@ -1,0 +1,221 @@
+{
+  "unit": "2026-Infrastructure-102",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": "2026-02",
+    "audit_period": "08.2024–12.2024",
+    "summary_he": "הדוח בדק את היערכות מגזר החשמל למלחמה לפני פרוץ חרבות ברזל ואת הפעולות במהלכה. נמצא שמשרד האנרגיה לא עדכן את עקרונות המדיניות להיערכות לחירום מאז 2019, שהאחריות לרכש סולר לא הועברה מחברת החשמל לנוגה, ושנמצאו ליקויים בחיבור תחנות כוח למערכת הולכת הסולר, במגזר הפחם ובהכשרות.",
+    "domains": ["ENERGY_INFRASTRUCTURE", "EMERGENCY_MANAGEMENT"],
+    "audited_orgs": ["NEW:משרד האנרגיה והתשתיות", "ORG-NEMA", "NEW:נוגה - מנהל מערכת החשמל", "NEW:רשות החשמל", "NEW:רשות החברות הממשלתיות", "NEW:חברת החשמל"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "משרד האנרגיה לא עדכן את עקרונות המדיניות להיערכות מגזר החשמל לחירום מאז 2016; בפרוץ המלחמה חלו עקרונות שאושרו ב-2019 שלא שיקפו תוספת של כ-1,000 מגה-וואט בתחנות גז טבעי ובנייה של תחנות פרטיות.",
+      "finding_type": "GAP_PLAN_OUTDATED",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "STALE",
+      "phase": null,
+      "orgs": ["NEW:משרד האנרגיה והתשתיות"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["ENERGY_INFRASTRUCTURE", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 1000, "unit": "COUNT", "measure_he": "תוספת נטו של מגה-וואט בתחנות ייצור מבוססות גז טבעי שלא באה לידי ביטוי בעקרונות", "as_of": "2023-10"}
+      ],
+      "repeat_of": null,
+      "page": 3,
+      "quote": "had not revised the relevant policy principles"
+    },
+    {
+      "key": "F2",
+      "statement_he": "האחריות לרכש, אחסון וחלוקת סולר למגזר החשמל לא הועברה מחברת החשמל לנוגה כנדרש בהחלטת הממשלה מ-2018 ובמסגרת הרפורמה, גם בדצמבר 2024; משרד האנרגיה, רשות החברות ומשרד האוצר לא השלימו את הגדלת ההון של נוגה.",
+      "finding_type": "GAP_STRATEGY",
+      "severity": "HIGH",
+      "layer": 1,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["NEW:משרד האנרגיה והתשתיות", "ORG-MOF", "NEW:רשות החברות הממשלתיות", "NEW:נוגה - מנהל מערכת החשמל", "NEW:חברת החשמל"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["ENERGY_INFRASTRUCTURE", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 3, "unit": "YEARS", "measure_he": "שנים מאז הקמת נוגה ועד מועד סיום הביקורת", "as_of": "2024-12"},
+        {"value": 6, "unit": "YEARS", "measure_he": "שנים מאז גיבוש רפורמת החשמל ועד מועד סיום הביקורת", "as_of": "2024-12"}
+      ],
+      "repeat_of": null,
+      "page": 4,
+      "quote": "had not yet been transferred to NOGA"
+    },
+    {
+      "key": "F3",
+      "statement_he": "נמצאו ליקויים בהיערכות מגזר הסולר בתחילת המלחמה, בחיבור כמה תחנות כוח למערכת הולכת הסולר, בענף הפחם ובהכשרת גורמים מסוימים למצבי חירום.",
+      "finding_type": "GAP_PREPAREDNESS",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["NEW:משרד האנרגיה והתשתיות", "NEW:נוגה - מנהל מערכת החשמל", "NEW:חברת החשמל"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["ENERGY_INFRASTRUCTURE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 4,
+      "quote": "Deficiencies were identified in this regard"
+    },
+    {
+      "key": "F4",
+      "statement_he": "בפרוץ המלחמה כמחצית מהייצור כבר הייתה בידי יצרנים פרטיים, ושיעור הייצור של חברת החשמל במגמת ירידה, אך האחריות לרכש הסולר נותרה בידי חברת החשמל.",
+      "finding_type": "OTHER",
+      "severity": "MEDIUM",
+      "layer": 1,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["NEW:חברת החשמל", "NEW:נוגה - מנהל מערכת החשמל"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["ENERGY_INFRASTRUCTURE"],
+      "figures": [
+        {"value": 44, "unit": "PERCENT", "measure_he": "חלק יצרני החשמל הפרטיים בחשמל שנצרך במשק ב-2023 (לפי הרקע)", "as_of": "2023"}
+      ],
+      "repeat_of": null,
+      "page": 4,
+      "quote": "with approximately half of the production managed by private electricity producers"
+    },
+    {
+      "key": "F5",
+      "statement_he": "ייתכן שתוצאות המלחמה יצרו תפיסה שהאיום על מגזר החשמל פחת וכך יפחת הדחיפות בהיערכות; עם זאת נותרו ליקויים שלא תוקנו אחרי פרוץ המלחמה למרות צעדי עזר שננקטו.",
+      "finding_type": "OTHER",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["NEW:משרד האנרגיה והתשתיות", "NEW:נוגה - מנהל מערכת החשמל", "NEW:רשות החשמל", "NEW:חברת החשמל"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["ENERGY_INFRASTRUCTURE", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "may have fostered a perception that the threat to the electricity sector had lessened"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "כל הגופים שנבדקו יפעלו מיד לתיקון הליקויים שהועלו כדי לשפר היערכות ומוכנות לחירום.",
+      "directed_to": ["NEW:משרד האנרגיה והתשתיות", "NEW:נוגה - מנהל מערכת החשמל", "NEW:רשות החשמל", "NEW:חברת החשמל"],
+      "addresses": ["F3", "F5"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 5,
+      "quote": "must take prompt action to rectify the identified deficiencies"
+    },
+    {
+      "key": "R2",
+      "action_he": "נוגה תטפל מיד בכל הפערים שזיהתה בעצמה ושהועלו בדוח, תגדיר השקעות הנדרשות במגזר להיערכות לחירום ותייעץ מראש לשר האנרגיה בעניין אספקה חיונית לחירום.",
+      "directed_to": ["NEW:נוגה - מנהל מערכת החשמל"],
+      "addresses": ["F3"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 5,
+      "quote": "NOGA Company must promptly address all gaps it itself has identified"
+    },
+    {
+      "key": "R3",
+      "action_he": "משרד האנרגיה יקבע הנחיות ונהלים מקיפים לעדכון עקרונות המדיניות, כולל לוחות זמנים לבחינה תכופה יותר.",
+      "directed_to": ["NEW:משרד האנרגיה והתשתיות"],
+      "addresses": ["F1"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 5,
+      "quote": "establish comprehensive guidelines and operational"
+    },
+    {
+      "key": "R4",
+      "action_he": "נוגה תסיק מסקנות ממלחמת חרבות ברזל ותבחן באופן סדיר את הצרכים המשתנים של מגזר החשמל.",
+      "directed_to": ["NEW:נוגה - מנהל מערכת החשמל"],
+      "addresses": ["F5"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 5,
+      "quote": "NOGA Company should draw conclusions from the Swords of Iron War"
+    },
+    {
+      "key": "R5",
+      "action_he": "חברת החשמל תמשיך באחריותה לרכש סולר ולהגדלת המלאי המקומי לחירום עד העברה רשמית לנוגה.",
+      "directed_to": ["NEW:חברת החשמל"],
+      "addresses": ["F2"],
+      "intervention_type": ["BACKUP"],
+      "urgency": "HIGH",
+      "page": 5,
+      "quote": "must persist in fulfilling its responsibility for the procurement of diesel"
+    },
+    {
+      "key": "R6",
+      "action_he": "משרד האנרגיה, משרד האוצר, רשות החברות ונוגה ישתפו פעולה ליצירת התנאים להעברת אחריות רכש הסולר מחברת החשמל לנוגה.",
+      "directed_to": ["NEW:משרד האנרגיה והתשתיות", "ORG-MOF", "NEW:רשות החברות הממשלתיות", "NEW:נוגה - מנהל מערכת החשמל"],
+      "addresses": ["F2"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 5,
+      "quote": "must collaborate and act to achieve the necessary conditions for this transfer"
+    },
+    {
+      "key": "R7",
+      "action_he": "שר האנרגיה יורה למשרדו לגבש עם נוגה תוכנית מקיפה לסגירת הפערים עם מנגנוני מעקב אחר ביצועה, ומשרד האנרגיה ונוגה יפקחו על הגורמים במגזר.",
+      "directed_to": ["NEW:משרד האנרגיה והתשתיות", "NEW:נוגה - מנהל מערכת החשמל"],
+      "addresses": ["F3", "F5"],
+      "intervention_type": ["DETECT", "PREVENT"],
+      "urgency": "HIGH",
+      "page": 6,
+      "quote": "preparing a comprehensive plan aimed at rectifying the gaps and shortcomings"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "מבקר המדינה ציין לטובה את פעולות רשות החשמל והחשב הכללי להגברת הוודאות הפיננסית של חברת החשמל ונוגה במהלך המלחמה, ואת הסדרת הוצאות רכש וציוד חירום בהנחיות שר האנרגיה.",
+      "orgs": ["NEW:רשות החשמל", "ORG-MOF", "NEW:משרד האנרגיה והתשתיות"],
+      "page": 4,
+      "quote": "favorably notes the initiatives undertaken by the Electricity Authority and the Accountant General"
+    },
+    {
+      "statement_he": "מבקר המדינה שיבח את מסירות עובדי חברת החשמל בתיקון תקלות, לעיתים בסיכון אישי, כשארבעה מהם נהרגו ואחרים נפצעו.",
+      "orgs": ["NEW:חברת החשמל"],
+      "page": 2,
+      "quote": "commends the commitment demonstrated by the employees of the IEC"
+    }
+  ],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "רפורמת החשמל והחלטת הממשלה משנת 2018 קבעו שהאחריות לרכש סולר תועבר לנוגה בהקדם האפשרי; ההחלטה לא יושמה.",
+      "year": 2018,
+      "by": "ORG-GOV",
+      "acted_upon": "NO",
+      "page": 4,
+      "quote": "to be delegated from the Israel Electric Corporation to NOGA as expeditiously as possible"
+    }
+  ],
+  "assumptions": [
+    {
+      "key": "A1",
+      "statement_he": "עקרונות המדיניות מ-2019 הניחו מבנה מגזר חשמל שלא כלל תוספת תחנות גז טבעי ויצרנים פרטיים; ההנחה התיישנה.",
+      "status": "REFUTED",
+      "criticality": "MEDIUM",
+      "page": 3
+    }
+  ],
+  "legal_bases": [
+    {"ref_he": "רפורמת החשמל והחלטת ממשלה משנת 2018 בדבר העברת האחריות לרכש סולר לנוגה", "basis_type": "GOV_DECISION", "year": 2018, "page": 4},
+    {"ref_he": "רישיון ניהול המערכת של נוגה - סמכות רשות החשמל (Power Authority) בחירום", "basis_type": "LICENSE", "year": 2021, "page": 2}
+  ],
+  "systems": [],
+  "programs": [],
+  "lessons": [
+    {"key": "L1", "statement_he": "מדיניות היערכות מגזר החשמל חייבת להתעדכן באופן סדיר עם שינוי מבנה המגזר, והעברת אחריות מרכזית (כמו רכש סולר) חייבת להיות מלווה במימון ובמועדים כדי שלא תיוותר בגוף ישן.", "from": ["F1", "F2"]}
+  ]
+}

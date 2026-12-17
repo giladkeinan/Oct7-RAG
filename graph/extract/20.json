@@ -1,0 +1,340 @@
+{
+  "unit": "2025.12-76B-105-Hagana",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": "2025-12",
+    "audit_period": "08.2024–12.2024 (השלמה 01.2025)",
+    "summary_he": "ביקורת מעקב על ההיערכות להגנה על מתקנים חיוניים בגופים מסוימים מפני טילים, רקטות ואיומים אוויריים. עד פרוץ המלחמה לא תוקן אף אחד מחמשת הליקויים שנבדקו, ובמהלכה תוקנו במידה מועטה בלבד; בחלק מהפרטים הדוח פורסם בחלקים מטעמי ביטחון המדינה.",
+    "domains": ["PROTECTION", "CRITICAL_INFRASTRUCTURE", "GOVERNANCE"],
+    "audited_orgs": ["ORG-MOD", "ORG-IDF", "ORG-NSC", "ORG-NEMA", "ORG-MOF"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "עד פרוץ המלחמה לא מיפה משרד הביטחון את המתקנים החיוניים בגופים מסוימים שיש להגן עליהם, ולא הכין תוכנית עבודה רב-שנתית למיגונם, אף שהאיום האווירי בידי האויב היה נרחב.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "CRITICAL",
+      "layer": 7,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOD"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["PROTECTION", "CRITICAL_INFRASTRUCTURE"],
+      "figures": [],
+      "repeat_of": "דוח מבקר המדינה 2020 על ההיערכות להגנה על מתקנים חיוניים",
+      "page": 4,
+      "quote": "משהב\"ט לא מיפה את המתקנים החיוניים שנדרש למגנם, וממילא גם לא הכין תוכנית"
+    },
+    {
+      "key": "F2",
+      "statement_he": "פניות חוזרות של גורם מסוים לשרי הביטחון בשנים 2019-2022 לקידום מיגון המתקנים הקריטיים בגוף שלו, כולל הקצאת משאבים, לא נענו, והגוף נותר בפערי מיגון משמעותיים (OCR לא ודאי בשנים).",
+      "finding_type": "GAP_DECISION_LATENCY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOD", "ORG-IDF"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["PROTECTION", "CRITICAL_INFRASTRUCTURE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 4,
+      "quote": "ונשנות של גורם מסוים לשרי הביטחון בשנים 7039 - 2022 בדבר הצורך בקידום פתרונות"
+    },
+    {
+      "key": "F3",
+      "statement_he": "גם לאחר פרוץ המלחמה לא ביצעו משרד הביטחון וצה\"ל עבודה משותפת להגדרת המתקנים החיוניים, והמיפוי ותוכנית העבודה לא הושלמו; רק בדצמבר 2024, עם סיום הביקורת, הונחה הקמת צוות בנושא.",
+      "finding_type": "GAP_DECISION_LATENCY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOD", "ORG-IDF"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["PROTECTION", "CRITICAL_INFRASTRUCTURE"],
+      "figures": [],
+      "repeat_of": "דוח מבקר המדינה 2020 על ההיערכות להגנה על מתקנים חיוניים",
+      "page": 4,
+      "quote": "ביקורת המעקב, הנחה מנכ\"ל משהב\"ט על הקמת צוות בנושא מיגון של מתקנים חיוניים."
+    },
+    {
+      "key": "F4",
+      "statement_he": "בעקבות הנחיית ראש הממשלה מנובמבר 2023 ביקש ראש המל\"ל ביוני 2024 את התייחסות משרד הביטחון עד יולי 2024; המשרד העביר אותה רק בינואר 2025, ותוכנית המיגון בגוף המסוים טרם הושלמה, כולל תקצובה.",
+      "finding_type": "GAP_DECISION_LATENCY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "STALE",
+      "phase": "PHS-4",
+      "orgs": ["ORG-NSC", "ORG-MOD", "ORG-PMO"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["PROTECTION", "CRITICAL_INFRASTRUCTURE"],
+      "figures": [
+        {"value": 6, "unit": "MONTHS", "measure_he": "איחור משרד הביטחון בהעברת חוות דעת למל\"ל (כחצי שנה)", "as_of": "2025-01"}
+      ],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "דעתו למל\"ל."
+    },
+    {
+      "key": "F5",
+      "statement_he": "בין ינואר 2019 לדצמבר 2024 עברה האחריות למיגון בין כמה גורמים במשרד הביטחון, אך מנה\"ר, אגף התכנון ורח\"ל לא מימשו אותה ואינם רואים עצמם אחראים, ולכן לא התקבלו החלטות.",
+      "finding_type": "MISSING_SINGLE_OWNER",
+      "severity": "HIGH",
+      "layer": 1,
+      "gap_type": "SPOF",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOD", "ORG-NEMA"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["PROTECTION", "CRITICAL_INFRASTRUCTURE", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "אינם רואים בעצמם אחראים על נושא זה וממילא לא פעלו לקידומו. פער זה גרם לאי-קבלת"
+    },
+    {
+      "key": "F6",
+      "statement_he": "מהסתיימות הביקורת הקודמת (אפריל 2019) ועד פרוץ המלחמה לא הציע המל\"ל לראש הממשלה להעלות לקבינט המדיני-ביטחוני את סוגיית ההיערכות להגנה על המתקנים החיוניים ומיגונם, והנושא לא נדון.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-NSC", "ORG-CABINET", "ORG-PMO"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["PROTECTION", "CRITICAL_INFRASTRUCTURE", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": "דוח מבקר המדינה 2020 על ההיערכות להגנה על מתקנים חיוניים",
+      "page": 5,
+      "quote": "בענייני החוצ והביטחון וכגוף שמציע לראש הממשלה סדר יום ונושאים"
+    },
+    {
+      "key": "F7",
+      "statement_he": "המל\"ל קיים דיון ייעודי ראשון בנושא רק לאחר פרוץ המלחמה, בהתערבות ראש הממשלה ופנייה בדצמבר 2023, אך לא נקבע מתווה, ועד סוף הביקורת לא הושלמה בחינה מקיפה והנושא לא הועלה לקבינט.",
+      "finding_type": "GAP_DECISION_LATENCY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-3",
+      "orgs": ["ORG-NSC", "ORG-CABINET", "ORG-PMO"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["PROTECTION", "CRITICAL_INFRASTRUCTURE", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "קיים המל\"ל לראשונה דיון ייעודי בנושא מיגון המתקנים החיוניים, אך טרם נקבע"
+    },
+    {
+      "key": "F8",
+      "statement_he": "נכון לדצמבר 2024 משרד הביטחון לא פעל לפתרון סוגיית מימון המיגון, כולל העלאתה לממשלה, ולא ביצע את עבודת המטה שהנחה המל\"ל לקביעת קריטריונים להשתתפות המדינה.",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOD", "ORG-NSC"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["PROTECTION", "ECONOMY_BUDGET", "CRITICAL_INFRASTRUCTURE"],
+      "figures": [],
+      "repeat_of": "דוח מבקר המדינה 2020 על ההיערכות להגנה על מתקנים חיוניים",
+      "page": 6,
+      "quote": "משהב\"ט לא פעל למציאת פתרון לסוגיית"
+    },
+    {
+      "key": "F9",
+      "statement_he": "המל\"ל, משרד הביטחון, משרד האוצר וגורם רגולטורי לא הגיעו לסיכום על מקור התקציב למיגון: משרד הביטחון טוען שאין לו מקורות, והאוצר סבור שהמימון מגופים מסוימים או מתקציב הביטחון.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "AMBIGUOUS",
+      "phase": "PHS-4",
+      "orgs": ["ORG-NSC", "ORG-MOD", "ORG-MOF"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["PROTECTION", "ECONOMY_BUDGET", "CRITICAL_INFRASTRUCTURE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "הגיעו לסיכום לגבי המקור התקציבי למיגון המתקנים החיוניים בגופים מסוימים, וכי"
+    },
+    {
+      "key": "F10",
+      "statement_he": "הצעת חוק העורף לשעת חירום, שהופצה לראשונה בפברואר 2011, נמצאת בשלבים מקדמיים כ-14 שנים אחר כך ואין צפי לסיום החקיקה, אף שמשרד הביטחון מייחס לה חשיבות להסדרת האחריות למיגון.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOD", "ORG-GOV"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["PROTECTION", "LEGISLATION", "CRITICAL_INFRASTRUCTURE"],
+      "figures": [
+        {"value": 14, "unit": "YEARS", "measure_he": "שנים מהפצת הצעת חוק העורף לראשונה ועד סיום הביקורת", "as_of": "2024-12"}
+      ],
+      "repeat_of": "דוח מבקר המדינה 2020 על ההיערכות להגנה על מתקנים חיוניים",
+      "page": 7,
+      "quote": "החיוניים בגופים מסוימים מפני איומים אוויריים לרבות מיגונם, ואף שחלפו כ-14 שנים ממועד"
+    },
+    {
+      "key": "F11",
+      "statement_he": "אין החלטת ממשלה הקובעת מנגנון דומה לוועדה הבין-משרדית של 2011 לטיפול במתקנים חיוניים בגופים מסוימים, והמתקנים לא נכללו בהחלטה; היעדר הסדרה עלול למנוע קידום המיגון.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-GOV", "ORG-NEMA", "ORG-MOD"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["PROTECTION", "LEGISLATION", "CRITICAL_INFRASTRUCTURE"],
+      "figures": [],
+      "repeat_of": "דוח מבקר המדינה 2020 על ההיערכות להגנה על מתקנים חיוניים",
+      "page": 7,
+      "quote": "החלטת ממשלה מקבילה הקובעת מנגנון"
+    },
+    {
+      "key": "F12",
+      "statement_he": "עד פרוץ המלחמה לא תוקן אף אחד מחמשת הליקויים שנבדקו, ובמהלכה תוקנו במידה מועטה בלבד או לא תוקנו; שר הביטחון ומנכ\"ל משרד הביטחון לא קידמו את הנושא מעבר לפעולות נקודתיות.",
+      "finding_type": "GAP_REPEAT_FINDING",
+      "severity": "CRITICAL",
+      "layer": 9,
+      "gap_type": "MISSING",
+      "phase": "PHS-6",
+      "orgs": ["ORG-MOD", "ORG-IDF", "ORG-NSC", "ORG-NEMA"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["PROTECTION", "GOVERNANCE", "CRITICAL_INFRASTRUCTURE"],
+      "figures": [
+        {"value": 5, "unit": "COUNT", "measure_he": "ליקויים עיקריים שנבדקו בביקורת המעקב; אף אחד לא תוקן עד פרוץ המלחמה", "as_of": "2023-10"}
+      ],
+      "repeat_of": "דוח מבקר המדינה 2020 על ההיערכות להגנה על מתקנים חיוניים",
+      "page": 9,
+      "quote": "ברזל לא תוקן שום ליקוי מחמשת הליקויים שנבדקו במסגרת ביקורת המעקב, ובמהלך המלחמה"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "שר הביטחון יורה למנכ\"ל משרד הביטחון ולרמטכ\"ל לקדם מיפוי של המתקנים החיוניים ולגבש המלצה לתוכנית עבודה רב-שנתית למיגונם, בשקלול עלות-תועלת.",
+      "directed_to": ["ORG-MOD", "ORG-IDF"],
+      "addresses": ["F1", "F2", "F3"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "CRITICAL",
+      "page": 8,
+      "quote": "על שר הביטחון להנחות את מנכ\"ל משהב\"ט ואת הרמטכ\"ל לפעול לקידום מיפוי המתקנים"
+    },
+    {
+      "key": "R2",
+      "action_he": "שר הביטחון יגדיר את חלוקת הסמכות והאחריות בין גורמי מערכת הביטחון, כולל רח\"ל וצה\"ל, לגבי המיגון הפיזי, ויעגן אותה בהוראות הגופים.",
+      "directed_to": ["ORG-MOD", "ORG-NEMA", "ORG-IDF"],
+      "addresses": ["F5"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 8,
+      "quote": "על שר הביטחון להגדיר את חלוקת הסמכות והאחריות בין גורמי מעהב\"ט, ובכללם רח\"ל וצה\"ל,"
+    },
+    {
+      "key": "R3",
+      "action_he": "ראש המל\"ל ושר הביטחון יורו להשלים ולבצע את תוכנית המיגון של הגוף המסוים, ולבחון במשותף את צורכי המיגון ביתר הגופים הרלוונטיים.",
+      "directed_to": ["ORG-NSC", "ORG-MOD"],
+      "addresses": ["F4", "F7"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 8,
+      "quote": "על ראש המל\"ל ושר הביטחון להנחות על השלמת גיבוש תוכנית המיגון של גוף מסוים ועל"
+    },
+    {
+      "key": "R4",
+      "action_he": "ראש המל\"ל יעלה בהקדם לראש הממשלה את סוגיית המיגון כנושא לדיון בקבינט המדיני-ביטחוני לגיבוש מדיניות כוללת.",
+      "directed_to": ["ORG-NSC", "ORG-PMO", "ORG-CABINET"],
+      "addresses": ["F6", "F7"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 8,
+      "quote": "על ראש המל\"ל להעלות בהקדם לפני ראש הממשלה, כנושא לדיון בישיבות הקבינט המדיני-"
+    },
+    {
+      "key": "R5",
+      "action_he": "המל\"ל, בשיתוף משרד הביטחון והאוצר, יוביל עבודת מטה לבחינת המודל המימוני המיטבי למיגון ויביא המלצה לקבינט.",
+      "directed_to": ["ORG-NSC", "ORG-MOD", "ORG-MOF"],
+      "addresses": ["F8", "F9"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 8,
+      "quote": "על המל\"ל להוביל בהקדם, בשיתוף משהב\"ט, שהחל לעסוק בנושא, ובשיתוף משרד האוצר"
+    },
+    {
+      "key": "R6",
+      "action_he": "שר הביטחון יבחן את אופן המשך קידום חוק העורף, בהתייחס להסתייגויות שעיכבו אותו, וידון בהסדרת המיגון הפיזי בקבינט בתיאום עם המל\"ל.",
+      "directed_to": ["ORG-MOD", "ORG-NSC", "ORG-CABINET"],
+      "addresses": ["F10", "F11"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 8,
+      "quote": "על שר הביטחון להיכנס בעובי הקורה ולהנחות על בחינת אופן"
+    },
+    {
+      "key": "R7",
+      "action_he": "ראש הממשלה יעקוב אחר מימוש הנחייתו בנוגע למיגון הגוף המסוים ויתן דעתו למיגון יתר הגופים הרלוונטיים.",
+      "directed_to": ["ORG-PMO"],
+      "addresses": ["F4", "F12"],
+      "intervention_type": ["DETECT"],
+      "urgency": "MEDIUM",
+      "page": 9,
+      "quote": "מומלל כי ראש הממשלה יעקוב אחר מימוש הנחייתו בנוגע למיגון גוף מסוים וייתן דעתו בנוגע"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "המל\"ל השתתף בפעילות הנוגעת למיגון מתקנים חיוניים מסוימים, ובעקבות הנחיית ראש הממשלה קיים בנושא דיונים.",
+      "orgs": ["ORG-NSC"],
+      "page": 5,
+      "quote": "קיים המל\"ל דיונים בנושא."
+    }
+  ],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "דוח המבקר מאוגוסט 2020 הצביע על פערים מהותיים במיגון מתקנים חיוניים בגופים מסוימים ועל היעדר מיפוי, תוכנית עבודה ומימון.",
+      "year": 2020,
+      "by": "מבקר המדינה",
+      "acted_upon": "NO",
+      "page": 3,
+      "quote": "חיוניים מפני טילים, רקטות ואיומים אוויריים נוספים\". הביקורת נעשתה בחודשים ספטמבר 2017"
+    },
+    {
+      "key": "W2",
+      "statement_he": "דוח שנתי 65ב (2014) עסק בהיערכות למיגון המתקנים הרגישים במדינת ישראל כנגד האיום עליהם.",
+      "year": 2014,
+      "by": "מבקר המדינה",
+      "acted_upon": "UNKNOWN",
+      "page": 3,
+      "quote": "\"ההיערכות למיגון המתקנים הרגישים במדינת ישראל כנגד האיום עליהם\"."
+    }
+  ],
+  "assumptions": [
+    {"key": "A1", "statement_he": "מערכות ההגנה האווירית מספקות מענה מספק למתקנים חיוניים, כך שאין צורך במיגון פיזי נרחב; ההנחה הופרכה כשהאיומים התממשו.", "status": "REFUTED", "criticality": "HIGH", "page": 6}
+  ],
+  "legal_bases": [
+    {"ref_he": "הצעת חוק היערכות העורף לשעת חירום (חוק העורף), הופצה בפברואר 2011", "basis_type": "PRIMARY_LAW", "year": 2011, "page": 7},
+    {"ref_he": "החלטת ממשלה בנושא הגנת תשתיות לאומיות חיוניות ומתקנים רגישים בישראל (2011)", "basis_type": "GOV_DECISION", "year": 2011, "page": 7}
+  ],
+  "systems": [],
+  "programs": [
+    {"name_he": "תוכנית מיגון ויתירות של מתקנים חיוניים בגוף מסוים", "owner": "ORG-NSC", "budget_nis": null, "page": 5},
+    {"name_he": "הוועדה הבין-משרדית לקביעת קריטריונים לסוגי מתקנים, הערכת סיכונים וסדרי קדימויות", "owner": "ORG-NEMA", "budget_nis": null, "page": 7}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "ליקויים שהמבקר העלה לפני המלחמה לא טופלו, ורק התממשות האיום הניעה צעדים מוגבלים, ולכן נדרש מעקב עמוק של שרים ושל ראש הממשלה אחר תיקון ליקויים.", "from": ["F1", "F6", "F12"]},
+    {"key": "L2", "statement_he": "כשאחריות מפוזרת בין גורמים ואין בעלים ברור או מקור מימון מוסכם, אי-קבלת החלטות משתקת את המיגון.", "from": ["F5", "F8", "F9"]}
+  ]
+}

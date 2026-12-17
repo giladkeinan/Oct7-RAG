@@ -1,0 +1,336 @@
+{
+  "unit": "2026-Evacuation-208",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": "2026",
+    "audit_period": "12.2023–07.2024",
+    "summary_he": "מבקר המדינה בדק את השירותים הבסיסיים והמיידיים שנתנו 14 רשויות קולטות למפונים ולמתפנים עצמאית. השירותים סופקו בעיקר בידי הרשויות, תרומות ומתנדבים; לא הופעל מערך פס\"ח, חלק מהצרכים נענו באיחור (כביסה, מדיניות ההתפנות העצמית), והמענק לרשויות היה זעום.",
+    "domains": ["EVACUATION", "LOCAL_GOVERNMENT", "CIVIL_SOCIETY", "WELFARE"],
+    "audited_orgs": ["ORG-MOIN", "ORG-MOF", "ORG-NEMA", "ORG-HFC", "ORG-PASACH", "ORG-MOTOUR", "LA:אילת", "LA:הרצליה", "LA:חיפה", "LA:טבריה", "LA:ירושלים", "LA:נוף הגליל", "LA:נתניה", "LA:רמת גן", "LA:תל אביב-יפו", "LA:זיכרון יעקב", "LA:חוף הכרמל", "LA:מטה יהודה", "LA:עמק הירדן", "LA:תמר"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "משרד הפנים לא הפעיל את מערך פינוי, סעד, חללים (פס\"ח), והטיפול במפונים ואספקת השירותים הונחו על הרשויות המקומיות והמתנדבים בכאוס; לא היה גורם ממשלתי אחר שהתכלל את המענה ויצר מעטפת אחודה.",
+      "finding_type": "MISSING_SINGLE_OWNER",
+      "severity": "CRITICAL",
+      "layer": 1,
+      "gap_type": "MISSING",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOIN", "ORG-PASACH", "ORG-NEMA"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "בהימנעותו של משרד הפנים להפעיל את מערך פס\"ח, הונחו הטיפול במפונים ואספקת השירותים"
+    },
+    {
+      "key": "F2",
+      "statement_he": "רח\"ל, פקע\"ר ומשרד הפנים לא נתנו מענה מיטבי לצרכים הבסיסיים בימים הראשונים ולשהייה ממושכת במלונות (מזון, כביסה, ביגוד, ציוד היגיינה, נגישות דיגיטלית), אף שהיה ברור שהפינוי יהיה למלונות.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-3",
+      "orgs": ["ORG-NEMA", "ORG-HFC", "ORG-MOIN"],
+      "places": [],
+      "population_groups": ["EVACUEES", "ELDERLY", "CHILDREN"],
+      "domains": ["EVACUATION", "WELFARE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "ומשרד הפנים לא נתנו מענה מיטבי להיבטים השונים הכרוכים בכך; למתן"
+    },
+    {
+      "key": "F3",
+      "statement_he": "חלק ניכר מהציוד והשירותים הבסיסיים (מזון, ביגוד, היגיינה) סופק בידי תרומות ומתנדבי החברה האזרחית בתיווך הרשויות, ולא בידי גורמים ממשלתיים.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-3",
+      "orgs": ["ORG-NGO", "ORG-MOIN"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "CIVIL_SOCIETY"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 4,
+      "quote": "האמורים סופקו באמצעות תרומות ומתנדבי החברה האזרחית, בתיווך ובסיוע של הרשות"
+    },
+    {
+      "key": "F4",
+      "statement_he": "בשבועות הראשונים הייתה שונות במספר הארוחות למפונים באותו מלון לפי יישוב המקור (שתי ארוחות מהמלון, שלישית מתרומות), והמתפנים עצמאית נדרשו לשלם על הזנתם.",
+      "finding_type": "GAP_INEQUITY",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOIN", "ORG-MOTOUR"],
+      "places": [],
+      "population_groups": ["EVACUEES", "SELF_EVACUEES"],
+      "domains": ["EVACUATION", "WELFARE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 4,
+      "quote": "המלון יחה שנבעה מהשתייכות ליישובי המקור שלהם - המלון סיפק שתי ארוחות, וחלק"
+    },
+    {
+      "key": "F5",
+      "statement_he": "רח\"ל פרסמה את המדיניות הלאומית להתפנות עצמית רק בסוף נובמבר 2023, כשלוש שנים אחרי הביקורת הקודמת, יותר מחודש וחצי אחרי תחילת המלחמה; המועד היה מאוחר מדי ולא רלוונטי למענים רבים.",
+      "finding_type": "GAP_DECISION_LATENCY",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "STALE",
+      "phase": "PHS-3",
+      "orgs": ["ORG-NEMA"],
+      "places": [],
+      "population_groups": ["SELF_EVACUEES", "EVACUEES"],
+      "domains": ["EVACUATION", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 45, "unit": "DAYS", "measure_he": "יותר מחודש וחצי מפרוץ המלחמה עד פרסום המדיניות הלאומית להתפנות עצמית", "as_of": "2023-11"}
+      ],
+      "repeat_of": "דוח מבקר המדינה על ההיערכות להגנת העורף - ביקורת מעקב (פינוי אוכלוסייה)",
+      "page": 4,
+      "quote": "פרסמה רשות החירום הלאומית (רח\"ל) את \"המדיניות הלאומית"
+    },
+    {
+      "key": "F6",
+      "statement_he": "בימים הראשונים לא ניתן מענה רשותי לשירותי כביסה, והמפונים נסמכו על מתנדבים; רק בתחילת נובמבר 2023 הודיע האוצר על מענה כספי באמצעות כרטיס נטען, והעיכוב יצר פער בשירות וחיכוכים.",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "STALE",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOF", "ORG-MOIN"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "WELFARE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "באמצעות כרטיס אשראי נטען. העיכוב בשיפוי זה יצר פערניכר בשירות, הותיר את המפונים"
+    },
+    {
+      "key": "F7",
+      "statement_he": "במלונות שקלטו מפונים במועצה האזורית תמר היו פערים גדולים בגלישה באינטרנט בין המרחבים הציבוריים לחדרים, ובעיות תשתית ורוחב פס פגעו ביכולת ללמוד ולעבוד מרחוק.",
+      "finding_type": "GAP_SERVICE_CONTINUITY",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-3",
+      "orgs": ["LA:תמר"],
+      "places": ["תמר"],
+      "population_groups": ["EVACUEES", "STUDENTS"],
+      "domains": ["EVACUATION", "INFORMATION_SYSTEMS"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "במרשתת בין המרחבים הציבוריים במלונות ובין החדרים. המועצה מסרה כי בעיות של תשתית"
+    },
+    {
+      "key": "F8",
+      "statement_he": "הוצאותיהן של כ-14 הרשויות הקולטות בחודש הראשון לרכישת ציוד בסיסי ולהצטיידות משפחות חללים לא כוסו, אף שהוגשה בקשה גמישה בהלימה להוצאות בפועל.",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOIN", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["EVACUEES", "BEREAVED_FAMILIES"],
+      "domains": ["EVACUATION", "LOCAL_GOVERNMENT", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 14, "unit": "COUNT", "measure_he": "רשויות שקלטו את מרבית המפונים מהדרום ולא קיבלו כיסוי להוצאות בחודש הראשון", "as_of": "2023-11"}
+      ],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "רכישת ציוד בסיסי למפונים והצטיידות למשפחות חללים, אף שמדובר במספר מצומצם של"
+    },
+    {
+      "key": "F9",
+      "statement_he": "מענק משרד הפנים לרשויות קולטות עמד על 5 ש\"ח ליום לאדם, חלף ארנונה; סכום זעום מול ההוצאות בפועל, שמבוסס רק על הוצאות מוניציפליות ואינו כולל רווחה וחינוך, הלנה, מזון, הסעות וחמ\"לים בשבועיים הראשונים (OCR לא ודאי).",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOIN"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "LOCAL_GOVERNMENT", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 5, "unit": "NIS", "measure_he": "מענק יומי לאדם לרשות קולטת (OCR לא ודאי)", "as_of": "2023-10"}
+      ],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "תשלום ארנונה, היה 5 ש\"ח ליום לאדם. מענק זה היה זעום למול ההוצאות בפועל והתבסס"
+    },
+    {
+      "key": "F10",
+      "statement_he": "הרשויות הקולטות הפעילו אוטונומיה וסיפקו שירותים ללא הבחנה בין מפונים מוכרים למתפנים עצמאית, ללא בחינת שאלות חבות ובטרם התקבלו החלטות ממשלה.",
+      "finding_type": "AMBIGUITY",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "AMBIGUOUS",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOIN"],
+      "places": [],
+      "population_groups": ["EVACUEES", "SELF_EVACUEES"],
+      "domains": ["EVACUATION", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "מפונים למתפנים עצמאית, והעניקו שירותים גם למי שלא הוכר כזכאי בהתאם להחלטת הממשלה."
+    },
+    {
+      "key": "F11",
+      "statement_he": "המפונים הגיעו ללא ציוד בסיסי ומסמכים, ללא היערכות מוקדמת למצב החירום בהיקף כזה; המענה הוא ללא מוכנות לספק במהירות שירותים לאלפים, כפי שעלה בקבוצות מיקוד.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "HIGH",
+      "layer": 7,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-NEMA", "ORG-MOIN"],
+      "places": [],
+      "population_groups": ["EVACUEES", "ELDERLY", "CHILDREN"],
+      "domains": ["EVACUATION", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 2,
+      "quote": "המוכנות למצב החירום בהיקף הזה והצורך לספק מהר שירותים וצרכים בסיסיים לאלפי אנשים בו"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "משרד הפנים יגדיר במפורש את השירותים הבסיסיים לאוכלוסיות שאינן יכולות להישאר בבתיהן בחירום, כולל קבוצות, היקף ואופן הבטחת אספקתם.",
+      "directed_to": ["ORG-MOIN"],
+      "addresses": ["F1", "F2", "F10", "F11"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 7,
+      "quote": "מומלל כי משרד הפנים יגדיר במפורש מהם השירותים הבסיסיים שיש להעניק לאוכלוסיות"
+    },
+    {
+      "key": "R2",
+      "action_he": "הרשויות המקומיות ימסדו מראש את ערוצי הפעולה מול ארגוני החברה האזרחית בחירום, להגברת הוודאות והוויסות של המשאבים.",
+      "directed_to": ["ORG-MOIN", "ORG-NGO"],
+      "addresses": ["F3"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 7,
+      "quote": "מומלץ לרשויות המקומיות למסד מראש את ערוצי הפעולה מול ארגוני החברה האזרחית בעת"
+    },
+    {
+      "key": "R3",
+      "action_he": "משרדי הפנים, האוצר והתיירות יבטיחו בחירום שלוש ארוחות ביום לכל הזקוקים, ושירותים זהים לכל השוהים באותו מתקן אירוח.",
+      "directed_to": ["ORG-MOIN", "ORG-MOF", "ORG-MOTOUR"],
+      "addresses": ["F4"],
+      "intervention_type": ["MITIGATE"],
+      "urgency": "HIGH",
+      "page": 7,
+      "quote": "יבטיחו בשעת חירום אספקה של שלוש ארוחות ביום לכל הזקוקים לשירות בסיסי זה, ומכל"
+    },
+    {
+      "key": "R4",
+      "action_he": "משרד הפנים, בשיתוף רח\"ל ופקע\"ר, יסדיר בנהלים את המענה לצורכי מזון מיידיים של מפונים ומתפנים עצמאית.",
+      "directed_to": ["ORG-MOIN", "ORG-NEMA", "ORG-HFC"],
+      "addresses": ["F4", "F5", "F10"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 7,
+      "quote": "על משרד הפנים, בשיתוף רח\"ל ופקע\"רה, להסדיר בנהלים את המענה לאספקת צורכי מזון"
+    },
+    {
+      "key": "R5",
+      "action_he": "משרדי הפנים והאוצר יבחנו כיצד להבטיח סל קליטה מותאם לצרכים.",
+      "directed_to": ["ORG-MOIN", "ORG-MOF"],
+      "addresses": ["F2", "F9"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 7,
+      "quote": "מומלץ כי משרדי הפנים והאוצר יבחנו כיצד להבטיח סל קליטה מותאם לצרכים."
+    },
+    {
+      "key": "R6",
+      "action_he": "משרדי הפנים והאוצר יבנו את התשלום עבור שירותי כביסה בנוהלי הקליטה, והרשויות ייערכו מראש לפתרון כביסה לתושבים שפונו.",
+      "directed_to": ["ORG-MOIN", "ORG-MOF"],
+      "addresses": ["F6"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 7,
+      "quote": "על משרדי הפנים והאוצר להבנות את התשלום עבור שירותי הכביסה בנוהלי הקליטה, ובהתאם"
+    },
+    {
+      "key": "R7",
+      "action_he": "משרדי הפנים והאוצר יבחנו שיפוי רשויות קולטות עבור מזון וציוד בסיסיים גם למתפנים עצמאית בימים הראשונים, ויצרו מנגנון 'מקדמה' מיידית לשיפוי בחירום.",
+      "directed_to": ["ORG-MOIN", "ORG-MOF"],
+      "addresses": ["F8", "F9"],
+      "intervention_type": ["RECOVER"],
+      "urgency": "HIGH",
+      "page": 7,
+      "quote": "יצירת מנגנון לשיפוי רשויות בשעת חירום כגון מנגנון של מתן \"מקדמה\" מיידית, כדי להסיר"
+    },
+    {
+      "key": "R8",
+      "action_he": "משרדי הפנים והאוצר יבחנו הגדלת האוטונומיה של הרשות הקולטת בחירום לפעול מיד לאספקת שירותים בסיסיים.",
+      "directed_to": ["ORG-MOIN", "ORG-MOF"],
+      "addresses": ["F1", "F10"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 7,
+      "quote": "מומלץ כי משרדי הפנים והאוצר יבחנו את הדרכים להגדלת האוטונומיה שניתנת לרשות"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "הרשויות הקולטות נרתמו להעניק סיוע ראשוני בלי לבחון שאלות חבות ועוד בטרם התקבלו החלטות ממשלה.",
+      "orgs": ["ORG-MOIN"],
+      "page": 6,
+      "quote": "ההכרח שנוצר בשל התנאים המיוחדים של אנשים שנמלטו מבתיהם וזקוקים לשירותים"
+    },
+    {
+      "statement_he": "הרשויות הקולטות גייסו עובדי רווחה, עובדים סוציאליים ופסיכולוגים לתגבור הקליטה, ועובדי הרשויות עבדו ללא לאות בשבועות הראשונים.",
+      "orgs": ["ORG-MOIN"],
+      "page": 6,
+      "quote": "ללא לאות ובשעות לא שגרתיות לשם קליטת המפונים ומענה על צורכיהם."
+    },
+    {
+      "statement_he": "שבע רשויות הקימו מרכזים לוגיסטיים לניהול אספקת צורכי המפונים, שהם מנגנון נחוץ שאינו ניתן בידי גורמי חירום אחרים.",
+      "orgs": ["LA:אילת", "LA:חיפה", "LA:נתניה", "LA:רמת גן", "LA:תל אביב-יפו", "LA:זיכרון יעקב", "LA:תמר"],
+      "page": 6,
+      "quote": "הקימו מרכזים לוגיסטיים לניהול אספקת צורכי המפונים. מרכז כזה נחוץ ביותר"
+    }
+  ],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "דוח מעקב קודם של המבקר על ההיערכות להגנת העורף (מיגון, התרעה ופינוי אוכלוסייה) הצביע על הצורך להסדיר מדיניות לפינוי והתפנות עצמית; המדיניות פורסמה רק בנובמבר 2023.",
+      "year": 2020,
+      "by": "מבקר המדינה",
+      "acted_upon": "PARTIAL",
+      "page": 4,
+      "quote": "כשלוש שנים לאחר דוח הביקורת בנושא \"ההיערכות להגנת"
+    }
+  ],
+  "assumptions": [
+    {"key": "A1", "statement_he": "הפינוי ייעשה למתקני קליטה מקומיים שתוכננו מראש; בפועל פונו המפונים למלונות ולמתקני אירוח.", "status": "REFUTED", "criticality": "HIGH", "page": 8}
+  ],
+  "legal_bases": [
+    {"ref_he": "המדיניות הלאומית להתמודדות עם תופעת ההתפנות העצמית בעת חירום (מלחמה)", "basis_type": "POLICY", "year": 2023, "page": 4},
+    {"ref_he": "נהלי רשות פינוי, סעד, חללים (רשות פס\"ח) ותורת רשות פס\"ח", "basis_type": "PROCEDURE", "year": null, "page": 3}
+  ],
+  "systems": [],
+  "programs": [
+    {"name_he": "מענק יומי לרשויות קולטות חלף ארנונה", "owner": "ORG-MOIN", "budget_nis": null, "page": 3},
+    {"name_he": "כרטיס אשראי נטען לשירותי כביסה למפונים", "owner": "ORG-MOF", "budget_nis": null, "page": 5}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "כשפינוי נעשה למלונות, יש להפעיל מערך ממשלתי מתכלל כמו פס\"ח ולא להשאיר את הרשויות והמתנדבים לבדם.", "from": ["F1", "F2", "F3"]},
+    {"key": "L2", "statement_he": "יש להגדיר מראש סל שירותים בסיסיים ומנגנון שיפוי מיידי לרשויות קולטות, כדי למנוע פערי שירות ותלות בתרומות.", "from": ["F4", "F6", "F8", "F9"]}
+  ]
+}

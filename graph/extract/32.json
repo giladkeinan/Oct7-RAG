@@ -1,0 +1,787 @@
+{
+  "unit": "2026-Evacuation-101",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": null,
+    "audit_period": "10.2023–08.2024",
+    "summary_he": "הביקורת בדקה את קליטת המפונים מיישובי הדרום והצפון בבתי המלון, את מענה משרדי החינוך והרווחה, ואת ההיערכות הלאומית לפינוי וההסדרה של הטיפול בעורף בחירום. נמצא כשל מערכתי: אין הסדרה נורמטיבית של הטיפול בעורף, לא היו תוכניות אופרטיביות לפינוי ממושך ולפינוי ערים, מערך פס״ח לא הופעל, ומשרדי החינוך והרווחה לא נתנו מענה מיטבי לאוכלוסיות פגיעות.",
+    "domains": ["EVACUATION", "EMERGENCY_MANAGEMENT", "EDUCATION", "WELFARE", "GOVERNANCE", "CIVIL_PROTECTION"],
+    "audited_orgs": ["ORG-MOIN", "ORG-MOD", "ORG-NEMA", "ORG-PASACH", "ORG-HFC", "ORG-IDF", "ORG-NSC", "ORG-PMO", "ORG-MOE", "ORG-MOW", "ORG-MOTOUR", "ORG-MOF", "LA:מועצה אזורית שער הנגב"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "היבטים רבים של ההיערכות למצבי חירום והטיפול בעורף אינם מעוגנים בחקיקה אלא בהחלטות ממשלה והוראות שעה, ולכן האחריות של הגופים הלאומיים לא ברורה, חלק מהתחומים נפלו בין הכיסאות והאחריות לטיפול במפונים חופפת בין כמה גופים.",
+      "finding_type": "GAP_LEGAL_BASIS_WEAK",
+      "severity": "CRITICAL",
+      "layer": 1,
+      "gap_type": "CONTRADICTORY",
+      "phase": "PHS-0",
+      "orgs": ["ORG-GOV", "ORG-NEMA", "ORG-PASACH", "ORG-HFC"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "EMERGENCY_MANAGEMENT", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": "דוחות מבקר המדינה קודמים",
+      "page": 9,
+      "quote": "היבטים רבים הנוגעים להסדרת ההיערכות למצבי חירום והמענה להם אינם מעוגנים בחקיקה"
+    },
+    {
+      "key": "F2",
+      "statement_he": "מאז מלחמת לבנון השנייה, כשני עשורים, ממשלות ישראל לא הסדירו את הטיפול באוכלוסייה בעורף בחירום, וכשלים חוזרים בכל אירועי החירום משקפים זאת; האחריות מוטלת גם על ראשי הממשלה לדורותיהם.",
+      "finding_type": "GAP_REPEAT_FINDING",
+      "severity": "CRITICAL",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-GOV", "ORG-PMO"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["EMERGENCY_MANAGEMENT", "GOVERNANCE"],
+      "figures": [
+        {"value": 2, "unit": "YEARS", "measure_he": "כשני עשורים ללא הסדרה מאז מלחמת לבנון השנייה (כ-18 שנה לפי הדוח)", "as_of": null}
+      ],
+      "repeat_of": "ועדת וינוגרד ודוחות מבקר המדינה קודמים",
+      "page": 9,
+      "quote": "ממשלות ישראל, ובכללן ממשלת ישראל ה-37 שכיהנה בתקופת מלחמת חרבות ברזל, נדרשו להסדיר"
+    },
+    {
+      "key": "F3",
+      "statement_he": "חסמי ההסדרה בחקיקה: הממשלה לא הצליחה להסכים על זהות הגורם המתכלל (השר הממונה) ולא אותר מקור תקציבי להיערכות.",
+      "finding_type": "MISSING_SINGLE_OWNER",
+      "severity": "HIGH",
+      "layer": 1,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-GOV", "ORG-NSC", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["EMERGENCY_MANAGEMENT", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "היעדר היכולת של הממשלה לגבש הסכמה בין חבריה על קביעת זהותו של הגורם המתכלל"
+    },
+    {
+      "key": "F4",
+      "statement_he": "טיוטת עדכון תוכנית ״מלון אורחים״ ותוכנית ״מחסה הולם״ לא כללה מקורות תקציב כנדרש בחוק ההתייעלות הכלכלית ולכן לא הובאה לאישור ועדת השרים לפני המלחמה; אגף התקציבים לא הסדיר מקורות להיערכות.",
+      "finding_type": "GAP_BUDGET_SOURCE_MISSING",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-NEMA", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "ECONOMY_BUDGET"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "נדרש להצביע מראש על מקורות תקציביים בהתאם להוראות חוק הנומרטורל"
+    },
+    {
+      "key": "F5",
+      "statement_he": "לרח״ל לא הוקנו סמכויות הנחיה מחייבות כלפי משרדי הממשלה בהיערכות לחירום, ואין גוף לאומי אחד מוסכם שאחראי על מדיניות ותפיסת המוכנות של הרשויות האזרחיות.",
+      "finding_type": "MISSING_SINGLE_OWNER",
+      "severity": "CRITICAL",
+      "layer": 1,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-NEMA", "ORG-GOV"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["EMERGENCY_MANAGEMENT", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": "דוח מבקר המדינה על ההיערכות הלאומית לטיפול באירועי חירום בעורף; דוח הקורונה",
+      "page": 10,
+      "quote": "לא הוקנו לה סמכויות הנחיה המחייבות את משרדי הממשלה בהיערכות לקראת מצבי חירום"
+    },
+    {
+      "key": "F6",
+      "statement_he": "המל״ל הקפיא את הצעתו משנת 2023 לגוף מתכלל לניהול משברים במרחב האזרחי בגלל סדר עדיפויות אחר, ולא הציג אותה לרה״מ; לא הוכרעה גם שאלת מיקומו של מערך פס״ח.",
+      "finding_type": "MISSING_SINGLE_OWNER",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-NSC"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["EMERGENCY_MANAGEMENT", "NATIONAL_STRATEGY"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "שהמל\"ל הקפיא את הצעתו משנת 7073 עקב סדר עדיפויות אחה"
+    },
+    {
+      "key": "F7",
+      "statement_he": "בפרוץ המתקפה לא היו תוכניות אופרטיביות מוסכמות ומאושרות על ידי משרדי הממשלה לפינוי עצמי, לשהייה ממושכת מחוץ לבית ולפינוי ערים, אף שההחלטה ״מלון אורחים״ מניחה פינוי עד 300,000 איש.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "CRITICAL",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-NEMA", "ORG-PASACH", "ORG-MOD", "ORG-IDF"],
+      "places": [],
+      "population_groups": ["EVACUEES", "SELF_EVACUEES"],
+      "domains": ["EVACUATION", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 300000, "unit": "PERSONS", "measure_he": "היקף הפינוי בתרחיש מלחמה רב-זירתית או רעידת אדמה שעליו מבוססת ההחלטה", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 11,
+      "quote": "לא היו למדינת ישראל תוכניות אופרטיביות מוסכמות ומאושרות על ידי משרדי הממשלה לפינוי של אוכלוסייה"
+    },
+    {
+      "key": "F8",
+      "statement_he": "תוכנית ״מרחק בטוח״ הצה״לית עודכנה ב-2023 אך לא כללה פינוי ערים, ובכללן קריית שמונה ושדרות, בניגוד להמלצת מבקר המדינה מ-2020; הממשלה נאלצה להחליט על פינוי ערים אלה ללא היערכות.",
+      "finding_type": "GAP_SCENARIO_NOT_COVERED",
+      "severity": "CRITICAL",
+      "layer": 7,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-IDF", "ORG-MOD", "ORG-NEMA", "ORG-PASACH"],
+      "places": ["קריית שמונה", "שדרות"],
+      "population_groups": ["EVACUEES", "RESIDENTS_NORTH", "RESIDENTS_SOUTH"],
+      "domains": ["EVACUATION"],
+      "figures": [],
+      "repeat_of": "דוח מבקר המדינה 2020 - ההיערכות להגנת העורף מפני איום טילים ורקטות",
+      "page": 12,
+      "quote": "לא כללה פינוי של ערים בכלל ושל קריית שמונה ושדרות בפרט"
+    },
+    {
+      "key": "F9",
+      "statement_he": "הצעת ״מחסה הולם״ אינה מספקת פתרון לפינוי וקליטה ממושכים של עד 300,000 תושבים: היא קובעת פנימיות ואכסניות עד 14,000 מפונים ובתי ספר מעל זה, פתרון שהתברר כלא ישים לפינוי ארוך.",
+      "finding_type": "NOT_EXECUTABLE_PAPER_PLAN",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-3",
+      "orgs": ["ORG-NEMA"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION"],
+      "figures": [
+        {"value": 14000, "unit": "PERSONS", "measure_he": "סף מפונים לקליטה בפנימיות ואכסניות לפי הצעת מחסה הולם", "as_of": null},
+        {"value": 300000, "unit": "PERSONS", "measure_he": "היקף פינוי בתרחיש הייחוס", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 12,
+      "quote": "אינה מספקת פתרון לפינוי וקליטה בהיקף רחב של עד 300,000 תושבים לתקופה ממושכת"
+    },
+    {
+      "key": "F10",
+      "statement_he": "תרגילי מערך פס״ח ומשרד הפנים התמקדו בקליטה במתקנים מקומיים (בתי ספר) ולא בקליטה במתקנים ארציים (מלונות, אכסניות, פנימיות); סגל המתקנים הארציים לא הוכשר. הפינוי בפועל נעשה רק לבתי מלון.",
+      "finding_type": "GAP_NOT_EXERCISED",
+      "severity": "HIGH",
+      "layer": 4,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": "PHS-0",
+      "orgs": ["ORG-PASACH", "ORG-MOIN"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 700, "unit": "COUNT", "measure_he": "בתי מלון שבהם נקלטו כ-130,000 המפונים", "as_of": "2023-11"}
+      ],
+      "repeat_of": null,
+      "page": 12,
+      "quote": "התרגילים שביצעו מערך פס\"ח ומשרד הפנים טרם מתקפת הטרור בשבעה באוקטובר התמקדו רק במתקני קליטה מקומיים"
+    },
+    {
+      "key": "F11",
+      "statement_he": "גם לאחר תחילת המלחמה והפינוי לבתי מלון המשיך מערך פס״ח לתרגל קליטה בבתי ספר ולא פינוי למלונות; מנובמבר 2023 עד אפריל 2024 יזם כ-54 תרגילים כאלה.",
+      "finding_type": "GAP_NOT_EXERCISED",
+      "severity": "MEDIUM",
+      "layer": 4,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": "PHS-0",
+      "orgs": ["ORG-PASACH", "ORG-MOIN"],
+      "places": ["רמת גן", "קדימה-צורן", "כוכב יאיר-צור יגאל"],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION"],
+      "figures": [
+        {"value": 54, "unit": "COUNT", "measure_he": "תרגילי קליטה בבתי ספר שיזם מערך פס״ח בנובמבר 2023 - אפריל 2024 (OCR לא ודאי)", "as_of": "2024-04"}
+      ],
+      "repeat_of": null,
+      "page": 13,
+      "quote": "מנובמבר 7073 ועד אפריל 7024 יזם מערך פס\"ח 54 תרגילים לקליטת אוכלוסייה בבתי ספר"
+    },
+    {
+      "key": "F12",
+      "statement_he": "רח״ל מאמנת רק משרדים שחפצים בכך, אינה יכולה לחייב דיווח על מוכנות, אינה עוקבת אחר תיקון ליקויים, ולא אימנה את שר הבריאות ואת ראש הממשלה; אין לה מידע על מוכנות משרד רה״מ ומשרד הבריאות לפינוי.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-NEMA", "ORG-PMO", "ORG-MOH"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["EMERGENCY_MANAGEMENT", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 13,
+      "quote": "רח\"ל מאמנת רק את משרדי הממשלה החפצים בכך וללא סמכות לחייבם להתאמן ולתרגל"
+    },
+    {
+      "key": "F13",
+      "statement_he": "שר הפנים ומנכ״ל משרדו החליטו שלא להפעיל את מערך פס״ח בקליטת המפונים, בטענה שהוא אחראי רק לקליטה בבתי ספר; הדרג המקצועי סבר שהמערך יכול היה לתת מענה מצוין, והשר נושא באחריות כוללת לכך.",
+      "finding_type": "MISSING_SINGLE_OWNER",
+      "severity": "CRITICAL",
+      "layer": 8,
+      "gap_type": null,
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOIN", "ORG-PASACH"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 16,
+      "quote": "שר הפנים החליט על אי הפעלת מערך פס\"ח בעניין קליטת המפונים בסמוך לאחר שבעה באוקטובר"
+    },
+    {
+      "key": "F14",
+      "statement_he": "החלטת הממשלה 950 על ניהול הקליטה התקבלה רק שישה ימים אחרי הפרוץ, ולאחר מכן האחריות על הפעלת הקליטה והשהייה בבתי המלון וליווי הצרכים של כל מפונה נותרה ללא גורם אחראי.",
+      "finding_type": "GAP_DECISION_LATENCY",
+      "severity": "CRITICAL",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": "PHS-1",
+      "orgs": ["ORG-GOV", "ORG-MOIN", "ORG-NEMA"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "GOVERNANCE"],
+      "figures": [
+        {"value": 6, "unit": "DAYS", "measure_he": "ימים מפרוץ המלחמה עד החלטת הממשלה על ניהול הקליטה", "as_of": "2023-10-12"}
+      ],
+      "repeat_of": null,
+      "page": 15,
+      "quote": "נותרה ללא גורם אחראי, עקב התנערות משרד הפנים ממנה"
+    },
+    {
+      "key": "F15",
+      "statement_he": "המחלוקת בין משרד הביטחון למשרד הפנים על האחריות לפינוי ולקליטה, כולל המתפנים עצמאית, לא יושבה גם עם התרחבות המערכה לצפון; ראש הממשלה לא הכריע בה ולא הביאה לממשלה.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "CRITICAL",
+      "layer": 8,
+      "gap_type": "CONTRADICTORY",
+      "phase": "PHS-0",
+      "orgs": ["ORG-PMO", "ORG-MOD", "ORG-MOIN"],
+      "places": [],
+      "population_groups": ["EVACUEES", "SELF_EVACUEES"],
+      "domains": ["EVACUATION", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 16,
+      "quote": "לא פעל רה\"ם כדי ליישב את המחלוקת בין באמצעות מנכ\"ל משרדו ובין בדרך אחרת"
+    },
+    {
+      "key": "F16",
+      "statement_he": "בשלושה שבועות נפתחו חמישה מוקדי שליטה של גופים שונים לקליטת המפונים ולא הוקם משל״ט אחוד, ולכן נוצר עיכוב משמעותי באספקת צרכים בסיסיים למפונים שפונו בדחיפות.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "CONTRADICTORY",
+      "phase": "PHS-3",
+      "orgs": ["ORG-HFC", "ORG-NEMA", "ORG-MOTOUR", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 5, "unit": "COUNT", "measure_he": "מוקדי שליטה שנפתחו בשלושה שבועות (10.23-30.10.23)", "as_of": "2023-10-30"}
+      ],
+      "repeat_of": null,
+      "page": 17,
+      "quote": "נפתחו חמישה מוקדי שליטה, כל אחד מהם מטעם גוף אחר ולא הוקם משל\"ט אחוד אחד"
+    },
+    {
+      "key": "F17",
+      "statement_he": "ריבוי גופים מתכללים (חמ״ל משרד התיירות, משל״ט ינאי, נציגי משרדים, משל״ט רח״ל, המשל״ט האזרחי של האוצר) הותיר את המפונים ללא כתובת אחת, גרם לפניות כפולות, לתמונת מצב חלקית ולנושאים שנפלו בין הכיסאות; פרויקטור האוצר סיים תפקידו אחרי שלושה חודשים בשל חוסר סמכויות.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "CONTRADICTORY",
+      "phase": "PHS-4",
+      "orgs": ["ORG-HFC", "ORG-NEMA", "ORG-MOTOUR", "ORG-MOF", "ORG-PASACH"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 17,
+      "quote": "לא הייתה למפונים כתובת אחת להביא בפניה את צורכיהם ולקבל ממנה מענה"
+    },
+    {
+      "key": "F18",
+      "statement_he": "תמונת המצב של פיקוד העורף (משל״ט ינאי) נשענה על פורטל ״אגמים״ שכלל סקרים ולא נתוני רישום מזוהים, וחוליות השליטה במלונות לא אספו מידע פרטני על המפונים, ולכן לא נתנו למשרדי הממשלה מענה רלוונטי לצרכי המפונים.",
+      "finding_type": "MISSING_POPULATION_REGISTRY",
+      "severity": "HIGH",
+      "layer": 4,
+      "gap_type": "MISSING",
+      "phase": "PHS-4",
+      "orgs": ["ORG-HFC"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "INFORMATION_SYSTEMS"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 18,
+      "quote": "שלא כללה נתוני רישום מזוהים אלא רק סקרים"
+    },
+    {
+      "key": "F19",
+      "statement_he": "פיקוד העורף, בעל כוח האדם הגדול ביותר בחירום, לא מימש באופן מיטבי את המשימה לנהל ולתאם את המענה המשולב למפונים במתקני הקליטה, בהיעדר גורם מתכלל מוסמך והיערכות מוקדמת; הוא פעל ללא סמכות מול משרדי הממשלה במלונות.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-4",
+      "orgs": ["ORG-HFC"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 19,
+      "quote": "לא מימש את המשימה באופן מיטבי: לנהל ולתאם את המענה המשולב עבור המפונים במתקני הקליטה"
+    },
+    {
+      "key": "F20",
+      "statement_he": "משרד החינוך לא נערך ולא תרגל מתן מענה חינוכי פורמלי בפינוי ממושך, לא חתם על הסכמים נצורים ולא היו לו תוכניות ללמידה פורמלית בבתי המלון; המנגנון הוקם רק לאחר פרוץ המלחמה.",
+      "finding_type": "GAP_SERVICE_CONTINUITY",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOE"],
+      "places": [],
+      "population_groups": ["STUDENTS", "EVACUEES", "CHILDREN"],
+      "domains": ["EDUCATION", "EVACUATION"],
+      "figures": [
+        {"value": 48000, "unit": "PERSONS", "measure_he": "תלמידים מפונים לפי נתוני משרד החינוך ב-31.12.23 (OCR לא ודאי)", "as_of": "2023-12-31"}
+      ],
+      "repeat_of": null,
+      "page": 19,
+      "quote": "משרד החינוך לא נערך למתן מענה חינוכי פורמלי במקרה של פינוי אוכלוסייה לזמן ממושך"
+    },
+    {
+      "key": "F21",
+      "statement_he": "פיזור הילדים מהרשויות המפונות למרכזי ״יחד״ רבים ברשויות רבות פגע באחדות הקהילות ומוסדות הלימוד ויצר אתגרים לרשויות המפנות והקולטות.",
+      "finding_type": "GAP_COMMUNITY_UNASSIGNED",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOE"],
+      "places": ["שדרות", "קריית שמונה", "שלומי", "מועצה אזורית אשכול"],
+      "population_groups": ["STUDENTS", "EVACUEES"],
+      "domains": ["EDUCATION", "EVACUATION"],
+      "figures": [
+        {"value": 52, "unit": "COUNT", "measure_he": "מרכזי יחד שבהם למדו ילדי קריית שמונה ב-28.10.23 (OCR לא ודאי)", "as_of": "2023-10-28"}
+      ],
+      "repeat_of": null,
+      "page": 20,
+      "quote": "ילדי קריית שמונה למדו ב-52 מרכזי יחד ב-17 רשויות"
+    },
+    {
+      "key": "F22",
+      "statement_he": "במאי 2024, שבעה חודשים אחרי הפרוץ, לא היה למשרד החינוך מידע על מקום שהייתם של כ-1,000 תלמידים מפונים, כ-10,000 עדיין לא שובצו במסגרת, ולא נאסף מידע שיטתי על נוכחות; אין מידע גם על מתפנים עצמאית.",
+      "finding_type": "GAP_REGISTRY_FRAGMENTED",
+      "severity": "HIGH",
+      "layer": 4,
+      "gap_type": "MISSING",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOE"],
+      "places": [],
+      "population_groups": ["STUDENTS", "EVACUEES", "SELF_EVACUEES"],
+      "domains": ["EDUCATION", "INFORMATION_SYSTEMS"],
+      "figures": [
+        {"value": 10000, "unit": "PERSONS", "measure_he": "תלמידים מפונים שלא שובצו במסגרת חינוכית", "as_of": "2024-05"},
+        {"value": 1000, "unit": "PERSONS", "measure_he": "תלמידים מפונים שמקום שהייתם לא היה ידוע", "as_of": "2024-05"}
+      ],
+      "repeat_of": null,
+      "page": 20,
+      "quote": "כ-10,000 תלמידים מפונים עדיין לא שובצו במסגרות חינוכיות"
+    },
+    {
+      "key": "F23",
+      "statement_he": "שיעור תלמידי החינוך המיוחד המשובצים במסגרת היה דומה לזה שבחינוך הרגיל (כ-41% לעומת כ-43% בסוף דצמבר 2023), ללא תשומת לב מיוחדת; כ-1,300 תלמידי חינוך מיוחד חסר היה מידע על שיבוצם באמצע מאי 2024.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOE"],
+      "places": [],
+      "population_groups": ["DISABILITY", "STUDENTS", "CHILDREN"],
+      "domains": ["EDUCATION"],
+      "figures": [
+        {"value": 41, "unit": "PERCENT", "measure_he": "שיעור תלמידי חינוך מיוחד משובצים בסוף דצמבר 2023 (OCR לא ודאי)", "as_of": "2023-12"},
+        {"value": 1300, "unit": "PERSONS", "measure_he": "תלמידי חינוך מיוחד מפונים ללא מידע על שיבוץ במאי 2024 (OCR לא ודאי)", "as_of": "2024-05"}
+      ],
+      "repeat_of": null,
+      "page": 21,
+      "quote": "בסוף דצמבר 2073 עמד שיעור התלמידים המשובצים בחינוך המיוחד על 41% בלבדה"
+    },
+    {
+      "key": "F24",
+      "statement_he": "במרכזי הקליטה דווח בשבועות הראשונים על מחסור בכוח אדם חינוכי (כ-67% מהמרכזים מחסור במורים בעל-יסודי, כ-71% ביסודי) ועל מחסור במרחבים פיזיים ובציוד.",
+      "finding_type": "GAP_WORKFORCE",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOE"],
+      "places": [],
+      "population_groups": ["STUDENTS", "EVACUEES"],
+      "domains": ["EDUCATION", "BUSINESS_EMPLOYMENT"],
+      "figures": [
+        {"value": 67, "unit": "PERCENT", "measure_he": "מרכזי קליטה שדיווחו על מחסור במורים בחינוך העל-יסודי (101 מתוך 151)", "as_of": "2023-10"}
+      ],
+      "repeat_of": null,
+      "page": 21,
+      "quote": "דיווחו על מחסור במורות בחינוך העל-יסודי (67%, 101 מתוך 151)"
+    },
+    {
+      "key": "F25",
+      "statement_he": "משרד הרווחה הקצה באוקטובר 2023 כ-187 עובדים סוציאליים לרשויות הקולטות והמפונות, אך עד פברואר 2024 אוישו רק 68 (כ-37%), על רקע תת-איוש מתמשך.",
+      "finding_type": "GAP_WORKFORCE",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOW"],
+      "places": ["אילת", "טבריה", "שדרות", "מועצה מקומית אשכול"],
+      "population_groups": ["EVACUEES", "WELFARE_KNOWN"],
+      "domains": ["WELFARE", "EVACUATION"],
+      "figures": [
+        {"value": 187, "unit": "COUNT", "measure_he": "תקני עובדים סוציאליים שהוקצו באוקטובר 2023", "as_of": "2023-10"},
+        {"value": 68, "unit": "COUNT", "measure_he": "תקנים שאוישו עד פברואר 2024", "as_of": "2024-02"},
+        {"value": 37, "unit": "PERCENT", "measure_he": "שיעור האיוש", "as_of": "2024-02"}
+      ],
+      "repeat_of": null,
+      "page": 21,
+      "quote": "אוישו עד לתחילת פברואר 2024 רק 68 מתוכם (כ-37%)"
+    },
+    {
+      "key": "F26",
+      "statement_he": "דיווחים למשרד הרווחה לפי חוק הנוער על פגיעות בילדים ביישובים שפונו ירדו ב-70% לעומת התקופה המקבילה לפני המלחמה, אף שילדים במלונות נתונים בסיכון מוגבר, מה שמעלה חשש לפגיעות שלא דווחו ולא טופלו.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 6,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOW"],
+      "places": [],
+      "population_groups": ["CHILDREN", "YOUTH_AT_RISK", "EVACUEES"],
+      "domains": ["WELFARE", "EVACUATION"],
+      "figures": [
+        {"value": 70, "unit": "PERCENT", "measure_he": "ירידה בדיווחי פגיעות בילדים מיישובים שפונו", "as_of": "2023-12"},
+        {"value": 168, "unit": "COUNT", "measure_he": "פגיעות בילדים שדווחו בין 7.10.23 לסוף 12.2023", "as_of": "2023-12"}
+      ],
+      "repeat_of": null,
+      "page": 22,
+      "quote": "ירידה של 70% מהדיווחים שקיבל משרד הרווחה על פי חוק נוער"
+    },
+    {
+      "key": "F27",
+      "statement_he": "בתוכניות סל״ע ומית״ר השתתפו רק 88 בני נוער מפונים מתוך כ-3,300 בני נוער בסיכון (כ-3%), ובתוכנית ״יחד״ של משרד החינוך כ-40%.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOW", "ORG-MOE"],
+      "places": [],
+      "population_groups": ["YOUTH_AT_RISK", "EVACUEES", "CHILDREN"],
+      "domains": ["WELFARE", "EDUCATION"],
+      "figures": [
+        {"value": 88, "unit": "PERSONS", "measure_he": "בני נוער מפונים שהשתתפו בסל״ע ומית״ר", "as_of": "2024"},
+        {"value": 3300, "unit": "PERSONS", "measure_he": "בני נוער בסיכון שפונו בעקבות המתקפה", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 22,
+      "quote": "השתתפו רק 88 בני נוער מפונים מתוך כ-3,300 בני נוער בסיכון"
+    },
+    {
+      "key": "F28",
+      "statement_he": "פינוי יישובי שער הנגב (נחל עוז, כפר עזה, ניר עם ומפלסים) ב-7.10 היה בלתי מתואם מול צה״ל, בוצע בחלקו בצירים לא בטוחים, ופיצל קהילות מגובשות ליעדים שנקבעו שרירותית ללא תיאום עם הנהגת היישוב.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "CRITICAL",
+      "layer": 8,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": "PHS-2",
+      "orgs": ["ORG-IDF", "LA:מועצה אזורית שער הנגב", "ORG-COMMUNITY_TEAMS"],
+      "places": ["נחל עוז", "כפר עזה", "ניר עם", "מפלסים", "שער הנגב", "כביש 232", "קיבוץ כרמים", "קיבוץ שפיים"],
+      "population_groups": ["EVACUEES", "RESIDENTS_SOUTH"],
+      "domains": ["EVACUATION", "SECURITY"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "ארבעת היישובים לא הצליחו לתאם את הפינוי שלהם מול צה\"ל"
+    },
+    {
+      "key": "F29",
+      "statement_he": "שרי הביטחון מאז מלחמת לבנון השנייה, שהוטלה עליהם ב-2007 ״אחריות-על״ לטיפול בעורף, לא קידמו את הסדרת הטיפול בעורף ולא עדכנו את ״מלון אורחים״, וכך התוכניות והתרגולים לקליטה לא היו רלוונטיים לפינוי שבוצע בפועל.",
+      "finding_type": "MISSING_SINGLE_OWNER",
+      "severity": "HIGH",
+      "layer": 1,
+      "gap_type": "STALE",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOD", "ORG-NEMA"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EMERGENCY_MANAGEMENT", "EVACUATION", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": "החלטת ממשלה 2007 לאחר מלחמת לבנון השנייה",
+      "page": 23,
+      "quote": "שרי הביטחון שכיהנו, החל ממלחמת לבנון השנייה, לא מימשו את \"אחריות העל\" שלהם"
+    },
+    {
+      "key": "F30",
+      "statement_he": "מערך פס״ח מבוסס על החלטת ממשלה משנת 1960 שלא עודכנה ולא עוגנה בחקיקה, והרשות הסמכותית לקליטת מפונים מתבססת על תוכנית ״מלון אורחים״ הקובעת קליטה בבתי ספר ובמוסדות ציבור.",
+      "finding_type": "GAP_PLAN_OUTDATED",
+      "severity": "HIGH",
+      "layer": 1,
+      "gap_type": "STALE",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOIN", "ORG-PASACH", "ORG-GOV"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "GOVERNANCE"],
+      "figures": [
+        {"value": 65, "unit": "YEARS", "measure_he": "שנים מאז החלטת הממשלה על מערך פס״ח (כ-65 שנה)", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 14,
+      "quote": "מקור הסמכות העיקרי של משרד הפנים בהפעלת מערך פס\"ח הוא החלטת הממשלה"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "לקדם ללא דיחוי הסדרה נורמטיבית (חוק העורף או החלטת ממשלה מחייבת) של הטיפול בעורף בחירום ושל האחריות והסמכויות של הגופים.",
+      "directed_to": ["ORG-GOV", "ORG-PMO"],
+      "addresses": ["F1", "F2", "F3", "F30"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 26,
+      "quote": "על הממשלה והעומד בראשה לפעול ללא דיחוי לקדם הסדרה של מענה נורמטיבי רלוונטי ואינטגרטיבי"
+    },
+    {
+      "key": "R2",
+      "action_he": "לגבש החלטת ממשלה שתסדיר מנגנון תקציבי להיערכות ולתרגול של פינוי וקליטה של אוכלוסייה כחלק מהסדרת הטיפול בעורף.",
+      "directed_to": ["ORG-MOF", "ORG-MOD", "ORG-MOIN"],
+      "addresses": ["F4"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 26,
+      "quote": "משרדי הממשלה הרלוונטיים להיערכות לחירום בשיתוף משרד האוצר יגבשו החלטת ממשלה אשר תסדיר מנגנון תקציבי"
+    },
+    {
+      "key": "R3",
+      "action_he": "עד להשלמת חוק העורף, המל״ל יגבש הצעה לגוף המתכלל את הטיפול בעורף ויציגה לראש הממשלה לשם יישוב המחלוקות.",
+      "directed_to": ["ORG-NSC", "ORG-PMO"],
+      "addresses": ["F5", "F6", "F15"],
+      "intervention_type": ["PREVENT", "ESCALATE"],
+      "urgency": "HIGH",
+      "page": 27,
+      "quote": "עד להשלמתו של חוק העורף יגבש המל\"ל הצעה לעניין הגוף המתכלל ויציג אותה לרה\"ם"
+    },
+    {
+      "key": "R4",
+      "action_he": "לגבש ולעדכן תוכניות אופרטיביות לפינוי ממושך, לפינוי ערים (כולל קריית שמונה ושדרות) ולמתפנים עצמאית לפי לקחי המלחמה, ולהעבירן לאישור הממשלה כך שיחייבו את כלל משרדי הממשלה.",
+      "directed_to": ["ORG-MOD", "ORG-MOIN", "ORG-MOF", "ORG-NEMA"],
+      "addresses": ["F7", "F8", "F9", "F10"],
+      "intervention_type": ["PREVENT", "MITIGATE"],
+      "urgency": "HIGH",
+      "page": 27,
+      "quote": "יגבשו ויעדכנו את התוכניות האופרטיביות הנדרשות לפינוי לזמן ממושך, לפינוי ערים ולמתפנים עצמאית"
+    },
+    {
+      "key": "R5",
+      "action_he": "להסדיר בהחלטת ממשלה את סמכויות רח״ל לאמן משרדים ושרים, לחייב שרים חיוניים להשתתף באימונים ולדווח לוועדת השרים לענייני העורף על מוכנות המשרדים.",
+      "directed_to": ["ORG-GOV", "ORG-NEMA"],
+      "addresses": ["F5", "F12"],
+      "intervention_type": ["DETECT", "PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 27,
+      "quote": "תסדיר הממשלה בהחלטתה את סמכויות רח\"ל לרבות בכל הנוגע לאימוני משרדי הממשלה והשרים"
+    },
+    {
+      "key": "R6",
+      "action_he": "לדון בהקדם בהצעת המחליטים לעדכון ״מלון אורחים״ ולקבל החלטה שתספק מענה מיטבי לקליטת מפונים בחירום, ובכלל זה להגדיר גוף בעל סמכות ויכולות אופרטיביות.",
+      "directed_to": ["ORG-GOV"],
+      "addresses": ["F13", "F14", "F15", "F9"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 27,
+      "quote": "הממשלה תדון בהקדם בהצעת המחליטים לעדכון החלטת ממשלה \"מלון אורחים\" ותקבל החלטה"
+    },
+    {
+      "key": "R7",
+      "action_he": "אם פיקוד העורף יוטל על ניהול הקליטה, להקנות לו סמכויות מתאימות לרבות איסוף מידע פרטני על המפונים, ולהיערך מראש לתרחיש כזה.",
+      "directed_to": ["ORG-GOV", "ORG-HFC"],
+      "addresses": ["F18", "F19", "F17"],
+      "intervention_type": ["PREVENT", "DETECT"],
+      "urgency": "MEDIUM",
+      "page": 27,
+      "quote": "תקנה לו את הסמכויות המתאימות ובכללן הסמכות לאסוף מידע פרטני על האזרחים המפונים"
+    },
+    {
+      "key": "R8",
+      "action_he": "משרד החינוך יעדכן את תוכניות המענה לפינוי ממושך, יתרגל תשתית למענים מהירים (שיתופי פעולה עם המגזר השלישי, חוזים נצורים, גיוס מהיר של מורים) ויגדיר מערכת אחת לניהול נתוני המפונים.",
+      "directed_to": ["ORG-MOE"],
+      "addresses": ["F20", "F21", "F22", "F23", "F24"],
+      "intervention_type": ["PREVENT", "BACKUP"],
+      "urgency": "HIGH",
+      "page": 28,
+      "quote": "משרד החינוך יעדכן את תוכניות המענה שלו כדי לוודא שהן מתאימות לפינוי אוכלוסייה לזמן ממושך"
+    },
+    {
+      "key": "R9",
+      "action_he": "משרד החינוך יגבש תוכנית פעולה להחזרת התלמידים המפונים שעדיין נעדרים ממסגרות החינוך ולהשלמת פערי הלימוד.",
+      "directed_to": ["ORG-MOE"],
+      "addresses": ["F22", "F23"],
+      "intervention_type": ["RECOVER"],
+      "urgency": "HIGH",
+      "page": 28,
+      "quote": "הנהלת משרד החינוך תגבש תוכנית פעולה להחזרתם של התלמידים המפונים שעדיין נעדרים ממסגרות החינוך"
+    },
+    {
+      "key": "R10",
+      "action_he": "משרד הרווחה יקבע תהליך סדור להגברת האיתור והדיווח של פגיעות בילדים ובני נוער במלחמה ויכשיר את העובדים הסוציאליים בחירום.",
+      "directed_to": ["ORG-MOW"],
+      "addresses": ["F26"],
+      "intervention_type": ["DETECT"],
+      "urgency": "HIGH",
+      "page": 28,
+      "quote": "משרד הרווחה יקבע תהליך סדור להגברת האיתור של פגיעות בילדים ובני נוער במלחמה"
+    },
+    {
+      "key": "R11",
+      "action_he": "משרדי הרווחה והחינוך יגבשו כלים לעידוד השתתפות בני נוער מפונים בסיכון בתוכניות הטיפול, וידאגו להמשכיות השתתפות מי שהיו בסיכון לפני המתקפה.",
+      "directed_to": ["ORG-MOW", "ORG-MOE"],
+      "addresses": ["F27"],
+      "intervention_type": ["MITIGATE"],
+      "urgency": "MEDIUM",
+      "page": 28,
+      "quote": "יגבשו כלים לעידוד השתתפות בני הנוער המפונים שעלולים להיות בסיכון גבוה"
+    },
+    {
+      "key": "R12",
+      "action_he": "משרדי החינוך והרווחה ייערכו לפינוי לטווח ארוך ויקימו מערכת לניהול נתונים בחירום, המושכת נתונים ממערכות קיימות ומפיקה נתונים מזוהים אמינים.",
+      "directed_to": ["ORG-MOE", "ORG-MOW"],
+      "addresses": ["F18", "F22", "F25"],
+      "intervention_type": ["PREVENT", "DETECT"],
+      "urgency": "MEDIUM",
+      "page": 28,
+      "quote": "יקימו מערכת לניהול הנתונים בחירום שתוכל לשאוב נתונים מהמערכות הקיימות"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "משרד מבקר המדינה מציין לחיוב את התגייסות משרד התיירות לסייע בהתקשרות עם בתי המלון לקליטת המפונים, אף שאינו אחראי לכך לפי תוכנית מלון אורחים.",
+      "orgs": ["ORG-MOTOUR"],
+      "page": 25,
+      "quote": "משרד מבקר המדינה מציין לחיוב את ההתגייסות של משרד התיירות במלחמה לסייע בהתקשרות"
+    },
+    {
+      "statement_he": "משרד הפנים פעל בתחומים נוספים מול הרשויות: מחנה ״שורה״, הקמת לשכות אוכלוסין ניידות במלונות והסרת חסמים בעניין הפטור מארנונה.",
+      "orgs": ["ORG-MOIN"],
+      "page": 16,
+      "quote": "לשכות אוכלוסין ניידות בתוך המלונות והסרת החסמים בעניין הפטור מארנונה"
+    }
+  ],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "מבקר המדינה קבע ב-2020 כי פינוי ערים הוא אירוע מורכב המחייב תכנון מוקדם, והמליץ להשלים תכנון לפינוי שדרות וקריית שמונה, אך התכנון לא הושלם עד המלחמה.",
+      "year": 2020,
+      "by": "ORG-SCO",
+      "acted_upon": "NO",
+      "page": 11,
+      "quote": "פינוי ערים הוא אירוע מורכב המחייב תכנון ותיאום בין הרשות המקומית לגורמים המפנים"
+    },
+    {
+      "key": "W2",
+      "statement_he": "באפריל 2007, לאחר מלחמת לבנון השנייה, הטילה הממשלה על שרי הביטחון אחריות-על לטיפול בעורף ולהגדרת תחומי האחריות והסמכות; הנושא לא הוסדר.",
+      "year": 2007,
+      "by": "ORG-GOV",
+      "acted_upon": "NO",
+      "page": 23,
+      "quote": "באפריל 7007 הטילה הממשלה על שרי הביטחון \"אחריות-על\" לטיפול בעורף במצבי חירום"
+    },
+    {
+      "key": "W3",
+      "statement_he": "בדוח הקורונה העלה מבקר המדינה את הצורך בגוף מרכזי לניהול משבר לאומי; המל״ל הקפיא את ההצעה בנושא ולא הוגשה לרה״מ.",
+      "year": null,
+      "by": "ORG-SCO",
+      "acted_upon": "NO",
+      "page": 10,
+      "quote": "העלה מבקר המדינה את הצורך בהקמת גוף מרכזי לניהול משבר לאומי"
+    },
+    {
+      "key": "W4",
+      "statement_he": "יו״ר פורום יישובי קו העימות התריע לפני המלחמה כי תרגילי הפינוי לבתי ספר אינם רלוונטיים ואינם ישימים.",
+      "year": null,
+      "by": "יו״ר פורום יישובי קו העימות",
+      "acted_upon": "NO",
+      "page": 12,
+      "quote": "הוא התריע על כך שתרגילי פינוי האוכלוסייה שנערכו בשנים האחרונות לבתי הספר אינם רלוונטיים ואינם ישימים"
+    }
+  ],
+  "assumptions": [
+    {
+      "key": "A1",
+      "statement_he": "תוכנית מלון אורחים הניחה שמערך הקליטה יתבסס על בתי ספר ומוסדות ציבור ברשויות הקולטות, ובמקרה הצורך על פנימיות, אכסניות ובתי מלון; בפועל כל המפונים נקלטו בבתי מלון.",
+      "status": "REFUTED",
+      "criticality": "CRITICAL",
+      "page": 3
+    },
+    {
+      "key": "A2",
+      "statement_he": "תכנון צה״ל הניח שפינוי ערים יבוצע רק אחרי השלמת פינוי היישובים הכפריים ולכן יהיה זמן להשלים תכנון מפורט; בפועל ערים (קריית שמונה, שדרות) פונו בתוך החודש הראשון ללא תכנון.",
+      "status": "REFUTED",
+      "criticality": "HIGH",
+      "page": 11
+    },
+    {
+      "key": "A3",
+      "statement_he": "תרחיש הייחוס של ההחלטה כולל פינוי של עד 300,000 איש במלחמה רב-זירתית או ברעידת אדמה, בהנחה של שהייה קצרה יחסית.",
+      "status": "OPEN",
+      "criticality": "HIGH",
+      "page": 11
+    }
+  ],
+  "legal_bases": [
+    {"ref_he": "החלטת ממשלה ״מלון אורחים״ - תוכנית פעולה לאומית לפינוי וקליטה של אוכלוסייה", "basis_type": "GOV_DECISION", "year": 2012, "page": 2},
+    {"ref_he": "החלטת ממשלה על הקמת מערך פס״ח במשרד הפנים (1960)", "basis_type": "GOV_DECISION", "year": 1960, "page": 14},
+    {"ref_he": "החלטת ממשלה 950 - תוכנית פעולה לאומית לפינוי וקליטת אוכלוסייה בסמוך לגבול רצועת עזה", "basis_type": "GOV_DECISION", "year": 2023, "page": 14},
+    {"ref_he": "החלטת ממשלה 1006 - רח״ל אחראית על ניהול קליטת המפונים", "basis_type": "GOV_DECISION", "year": 2023, "page": 15},
+    {"ref_he": "החלטת ממשלה על הקמת רח״ל (2007)", "basis_type": "GOV_DECISION", "year": 2007, "page": 13},
+    {"ref_he": "חוק ההתגוננות האזרחית (1951)", "basis_type": "PRIMARY_LAW", "year": 1951, "page": 26},
+    {"ref_he": "חוק הנוער (טיפול והשגחה), התש״ך-1960", "basis_type": "PRIMARY_LAW", "year": 1960, "page": 21},
+    {"ref_he": "חוק ההתייעלות הכלכלית (תיקוני חקיקה להשגת יעדי התקציב), התשע״ו-2015, פרק ו׳ (הנומרטור)", "basis_type": "PRIMARY_LAW", "year": 2015, "page": 10}
+  ],
+  "systems": [
+    {"name_he": "פורטל ״אגמים״ (תמונת מצב המפונים של פיקוד העורף)", "operated_by": "ORG-HFC", "issue_he": "כלל סקרים בלבד ולא נתוני רישום מזוהים, ולכן לא שירת את משרדי הממשלה בטיפול בצרכי המפונים", "page": 18},
+    {"name_he": "מערכות המידע של משרד החינוך לשיבוץ תלמידים", "operated_by": "ORG-MOE", "issue_he": "חוסר מידע על שיבוץ ומקום שהייה של אלפי תלמידים מפונים ועל נוכחות שיטתית", "page": 20}
+  ],
+  "programs": [
+    {"name_he": "מלון אורחים - התוכנית הלאומית לפינוי וקליטת אוכלוסייה", "owner": "ORG-PASACH", "budget_nis": null, "page": 2},
+    {"name_he": "מרחק בטוח - התוכנית הלאומית והצה״לית לפינוי וקליטה", "owner": "ORG-NEMA", "budget_nis": null, "page": 11},
+    {"name_he": "מחסה הולם - הצעת עדכון למלון אורחים", "owner": "ORG-NEMA", "budget_nis": null, "page": 10},
+    {"name_he": "סל״ע ומית״ר - תוכניות לבני נוער בסיכון", "owner": "ORG-MOW", "budget_nis": null, "page": 22},
+    {"name_he": "מרכזי יחד - מענה חינוכי למפונים", "owner": "ORG-MOE", "budget_nis": null, "page": 20}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "תוכנית פינוי שנקבעה בשגרה חייבת להתבסס על התרחישים שהמציאות מייצרת (פינוי ממושך, ערים, מתפנים עצמאית, בתי מלון) ולא על תרחיש מועדף אחד שאינו ישים.", "from": ["F7", "F8", "F9", "F10", "F11"]},
+    {"key": "L2", "statement_he": "גוף מתכלל יחיד עם סמכות חוקית ותקציב הוא תנאי לניהול הטיפול במפונים; בלעדיו נוצרים מוקדי שליטה מתחרים ומפונים ללא כתובת.", "from": ["F1", "F5", "F16", "F17", "F19"]},
+    {"key": "L3", "statement_he": "מחלוקת בין משרדים על אחריות חייבת להיות מוכרעת במהירות על ידי ראש הממשלה או הממשלה, ולא להישאר פתוחה עד להסלמה.", "from": ["F13", "F14", "F15"]},
+    {"key": "L4", "statement_he": "שירותי חינוך ורווחה לילדים ולנוער בסיכון מחייבים רישום מזוהה, מעקב נוכחות וכוח אדם מוכן מראש כבר בימים הראשונים של פינוי.", "from": ["F18", "F20", "F22", "F25", "F26", "F27"]}
+  ]
+}

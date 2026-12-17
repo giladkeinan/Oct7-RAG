@@ -1,0 +1,523 @@
+{
+  "unit": "2026-05-101-Blood",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": "2026-05",
+    "audit_period": "12.2024–06.2025",
+    "summary_he": "הדוח בדק את משק הדם הלאומי בשגרה ובחירום, בדגש על אספקת הדם לבתי החולים סורוקה וברזילי ב-7 באוקטובר. נמצאו מלאי דם נמוך מהנדרש במד\"א ובסורוקה, עיכובי שינוע, היעדר אסדרה לשינוע, מיגון חסר בבנקי דם ומערכות מחשוב בסיסיות.",
+    "domains": ["HEALTH", "EMERGENCY_MANAGEMENT", "CIVIL_PROTECTION"],
+    "audited_orgs": ["ORG-MOH", "ORG-MDA", "ORG-HMO", "ORG-HFC", "NEW:הרשות העליונה לאשפוז ובריאות", "NEW:המשרד להגנת הסביבה"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "ב-7.10.23 היה מלאי הדם מסוג 0 בבוקר במד\"א לכל היותר 534 מנות במקום 750 הנדרשות, פער של כ-30%.",
+      "finding_type": "GAP_SUPPLY_CHAIN",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MDA", "NEW:הרשות העליונה לאשפוז ובריאות"],
+      "places": [],
+      "population_groups": ["WOUNDED"],
+      "domains": ["HEALTH", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 534, "unit": "COUNT", "measure_he": "מנות דם מסוג 0 במד\"א בבוקר 7.10.23 לכל היותר", "as_of": "2023-10-07"},
+        {"value": 750, "unit": "COUNT", "measure_he": "מנות דם מסוג 0 נדרשות לפי הרשות העליונה לאשפוז ובריאות", "as_of": "2023-10-07"}
+      ],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "בשעות הבוקר של שבעה באוקטובר היו"
+    },
+    {
+      "key": "F2",
+      "statement_he": "מלאי הדם ההתחלתי בסורוקה בבוקר 7.10 היה נמוך מהנדרש: 166 מנות במקום 207, ומסוג 0 רק 48 במקום 73; סורוקה נותר פעמיים עם מלאי מזערי של דם מסוג 0.",
+      "finding_type": "GAP_SUPPLY_CHAIN",
+      "severity": "CRITICAL",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-HMO", "ORG-MDA"],
+      "places": ["באר שבע"],
+      "population_groups": ["WOUNDED"],
+      "domains": ["HEALTH", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 166, "unit": "COUNT", "measure_he": "מנות דם בסורוקה בבוקר 7.10.23 מול 207 נדרשות", "as_of": "2023-10-07"},
+        {"value": 48, "unit": "COUNT", "measure_he": "מנות דם מסוג 0 בסורוקה מול 73 נדרשות", "as_of": "2023-10-07"},
+        {"value": 28, "unit": "COUNT", "measure_he": "מנות דם מסוג 0 שנותרו בסורוקה בשעה 18:25", "as_of": "2023-10-07"}
+      ],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "בסורוקה בבוקר שבעה באוקטובר היה נמוך מהנדרש על פי נוהל משרד הבריאות"
+    },
+    {
+      "key": "F3",
+      "statement_he": "מד\"א סיפק לסורוקה לאורך 7.10 רק כמחצית ממנות הדם מסוג 0 שהוזמנו (215 מתוך 407).",
+      "finding_type": "GAP_SUPPLY_CHAIN",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MDA"],
+      "places": ["באר שבע"],
+      "population_groups": ["WOUNDED"],
+      "domains": ["HEALTH"],
+      "figures": [
+        {"value": 215, "unit": "COUNT", "measure_he": "מנות דם מסוג 0 שסופקו לסורוקה מתוך 407 שהוזמנו", "as_of": "2023-10-07"}
+      ],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "סיפק מד\"א לסורוקה רק כחצי מכמות מנות הדם מסוג 0 שהזמין סורוקה"
+    },
+    {
+      "key": "F4",
+      "statement_he": "הזמנת הדם הראשונה של סורוקה מ-8:40 הגיעה רק כשלוש שעות וחצי אחר כך, ובברזילי הדם סופק כעבור כשלוש שעות, בגלל בעיות שינוע והישענות על חברות משלוחים פרטיות.",
+      "finding_type": "GAP_TRANSPORT_UNCONTRACTED",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "SPOF",
+      "phase": null,
+      "orgs": ["ORG-MDA", "ORG-HMO", "ORG-MOH"],
+      "places": ["באר שבע", "אשקלון"],
+      "population_groups": ["WOUNDED"],
+      "domains": ["HEALTH", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 3.5, "unit": "HOURS", "measure_he": "שעות מהזמנת הדם הראשונה של סורוקה עד הגעתה", "as_of": "2023-10-07"},
+        {"value": 722, "unit": "PERSONS", "measure_he": "פצועים שהגיעו לסורוקה עד הגעת המשלוח הראשון", "as_of": "2023-10-07"}
+      ],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "כשלוש שעות וחצי לאחר ביצוע"
+    },
+    {
+      "key": "F5",
+      "statement_he": "משרד הבריאות, הרשות העליונה לאשפוז ובריאות וחמ\"ל הבריאות הלאומי לא היו מודעים ב-7.10 לבעיות אספקת הדם בסורוקה ובברזילי ולא היה להם מערכת ממוחשבת לתמונת מצב של מלאי הדם בבתי החולים.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "HIGH",
+      "layer": 6,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOH", "NEW:הרשות העליונה לאשפוז ובריאות"],
+      "places": [],
+      "population_groups": ["WOUNDED"],
+      "domains": ["HEALTH", "EMERGENCY_MANAGEMENT", "INFORMATION_SYSTEMS"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "לא היו מודעים לבעיות שעלו"
+    },
+    {
+      "key": "F6",
+      "statement_he": "תרחיש של פצועים רבים כמו ב-7.10 לא היה חלק מתרחישי הייחוס הלאומיים ולכן לא נכלל בתורת הלחימה של מערכת הבריאות.",
+      "finding_type": "GAP_SCENARIO_NOT_COVERED",
+      "severity": "HIGH",
+      "layer": 7,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOH"],
+      "places": ["עוטף עזה"],
+      "population_groups": ["WOUNDED"],
+      "domains": ["HEALTH", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 1345, "unit": "PERSONS", "measure_he": "פצועים שהגיעו לבתי החולים עד חצות 7.10.23", "as_of": "2023-10-07"}
+      ],
+      "repeat_of": null,
+      "page": 2,
+      "quote": "הוא אירוע קיצון שלא היה חלק מתרחישי הייחוס הלאומיים"
+    },
+    {
+      "key": "F7",
+      "statement_he": "מלאי הדם הארצי, ובעיקר מסוג 0, ירד מתחת לנדרש בתקופות מסוימות בשנה, ובכלל זה בחגי תשרי ערב 7.10 (כ-70% מהנדרש מסוג 0); משרד הבריאות ומד\"א לא גיבשו תוכנית הסברה רב-שנתית.",
+      "finding_type": "GAP_SUPPLY_CHAIN",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOH", "ORG-MDA"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["HEALTH"],
+      "figures": [
+        {"value": 70, "unit": "PERCENT", "measure_he": "מלאי ארצי מסוג 0 מהנדרש, סוף אוגוסט עד 7.10.23", "as_of": "2023-10-07"},
+        {"value": 60, "unit": "PERCENT", "measure_he": "מלאי ארצי מסוג 0 מהנדרש, אפריל–מאי 2023 (OCR לא ודאי)", "as_of": "2023-05"}
+      ],
+      "repeat_of": "דוח שנתי 41 של מבקר המדינה (1990) על מערך שירותי הדם",
+      "page": 12,
+      "quote": "מלאי הדם הארצי מסוג 0 [שנחשב"
+    },
+    {
+      "key": "F8",
+      "statement_he": "תרומות הדם בצה\"ל ירדו כ-25% בין 2022 ל-2024.",
+      "finding_type": "OTHER",
+      "severity": "LOW",
+      "layer": 3,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["ORG-IDF", "ORG-MDA"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["HEALTH", "SECURITY"],
+      "figures": [
+        {"value": 49930, "unit": "COUNT", "measure_he": "תרומות דם בצה\"ל ב-2024, מול 66,237 ב-2022 (OCR לא ודאי)", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 13,
+      "quote": "מספר תרומות הדם בצה\"ל הלך וירד"
+    },
+    {
+      "key": "F9",
+      "statement_he": "הרשות העליונה לאשפוז ובריאות לא קבעה במשך שנים את מלאי מרכיבי הדם שבית חולים נדרש להחזיק; ההנחיה פורסמה רק במאי 2025.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["NEW:הרשות העליונה לאשפוז ובריאות", "ORG-MOH"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["HEALTH"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 13,
+      "quote": "לא קבעה את מלאי מרכיבי הדם"
+    },
+    {
+      "key": "F10",
+      "statement_he": "בתי חולים לא דיווחו למד\"א על כל סוגי מנות הדם שברשותם (מסוננות, מוקרנות), ומשרד הבריאות לא הגדיר מה לדווח, ולכן תמונת המצב הלאומית חלקית.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "MEDIUM",
+      "layer": 4,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-MOH", "ORG-MDA"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["HEALTH", "INFORMATION_SYSTEMS"],
+      "figures": [
+        {"value": 10, "unit": "COUNT", "measure_he": "בתי חולים שלא דיווחו על מנות מסוננות לפני 7.10", "as_of": "2023-10-07"}
+      ],
+      "repeat_of": null,
+      "page": 14,
+      "quote": "תמונת המצב שהייתה למשרד הבריאות בנוגע"
+    },
+    {
+      "key": "F11",
+      "statement_he": "משרד הבריאות לא הסדיר מי רשאי לשנע דם בחירום; כמעט כל בתי החולים נשענים על חברות משלוחים פרטיות ללא קשר מוסדר עם כוחות הביטחון וההצלה.",
+      "finding_type": "GAP_TRANSPORT_UNCONTRACTED",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOH", "ORG-MDA"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["HEALTH", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 20, "unit": "COUNT", "measure_he": "בתי חולים מתוך 21 שהתקשרו עם חברת משלוחים פרטית", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 14,
+      "quote": "משרד הבריאות לא הסדיר בנהליו אל מול מד\"א ובתי החולים מי הם הגורמים"
+    },
+    {
+      "key": "F12",
+      "statement_he": "מד\"א לא תרגל שינוע דם לבתי חולים בשנים שנבדקו, ו-17 בתי חולים מתוך 21 לא תרגלו את נהגיהם; יותר ממחצית לא סיפקו ציוד מיגון אישי לנהגים; רבים אינם מעבירים דם בין בתי חולים.",
+      "finding_type": "GAP_NOT_EXERCISED",
+      "severity": "MEDIUM",
+      "layer": 4,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MDA", "ORG-MOH"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["HEALTH", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 17, "unit": "COUNT", "measure_he": "בתי חולים מתוך 21 שלא ערכו תרגולים לנהגי שינוע דם (OCR לא ודאי)", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 15,
+      "quote": "מד\"א לא תרגל שינוע מנות דם ממד\"א אל בתי החולים"
+    },
+    {
+      "key": "F13",
+      "statement_he": "בשבועות הראשונים למלחמה התרים מד\"א יותר מהנדרש (כ-2.5 מהקצב הנדרש), הרשות העליונה לא הנחתה להפחית ההתרמות, והמלאי הארצי עלה על הנדרש בפי שלושה עד סוף אוקטובר, עם חשש להשמדת מנות.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-MDA", "NEW:הרשות העליונה לאשפוז ובריאות", "ORG-MOH"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["HEALTH"],
+      "figures": [
+        {"value": 40, "unit": "PERCENT", "measure_he": "עודף התרמות ב-19.10.23 מעל הנדרש", "as_of": "2023-10-19"}
+      ],
+      "repeat_of": null,
+      "page": 16,
+      "quote": "הרשות לא הנחתה את"
+    },
+    {
+      "key": "F14",
+      "statement_he": "רק ל-75 מתוך 145 אתרי התרמת דם לחירום שאושרו הושלמה תפיסת מקרקעין בידי פקע\"ר, ולכן יתר האתרים עלולים שלא להיות זמינים.",
+      "finding_type": "GAP_LEGAL_BASIS_WEAK",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-HFC", "ORG-MDA", "ORG-MOH"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["HEALTH", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 75, "unit": "COUNT", "measure_he": "אתרי התרמה שהושלמה בהם תפיסת מקרקעין מתוך 145 (OCR לא ודאי)", "as_of": "2025-06"}
+      ],
+      "repeat_of": "החלטת ממשלה מ-2007 בנושא אתרי התרמה",
+      "page": 17,
+      "quote": "פקע\"ר השלים את הליך"
+    },
+    {
+      "key": "F15",
+      "statement_he": "לא בוצע תחקיר משותף של הרשות העליונה, משרד הבריאות ומד\"א על אספקת הדם לסורוקה ולברזילי ועל היקף ההתרמות, והפקת הלקחים חלקית.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "MEDIUM",
+      "layer": 9,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["NEW:הרשות העליונה לאשפוז ובריאות", "ORG-MOH", "ORG-MDA"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["HEALTH"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 18,
+      "quote": "לא ביצעו הליך של הפקת לקחים בנוגע לאספקת הדם לבתי"
+    },
+    {
+      "key": "F16",
+      "statement_he": "יותר ממחצית בנקי הדם בבתי החולים אינם מוגנים מירי, ולחמישה מהם אין תוכנית מעבר למקום מוגן; משרד הבריאות לא ערך סקר ארצי למיגון בנקי הדם.",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOH", "ORG-HFC"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["HEALTH", "CIVIL_PROTECTION"],
+      "figures": [
+        {"value": 12, "unit": "COUNT", "measure_he": "בנקי דם לא מוגנים מתוך 21 שנבדקו (כ-57%)", "as_of": "2025-06"},
+        {"value": 5, "unit": "COUNT", "measure_he": "בנקי דם לא מוגנים ללא תוכנית מעבר", "as_of": "2025-06"}
+      ],
+      "repeat_of": null,
+      "page": 19,
+      "quote": "בנקי הדם אינם מוגנים כלל"
+    },
+    {
+      "key": "F17",
+      "statement_he": "מקרן דם רדיואקטיבי ברמב\"ם הופעל כ-15 שנים במקום לא בטוח בניגוד לליקויים חוזרים בבקרות; המשרד להגנת הסביבה לא אכף, ומשרד הבריאות לא פעל להחלפת מקרנים ברחבי המדינה.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["NEW:המשרד להגנת הסביבה", "ORG-MOH", "NEW:רמב\"ם"],
+      "places": ["חיפה"],
+      "population_groups": ["GENERAL"],
+      "domains": ["HEALTH", "CIVIL_PROTECTION"],
+      "figures": [
+        {"value": 15, "unit": "YEARS", "measure_he": "שנות שימוש במקרן במקומו החדש ברמב\"ם", "as_of": "2025-07"},
+        {"value": 5, "unit": "COUNT", "measure_he": "מוסדות שמשתמשים במקרני דם רדיואקטיביים", "as_of": "2025-06"}
+      ],
+      "repeat_of": null,
+      "page": 20,
+      "quote": "המשרד להג\"ס אף לא פנה בכל השנים האלה למשרד"
+    },
+    {
+      "key": "F18",
+      "statement_he": "מערכות המחשוב בבנקי הדם בסיסיות ואינן מתריעות על מלאי מזערי, והזמנות הדם ממד\"א נעשות בטלפון ובנייר; אין ממשק בין מערכות מד\"א לבתי החולים.",
+      "finding_type": "MISSING_CAPABILITY_OR_REQUIREMENT",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOH", "ORG-MDA"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["HEALTH", "INFORMATION_SYSTEMS"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 21,
+      "quote": "הזמנות דם ומוצריו ממד\"א מבוצעות בצורה ידנית וטלפונית ולא בצורה ממוחשבת"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "הרשות העליונה ומשרד הבריאות, בשיתוף מד\"א, סורוקה וברזילי, ינתחו את אירועי אספקת הדם ושינועו ב-7.10 ויפיקו לקחים לגבי רמות מלאי נדרשות ושינוע.",
+      "directed_to": ["NEW:הרשות העליונה לאשפוז ובריאות", "ORG-MOH", "ORG-MDA", "ORG-HMO"],
+      "addresses": ["F1", "F2", "F3", "F4", "F15"],
+      "intervention_type": ["RECOVER", "PREVENT"],
+      "urgency": "HIGH",
+      "page": 22,
+      "quote": "לנתח את אירועי אספקת הדם ושינועו לסורוקה ולברזילי בשבעה באוקטובר"
+    },
+    {
+      "key": "R2",
+      "action_he": "לגבש תוכנית רב-שנתית להתמודדות עם מחסור בתרומות דם בחגים ובחופשות, כולל הסברה ותמריצים, ולבחון את הירידה בתרומות הדם מצה\"ל.",
+      "directed_to": ["ORG-MOH", "ORG-MDA", "ORG-IDF"],
+      "addresses": ["F7", "F8"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 22,
+      "quote": "משרד הבריאות ומד\"א יגבשו תוכנית רב-שנתית להתמודדות עם מחסור"
+    },
+    {
+      "key": "R3",
+      "action_he": "משרד הבריאות יגדיר לבתי החולים איזה מידע על מלאי הדם עליהם לדווח (כולל מנות מסוננות, מוקרנות ומוצלבות) ויגדיר מקרים ותנאים להעברת מנות בין בתי חולים בחירום.",
+      "directed_to": ["ORG-MOH"],
+      "addresses": ["F10", "F5"],
+      "intervention_type": ["DETECT"],
+      "urgency": "MEDIUM",
+      "page": 23,
+      "quote": "שמשרד הבריאות יגדיר לבתי החולים את המידע שהוא מבקש לקבל"
+    },
+    {
+      "key": "R4",
+      "action_he": "חמ\"ל הבריאות הלאומי יעקוב בחירום אחר היקף ההתרמות ורמות המלאי, ינהל מדיניות התרמות משותפת עם מד\"א ויפיק לקחים מההתרמות ב-7.10 ובנובמבר 2023; משרד הבריאות יפרסם הנחיות להתרמות עצמאיות של בתי חולים.",
+      "directed_to": ["NEW:הרשות העליונה לאשפוז ובריאות", "ORG-MDA", "ORG-MOH"],
+      "addresses": ["F13"],
+      "intervention_type": ["DETECT", "MITIGATE"],
+      "urgency": "MEDIUM",
+      "page": 23,
+      "quote": "יעקוב באופן שוטף בעיתות חירום אחר היקף ההתרמות"
+    },
+    {
+      "key": "R5",
+      "action_he": "פקע\"ר ישלים את תפיסת המקרקעין באתרי ההתרמה שאושרו.",
+      "directed_to": ["ORG-HFC"],
+      "addresses": ["F14"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 23,
+      "quote": "על פקע\"ר להשלים את הליך תפיסת המקרקעין"
+    },
+    {
+      "key": "R6",
+      "action_he": "משרד הבריאות, בשיתוף מד\"א, יסדיר את שינוע הדם בחירום (גורם אחראי, כלי רכב, זמני אספקה, ציוד מיגון), וידרוש תרגולי שינוע של מד\"א ושל בתי החולים לנהגים.",
+      "directed_to": ["ORG-MOH", "ORG-MDA", "ORG-HFC"],
+      "addresses": ["F4", "F11", "F12"],
+      "intervention_type": ["PREVENT", "BACKUP"],
+      "urgency": "HIGH",
+      "page": 24,
+      "quote": "להסדיר את נושא שינוע משלוחי הדם ממד\"א לבתי החולים בעיתות"
+    },
+    {
+      "key": "R7",
+      "action_he": "משרד הבריאות עם פקע\"ר ובתי החולים ישלימו את הסקר הארצי למיגון בנקי הדם, וכל בית חולים עם בנק דם לא מוגן יגבש תוכנית מעבר מפורטת עם לוחות זמנים ואחריות.",
+      "directed_to": ["ORG-MOH", "ORG-HFC", "ORG-HMO"],
+      "addresses": ["F16"],
+      "intervention_type": ["PREVENT", "BACKUP"],
+      "urgency": "HIGH",
+      "page": 24,
+      "quote": "להשלים את הסקר בנוגע לתנאי המיגון של בנקי הדם ברחבי"
+    },
+    {
+      "key": "R8",
+      "action_he": "המשרד להגנת הסביבה ינקוט את כל הכלים לאכיפת תנאי השימוש במכשירי קרינה רדיואקטיביים, ומשרד הבריאות יפעל מול בתי חולים להחלפת מקרני דם רדיואקטיביים במקרני רנטגן.",
+      "directed_to": ["NEW:המשרד להגנת הסביבה", "ORG-MOH"],
+      "addresses": ["F17"],
+      "intervention_type": ["PREVENT", "BLOCK"],
+      "urgency": "HIGH",
+      "page": 24,
+      "quote": "ישתמש בכל הכלים העומדים לרשותו כדי לממש את סמכותו"
+    },
+    {
+      "key": "R9",
+      "action_he": "משרד הבריאות ובתי החולים יגדירו דוחות והתראות נדרשים במערכות בנקי הדם, וישקדמו מערכת הזמנות ממוחשבת בין בתי החולים למד\"א שתספק תמונת מצב ארצית.",
+      "directed_to": ["ORG-MOH", "ORG-MDA", "ORG-HMO"],
+      "addresses": ["F18", "F5"],
+      "intervention_type": ["DETECT"],
+      "urgency": "MEDIUM",
+      "page": 25,
+      "quote": "יגדירו אילו דוחות, נתונים והתראות צריכים להיכלל במערכת המחשוב"
+    },
+    {
+      "key": "R10",
+      "action_he": "שר הבריאות יוודא שהרשות העליונה, חמ\"ל הבריאות, משרד הבריאות ומד\"א ינהלו את משק הדם בראייה כוללת, עם תמונת מצב מלאה ומהימנה של המלאי הארצי.",
+      "directed_to": ["ORG-MOH", "NEW:הרשות העליונה לאשפוז ובריאות", "ORG-MDA"],
+      "addresses": ["F1", "F5"],
+      "intervention_type": ["DETECT", "PREVENT"],
+      "urgency": "HIGH",
+      "page": 27,
+      "quote": "יתכננו וינהלו את פעילות מערך הדם במדינה בראייה כוללת"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "המבקר משבח את ההתגייסות יוצאת הדופן של צוותי מד\"א ובתי החולים, מתרימי הדם והמתנדבים ב-7.10.",
+      "orgs": ["ORG-MDA", "ORG-HMO"],
+      "page": 22,
+      "quote": "ההתגייסות יוצאת הדופן של צוותי מד\"א ובתי החולים"
+    },
+    {
+      "statement_he": "\"פורום הדם\" שהוקם סמוך למבצע עם כלביא עקב אחר המלאי וההתרמות היומיות והנחה להפחית התרמות כדי למנוע השמדת מנות.",
+      "orgs": ["ORG-MOH", "ORG-MDA", "ORG-HFC"],
+      "page": 22,
+      "quote": "בדיונים שוטפים שנערכו ב\"פורום הדם\""
+    }
+  ],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "בדוח שנתי 41 משנת 1990 צוין שבתקופות חגים וחופשות יש מחסור קבוע בדם ומד\"א לא נערך לכך.",
+      "year": 1990,
+      "by": "ORG-SCO",
+      "acted_upon": "NO",
+      "page": 13,
+      "quote": "אך מד\"א לא נערך לכך"
+    },
+    {
+      "key": "W2",
+      "statement_he": "ועדת הדם המליצה באוקטובר 2023 לערוך סקר ארצי של מיגון בנקי הדם; הסקר לא נערך עד יוני 2025.",
+      "year": 2023,
+      "by": "NEW:ועדת הדם",
+      "acted_upon": "NO",
+      "page": 19,
+      "quote": "לערוך סקר ארצי לגבי תנאי המיגון של בנקי הדם ברחבי"
+    }
+  ],
+  "assumptions": [
+    {
+      "key": "A1",
+      "statement_he": "מערכת הבריאות נערכה לפי תורת הלחימה ללא תרחיש של מספר כה גדול של פצועים ומשך לחימה ארוך מהעוטף.",
+      "status": "REFUTED",
+      "criticality": "CRITICAL",
+      "page": 2
+    },
+    {
+      "key": "A2",
+      "statement_he": "בתי חולים מחזיקים בשגרה מלאי דם לשלושה ימי צריכה ומד\"א אחראי לספק דם בכל שעות היממה בחירום.",
+      "status": "REFUTED",
+      "criticality": "HIGH",
+      "page": 3
+    }
+  ],
+  "legal_bases": [
+    {"ref_he": "חוק מגן דוד אדום, התש\"י-1950", "basis_type": "PRIMARY_LAW", "year": 1950, "page": 2},
+    {"ref_he": "חוק זכויות החולה, התשנ\"ו-1996", "basis_type": "PRIMARY_LAW", "year": 1996, "page": 2},
+    {"ref_he": "החלטת ממשלה משנת 1986 על הקמת הרשות העליונה לאשפוז ובריאות בשעת חירום", "basis_type": "GOV_DECISION", "year": 1986, "page": 3},
+    {"ref_he": "נוהל משרד הבריאות \"הפעלת בנק דם ומתן עירויי דם ומרכיביו\"", "basis_type": "PROCEDURE", "year": 2020, "page": 15},
+    {"ref_he": "תקנות הרוקחים (יסודות רדיואקטיביים ומוצריהם), התש\"ם-1980", "basis_type": "REGULATION", "year": 1980, "page": 19}
+  ],
+  "systems": [
+    {"name_he": "מערכות מחשוב בנקי דם בבתי החולים", "operated_by": "ORG-MOH", "issue_he": "אפיון בסיסי, ללא דוחות היסטוריים והתראת קו אדום", "page": 21},
+    {"name_he": "מערכת הזמנת דם ממוחשבת של מד\"א", "operated_by": "ORG-MDA", "issue_he": "אין ממשק עם מערכות בתי החולים ולכן נדרש אפיון מחדש", "page": 21}
+  ],
+  "programs": [],
+  "lessons": [
+    {"key": "L1", "statement_he": "מלאי חירום קריטי כגון דם חייב להישמר ברמה הנדרשת גם בתקופות חגים ובשגרה, עם שינוע מוסדר ומתורגל ותמונת מצב ארצית בזמן אמת.", "from": ["F1", "F2", "F4", "F5"]},
+    {"key": "L2", "statement_he": "תשתיות חיוניות כגון בנקי דם צריכות להיות ממוגנות עם תוכנית מעבר, וסיכונים כגון מקרנים רדיואקטיביים דורשים אכיפה.", "from": ["F16", "F17"]}
+  ]
+}

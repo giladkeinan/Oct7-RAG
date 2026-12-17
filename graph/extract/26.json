@@ -1,0 +1,102 @@
+{
+  "unit": "2026-05-104-Hospitals",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": "2026-05",
+    "audit_period": "עד 09.2025",
+    "summary_he": "דוח משלים לדוח מיגון בתי חולים מ-6.1.26, המפרט בקצרה פערי מיגון בבתי חולים סמוכים לגבול (בתי חולים אלמוניים ב', ג', ד'). לפי החלטת ועדת המשנה של הכנסת מפורסמים רק חלקים ממנו מטעמי ביטחון. נמצא שבתי חולים נאלצו לצמצם פעילות למתחמים מוגנים לתקופות ארוכות, ושלמכשור דימות ולתשתיות קריטיות אין מיגון.",
+    "domains": ["HEALTH", "CIVIL_PROTECTION", "EMERGENCY_MANAGEMENT"],
+    "audited_orgs": ["ORG-MOH", "ORG-HFC"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "פערי המיגון בבתי חולים סמוכים לגבול מאלצים אותם בהסלמה לצמצם שירותי רפואה ולעבוד רק במתחמים מוגנים, וכך נפגעת יכולת המענה הרפואי בחירום (למשל באירוע רב נפגעים) והפעילות השוטפת; אתרי ״הכי מוגן שיש״ אינם מוגנים תקנית.",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOH", "ORG-HFC"],
+      "places": ["עוטף עזה", "יישובי קו העימות"],
+      "population_groups": ["WOUNDED", "MEDICAL_DEPENDENT", "RESIDENTS_SOUTH"],
+      "domains": ["HEALTH", "CIVIL_PROTECTION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 3,
+      "quote": "בתי החולים נאלצים לצמצם את היקף שירותי הרפואה הניתנים לציבור"
+    },
+    {
+      "key": "F2",
+      "statement_he": "בית חולים ד' פעל במתחמים מוגנים בלבד (פעילות מצומצמת) מ-7.10.23 עד 15.2.24 ובתי חולים ב' וג' מ-14.12.23; ביה״ח ב' חזר לשגרה במרץ 2024.",
+      "finding_type": "GAP_SERVICE_CONTINUITY",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOH", "ORG-HFC"],
+      "places": ["עוטף עזה"],
+      "population_groups": ["RESIDENTS_SOUTH", "WOUNDED"],
+      "domains": ["HEALTH", "CIVIL_PROTECTION"],
+      "figures": [{"value": 74, "unit": "PERSONS", "measure_he": "פצועים שהגיעו לבית חולים ד' ביממה הראשונה (7.10.23; OCR לא ודאי)", "as_of": "2023-10-07"}],
+      "repeat_of": null,
+      "page": 3,
+      "quote": "העביר את פעילותו למתחמים מוגנים בלבד (פעילות \"מצומצמת\")"
+    },
+    {
+      "key": "F3",
+      "statement_he": "בבית חולים ג' נסגרה מחלקה באוקטובר 2023 כי נמצאה במתחם לא מוגן, ורק בולי 2024 הופעלו בה חלק מהמיטות; עד ספטמבר 2024 לא חזר לפעילות מלאה, עם ירידה בתפוסת המיטות ובניתוחים האלקטיביים ברבעון האחרון של 2023 (OCR לא ודאי).",
+      "finding_type": "GAP_SERVICE_CONTINUITY",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOH"],
+      "places": [],
+      "population_groups": ["MEDICAL_DEPENDENT", "RESIDENTS_SOUTH"],
+      "domains": ["HEALTH", "CIVIL_PROTECTION"],
+      "figures": [{"value": 64, "unit": "PERCENT", "measure_he": "ירידה בשיעור התפוסה היומי הממוצע של מיטות אשפוז בבית חולים ג' (אוקטובר-דצמבר 2023; OCR לא ודאי)", "as_of": "2023-12-31"}],
+      "repeat_of": null,
+      "page": 3,
+      "quote": "ורק כמעט כשנה לאחר מכן - ביולי 2024, לאחר שביה\"ח איתר מתחם מוגן"
+    },
+    {
+      "key": "F4",
+      "statement_he": "לפי משרד הבריאות, בשל מגבלות תקציב וגובה העלות טרם הושלמה פריסה רחבה של מכשור דימות מוגן, ותשתיות קריטיות בבתי החולים עדיין אינן מוגנות.",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOH"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["HEALTH", "CIVIL_PROTECTION", "ECONOMY_BUDGET"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 4,
+      "quote": "בשל מגבלות תקציב והעלות הגבוהה, טרם הושלמה פריסה רחבה של מכשור מוגן"
+    }
+  ],
+  "recommendations": [],
+  "positive_aspects": [
+    {
+      "statement_he": "במבצע עם כלביא הבריאות ופקע״ר החמירו את הנחיות המיגון, פינו אתרי ״הכי מוגן שיש״, ובתי החולים עברו לפעילות במקומות מוגנים כך שכל המטופלים היו מוגנים (לפי תשובת משרד הבריאות).",
+      "orgs": ["ORG-MOH", "ORG-HFC"],
+      "page": 4,
+      "quote": "פקע\"ר החמיר את הנחיות המיגון, וחלק מהאתרים שהוגדרו בעבר \"הכי מוגן שיש\" פונו"
+    }
+  ],
+  "prior_warnings": [],
+  "assumptions": [],
+  "legal_bases": [
+    {"ref_he": "הכרזה על מצב מיוחד בעורף (7.10.23) והנחיות פקע״ר ומדיניות התגוננות לבתי חולים", "basis_type": "DIRECTIVE", "year": 2023, "page": 2},
+    {"ref_he": "סעיף 17 לחוק מבקר המדינה, התשי״ח-1958 (פרסום חלקי מטעמי ביטחון)", "basis_type": "PRIMARY_LAW", "year": 1958, "page": 2}
+  ],
+  "systems": [],
+  "programs": [],
+  "lessons": [
+    {"key": "L1", "statement_he": "בתי חולים בקו העימות נדרשים למרחבים מוגנים תקניים ולמכשור קריטי מוגן, אחרת הסלמה מצמצמת את יכולת המענה הרפואי בדיוק כשהצורך עולה.", "from": ["F1", "F2", "F3", "F4"]}
+  ]
+}

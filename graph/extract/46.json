@@ -1,0 +1,355 @@
+{
+  "unit": "2026-Infrastructure-101",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": "2026-02",
+    "audit_period": "08.2024–04.2025",
+    "summary_he": "הדוח בדק את היערכות מגזר האנרגיה לחירום (דלקים, גפ\"מ וגז טבעי) לאור מלחמת חרבות ברזל ומבצע עם כלביא. נמצא שאין הסדרה בחקיקה של הטיפול בעורף ושל מגזר הדלק בחירום, אין הסכמה בין השרים על מלאי חירום, יש חוסר באגירת גז טבעי ובביטחון אנרגטי, והפיקוח של משרד האנרגיה על חברות התשתית חסר.",
+    "domains": ["ENERGY_INFRASTRUCTURE", "EMERGENCY_MANAGEMENT", "ECONOMY_BUDGET"],
+    "audited_orgs": ["NEW:משרד האנרגיה והתשתיות", "NEW:רשות הגז הטבעי", "ORG-MOF", "ORG-NEMA", "ORG-NSC"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "חוק ההתגוננות האזרחית משנת 1951 נותר ללא עדכון, ולא נקבעה הסדרה חקיקתית לטיפול בעורף בחירום, כולל בתחום האנרגיה, בשל היעדר מקור תקציבי ואי-הסכמה בממשלה על הגורם המכליל; הדבר ידוע מ-2006.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "HIGH",
+      "layer": 5,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["NEW:משרד האנרגיה והתשתיות", "ORG-MOF", "ORG-GOV"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["EMERGENCY_MANAGEMENT", "ENERGY_INFRASTRUCTURE"],
+      "figures": [],
+      "repeat_of": "הצעות חקיקה של משרד האנרגיה מ-2012 ומ-2022",
+      "page": 5,
+      "quote": "was enacted over 70 years ago in 1951"
+    },
+    {
+      "key": "F2",
+      "statement_he": "אין הסכמה בין משרדי האנרגיה, האוצר והמשפטים על חקיקה להסדרת מגזר הדלק בחירום, והצעות משנת 2012 ו-2022 לא התקדמו; הדבר מקשה על הסדרת מלאי חירום, רכישת קרקע לתשתיות דלק תת-קרקעיות והסמכת מנהל מינהל הדלק להנחיות חירום.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "HIGH",
+      "layer": 5,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["NEW:משרד האנרגיה והתשתיות", "ORG-MOF", "NEW:משרד המשפטים"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["ENERGY_INFRASTRUCTURE", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": "הצעות חקיקה 2012 ו-2022",
+      "page": 5,
+      "quote": "no consensus has been reached among the Ministry of Energy, the Ministry of Finance"
+    },
+    {
+      "key": "F3",
+      "statement_he": "עדכון ההנחיות במגזר האנרגיה על ידי רח\"ל יחד עם משרד האנרגיה לא הושלם גם אחרי יותר משנה וחצי מפרוץ המלחמה.",
+      "finding_type": "GAP_PLAN_OUTDATED",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "STALE",
+      "phase": null,
+      "orgs": ["ORG-NEMA", "NEW:משרד האנרגיה והתשתיות"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["ENERGY_INFRASTRUCTURE", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "the update of guidelines within the energy sector by NEMA"
+    },
+    {
+      "key": "F4",
+      "statement_he": "אין הסכמה בין שרי הביטחון, האנרגיה והאוצר בעניין המלצות ועדת המלאים למלאי חירום של תזקיקים, והשרים לא קיימו דיון משותף לקביעת החלטה מוסכמת.",
+      "finding_type": "GAP_STRATEGY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["NEW:משרד האנרגיה והתשתיות", "ORG-MOD", "ORG-MOF"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["ENERGY_INFRASTRUCTURE", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 79, "unit": "DAYS", "measure_he": "ימי צריכה של מלאי חירום תזקיקים בישראל לעומת 90 ימים במדינות מתועשות באירופה (OCR לא ודאי)", "as_of": "2025"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "lack of consensus among the Minister of Defense, the Minister of Energy, and the Minister of"
+    },
+    {
+      "key": "F5",
+      "statement_he": "משרד האנרגיה הגדיר 407 תחנות דלק כ\"צי ברזל\" להמשך פעילות בחירום, אך נמצאו בנושא ליקויים בהצטיידות התחנות להספקת דלק בחירום.",
+      "finding_type": "GAP_PREPAREDNESS",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["NEW:משרד האנרגיה והתשתיות"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["ENERGY_INFRASTRUCTURE", "TRANSPORT"],
+      "figures": [
+        {"value": 407, "unit": "COUNT", "measure_he": "תחנות דלק שהוגדרו \"צי ברזל\" נכון לאוקטובר 2024", "as_of": "2024-10"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "designated 407 gas fueling stations across the nation to function as an"
+    },
+    {
+      "key": "F6",
+      "statement_he": "שני מכרזי אחסון גפ\"מ נכשלו בשל חוסר כדאיות כלכלית ותפעולית לגורמים המתמודדים והיעדר הסכמה בין משרדי האנרגיה והאוצר; נמצאו גם פערים משמעותיים בניהול הביקוש לגפ\"מ בחירום.",
+      "finding_type": "GAP_PREPAREDNESS",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "LATE",
+      "phase": null,
+      "orgs": ["NEW:משרד האנרגיה והתשתיות", "ORG-MOF"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["ENERGY_INFRASTRUCTURE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "failure of two tenders for LPG storage"
+    },
+    {
+      "key": "F7",
+      "statement_he": "לישראל אין מדיניות מבוססת מתודולוגיה לשיפור הביטחון האנרגטי בגז טבעי כנהוג באיחוד האירופי; אין די מקורות אספקה משלימים ומחסור בתשתית יבוא, ולישראל אין מאגר לאגירת גז טבעי בניגוד למדינות מתועשות, ורשות הגז לא סיימה מסמך עקרונות לאגירה יבשתית.",
+      "finding_type": "GAP_STRATEGY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["NEW:משרד האנרגיה והתשתיות", "NEW:רשות הגז הטבעי"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["ENERGY_INFRASTRUCTURE", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 41, "unit": "PERCENT", "measure_he": "חלק הגז הטבעי באנרגיה ראשונית בישראל, ראשון ב-OECD (OCR לא ודאי)", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "Israel lacks a reservoir for the storage of natural gas"
+    },
+    {
+      "key": "F8",
+      "statement_he": "רשות הגז הטבעי ומינהל הדלק לא קבעו הנחיות לתעדוף אספקת גז טבעי למתקני אנרגיה מסוימים, והדבר משפיע על מגזר הגפ\"מ בעת הפסקת אספקת גז.",
+      "finding_type": "GAP_PREPAREDNESS",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["NEW:רשות הגז הטבעי", "NEW:משרד האנרגיה והתשתיות"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["ENERGY_INFRASTRUCTURE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "have not established guidelines for prioritizing the supply"
+    },
+    {
+      "key": "F9",
+      "statement_he": "בהיעדר חובת דיווח של חברות האנרגיה על מוכנות להתאוששות, למשרד האנרגיה אין סמכות משפטית לפקח באופן אפקטיבי על מתקני חברות התשתית; נמצאו ליקויים בפיקוח המשרד.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["NEW:משרד האנרגיה והתשתיות", "NEW:חברת תשתיות נפט ואנרגיה", "NEW:חברת קו צינור אירופה אסיה"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["ENERGY_INFRASTRUCTURE", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "the Ministry of Energy lacks the legal authority to effectively supervise"
+    },
+    {
+      "key": "F10",
+      "statement_he": "נמצאו ליקויים בהבטחת זמינות כוח האדם החיוני הנדרש להפעלת מתקנים חיוניים במגזר האנרגיה בחירום.",
+      "finding_type": "GAP_WORKFORCE",
+      "severity": "MEDIUM",
+      "layer": 7,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["NEW:משרד האנרגיה והתשתיות", "NEW:אגף בכיר לכוח אדם חיוני במשרד העבודה"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["ENERGY_INFRASTRUCTURE", "BUSINESS_EMPLOYMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "deficiencies in ensuring the availability of essential personnel"
+    },
+    {
+      "key": "F11",
+      "statement_he": "החלטת הממשלה 1231 על סגירת בזן לא ניתחה את השפעת הסגירה על תפקוד תשתיות אנרגיה מסוימות, והגבירה את התלות ביבואן גפ\"מ יחיד שצפוי לספק כ-80% מהצריכה, בלי להתנות זאת בתנאי לסגירה; בזן מספק כיום 44% מהגפ\"מ במשק.",
+      "finding_type": "GAP_STRATEGY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "SPOF",
+      "phase": null,
+      "orgs": ["ORG-GOV", "NEW:בזן", "NEW:המועצה הלאומית לכלכלה"],
+      "places": ["חיפה"],
+      "population_groups": [],
+      "domains": ["ENERGY_INFRASTRUCTURE", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 80, "unit": "PERCENT", "measure_he": "חלקו הצפוי של יבואן גפ\"מ יחיד בצריכה", "as_of": "2029"},
+        {"value": 44, "unit": "PERCENT", "measure_he": "חלק בזן בגפ\"מ במשק כיום", "as_of": "2025"}
+      ],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "there was no provision in Resolution 1231 or in Appendix A"
+    },
+    {
+      "key": "F12",
+      "statement_he": "במבצע עם כלביא, ב-16 ביוני 2025, פגיעת טיל גרמה לנזק משמעותי לתחנת הכוח שמספקת חלק מהקיטור והחשמל למתקני בזן ולהשבתה מלאה של כל מתקני הזיקוק והחברות הבנות; שלושה עובדים נהרגו.",
+      "finding_type": "OTHER",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": null,
+      "phase": "PHS-3",
+      "orgs": ["NEW:בזן"],
+      "places": ["חיפה"],
+      "population_groups": [],
+      "domains": ["ENERGY_INFRASTRUCTURE"],
+      "figures": [
+        {"value": 3, "unit": "PERSONS", "measure_he": "עובדי בזן שנהרגו בתקיפות", "as_of": "2025-06"}
+      ],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "had inflicted significant damage on the power plant"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "הממשלה והנהגתה יפעלו בהקדם לקידום מענה נורמטיבי כולל לחירום (עדכון חוק ההתגוננות האזרחית); משרד האנרגיה, בשיתוף האוצר והמשפטים, יקדם חקיקה להסדרת מגזר הדלק בחירום, לרבות מלאי חירום, גישה לקרקע לתשתיות תת-קרקעיות והסמכת מנהל מינהל הדלק.",
+      "directed_to": ["ORG-GOV", "NEW:משרד האנרגיה והתשתיות", "ORG-MOF", "NEW:משרד המשפטים"],
+      "addresses": ["F1", "F2"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 9,
+      "quote": "the government and its leadership are urged to act"
+    },
+    {
+      "key": "R2",
+      "action_he": "מל\"ל, הקבינט המדיני-ביטחוני ומשרדי האנרגיה, האוצר והביטחון יבצעו הערכה מחדש מקיפה של מוכנות מגזר הדלק, יגדירו דרכי פעולה ואחראים ויקצו תקציב.",
+      "directed_to": ["ORG-NSC", "ORG-GOV", "NEW:משרד האנרגיה והתשתיות", "ORG-MOF", "ORG-MOD"],
+      "addresses": ["F3", "F4"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 10,
+      "quote": "execute a comprehensive reassessment of the fuel sector's readiness"
+    },
+    {
+      "key": "R3",
+      "action_he": "מנהל מינהל הדלק יוודא שהשרים הממונים על קביעת מלאי החירום מקבלים את מסקנות ועדת המלאים גם בהיעדר הסכמה; שרי האנרגיה והביטחון ידונו עם שר האוצר לקביעת החלטה מחייבת, ובמחלוקת יובא העניין לראש הממשלה.",
+      "directed_to": ["NEW:משרד האנרגיה והתשתיות", "ORG-MOD", "ORG-MOF", "ORG-NSC"],
+      "addresses": ["F4"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 10,
+      "quote": "formulating a binding decision concerning the emergency reserves"
+    },
+    {
+      "key": "R4",
+      "action_he": "משרד האנרגיה יקבע עם חברות הדלק את הצעדים הנדרשים כדי שכל תחנות \"צי הברזל\" יהיו מצוידות להספקת דלק לתחבורה בחירום.",
+      "directed_to": ["NEW:משרד האנרגיה והתשתיות"],
+      "addresses": ["F5"],
+      "intervention_type": ["BACKUP"],
+      "urgency": "MEDIUM",
+      "page": 10,
+      "quote": "equipped with the requisite tools to supply fuel for transportation"
+    },
+    {
+      "key": "R5",
+      "action_he": "משרד האנרגיה ורשות הגז הטבעי יבטיחו ביטחון אנרגטי במגזר הגז הטבעי, לרבות גיוון מקורות אספקה, יבוא גז וקידום חיפושים לאיתור מאגרים חדשים.",
+      "directed_to": ["NEW:משרד האנרגיה והתשתיות", "NEW:רשות הגז הטבעי"],
+      "addresses": ["F7", "F8"],
+      "intervention_type": ["PREVENT", "SUBSTITUTE"],
+      "urgency": "HIGH",
+      "page": 10,
+      "quote": "ensure energy security within the natural gas sector"
+    },
+    {
+      "key": "R6",
+      "action_he": "משרד האנרגיה יקדם הסדרה בחקיקה של מגזר הדלק בחירום, יקבע חובות דיווח לחברות האנרגיה ויממש סמכות להוציא הנחיות היערכות; האוצר והמשפטים יסייעו בהענקת הסמכות.",
+      "directed_to": ["NEW:משרד האנרגיה והתשתיות", "ORG-MOF", "NEW:משרד המשפטים"],
+      "addresses": ["F9"],
+      "intervention_type": ["DETECT", "PREVENT"],
+      "urgency": "HIGH",
+      "page": 11,
+      "quote": "the Ministry of Energy must assert its regulatory"
+    },
+    {
+      "key": "R7",
+      "action_he": "משרד האנרגיה, יחד עם האגף הבכיר לכוח אדם חיוני במשרד העבודה, יוודא מענה מקיף לכל צורכי כוח האדם של מגזר האנרגיה בחירום.",
+      "directed_to": ["NEW:משרד האנרגיה והתשתיות", "NEW:אגף בכיר לכוח אדם חיוני במשרד העבודה"],
+      "addresses": ["F10"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 11,
+      "quote": "ensure that there is a comprehensive response to all manpower"
+    },
+    {
+      "key": "R8",
+      "action_he": "המועצה לביטחון לאומי ומשרד האנרגיה יתייחסו לצרכים התפעוליים של תשתיות אנרגיה שעלולות להיפגע בחירום בעקבות סגירת בזן; המועצה הלאומית לכלכלה תבחן מחדש את ההנחות שבבסיס החלטה 1231 ואת סגירת בזן בסוף 2029 לאור לקחי המלחמה.",
+      "directed_to": ["ORG-NSC", "NEW:משרד האנרגיה והתשתיות", "NEW:המועצה הלאומית לכלכלה", "ORG-MOF"],
+      "addresses": ["F11", "F12"],
+      "intervention_type": ["PREVENT", "SUBSTITUTE"],
+      "urgency": "HIGH",
+      "page": 11,
+      "quote": "conduct a thorough examination of the fundamental assumptions underlying Government Resolution (1231)"
+    },
+    {
+      "key": "R9",
+      "action_he": "משרד האנרגיה יגבש תוכנית עבודה מקיפה לסגירת הפערים עם ניטור יישום, וראש הממשלה ושרי הביטחון, האוצר והמשפטים יקיימו דיון בקבינט המדיני-ביטחוני לפיקוח שוטף על תוכניות המענה לתרחיש הייחוס בתחום האנרגיה.",
+      "directed_to": ["NEW:משרד האנרגיה והתשתיות", "ORG-GOV", "ORG-MOD", "ORG-MOF"],
+      "addresses": ["F1", "F3", "F9"],
+      "intervention_type": ["DETECT", "PREVENT"],
+      "urgency": "HIGH",
+      "page": 13,
+      "quote": "to develop a comprehensive work plan aimed at closing the gaps"
+    }
+  ],
+  "positive_aspects": [],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "הצעות חקיקה של משרד האנרגיה להסדרת מגזר האנרגיה בחירום משנים 2012 ו-2022 לא קודמו; נושא הסדרת האחריות בעורף ידוע מ-2006.",
+      "year": 2012,
+      "by": "NEW:משרד האנרגיה והתשתיות",
+      "acted_upon": "NO",
+      "page": 5,
+      "quote": "legislative proposals from the Ministry of Energy dating back to 2012 and 2022"
+    }
+  ],
+  "assumptions": [
+    {
+      "key": "A1",
+      "statement_he": "ההנחה שבהחלטה 1231 שסגירת בזן בסוף 2029 אינה פוגעת בביטחון האנרגטי נבחנה במבצע עם כלביא והתבררה כבעייתית, לאור חשיבות בזן לעצמאות האנרגטית.",
+      "status": "CHALLENGED",
+      "criticality": "HIGH",
+      "page": 11
+    }
+  ],
+  "legal_bases": [
+    {"ref_he": "חוק ההתגוננות האזרחית, 1951", "basis_type": "PRIMARY_LAW", "year": 1951, "page": 5},
+    {"ref_he": "חוק משק הגז הטבעי", "basis_type": "PRIMARY_LAW", "year": null, "page": 6},
+    {"ref_he": "החלטת ממשלה 1231 בעניין סגירת בזן (בתי זיקוק)", "basis_type": "GOV_DECISION", "year": null, "page": 8},
+    {"ref_he": "תרחיש הייחוס המצרפי של רח\"ל למלחמה במרחב האזרחי", "basis_type": "DIRECTIVE", "year": null, "page": 6}
+  ],
+  "systems": [],
+  "programs": [
+    {"name_he": "צי ברזל - תחנות דלק שיפעלו בחירום", "owner": "NEW:משרד האנרגיה והתשתיות", "budget_nis": null, "page": 6}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "ביטחון אנרגטי בחירום דורש הסדרה בחקיקה, החלטה מוסכמת על מלאי חירום, אגירת גז טבעי, גיוון ספקים וסמכות פיקוח על חברות התשתית, ולא תלות באתר בודד כבזן או ביבואן יחיד.", "from": ["F2", "F4", "F7", "F9", "F11"]}
+  ]
+}

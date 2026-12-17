@@ -1,0 +1,542 @@
+{
+  "unit": "2025.6-Small-Businesses",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": "2025-06",
+    "audit_period": "08.2023–05.2024",
+    "summary_he": "הביקורת בחנה את הסיוע הכלכלי לעסקים זעירים וקטנים בחודשים הראשונים של המלחמה: קיום תוכניות מגירה כלכליות וביצוע תוכניות הפיצוי וההלוואות של רשות המסים, קרן הסיוע של צה״ל, בנק ישראל, החשכ״ל והסוכנות לעסקים קטנים. נמצא שלא היו תוכניות מגירה, הפיצויים התעכבו חודשים, תוכניות ההלוואות לא התאימו לעסקים שפונו ולבעלי עסקים במילואים, ואין גוף מתכלל לסיוע לעסקים קטנים.",
+    "domains": ["ECONOMY_BUDGET", "BUSINESS_EMPLOYMENT", "RESERVISTS", "EVACUATION"],
+    "audited_orgs": ["ORG-MOEC", "ORG-SBA", "ORG-MOF", "ORG-TAX", "ORG-BOI", "ORG-IDF", "ORG-CBS"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "היקף הפגיעה בהכנסות באוקטובר 2023 חמור יותר ככל שהעסק קטן יותר: כ-57% מהעסקים המעסיקים 5-10 עובדים העריכו שיפגעו ביותר מ-50% (לעומת כ-14% מהעסקים הגדולים), ולכן פגיעה בעסקים זעירים צפויה חמורה יותר.",
+      "finding_type": "OTHER",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["ORG-MOEC"],
+      "places": [],
+      "population_groups": ["SMALL_BUSINESSES"],
+      "domains": ["BUSINESS_EMPLOYMENT", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 57, "unit": "PERCENT", "measure_he": "עסקים מעסיקי 5-10 עובדים שהעריכו פגיעה של מעל 50% בהכנסות באוקטובר 2023 (OCR לא ודאי)", "as_of": "2023-10"},
+        {"value": 610000, "unit": "COUNT", "measure_he": "עסקים קטנים בישראל (כ-97% מכלל העסקים, 2022; OCR לא ודאי)", "as_of": "2022"}
+      ],
+      "repeat_of": null,
+      "page": 3,
+      "quote": "היקף הפגיעה הצפוי בהכנסות העסקים חמור יותר ככל שהעסק קטן יותר"
+    },
+    {
+      "key": "F2",
+      "statement_he": "משרד הכלכלה והסוכנות לעסקים קטנים, אף שהחלו להיערך וערכו תרגיל מלחמה בספטמבר 2023, לא הכינו לפני 7 באוקטובר תוכנית מגירה כלכלית מתואמת עם משרד האוצר לסיוע לעסקים זעירים וקטנים.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOEC", "ORG-SBA"],
+      "places": [],
+      "population_groups": ["SMALL_BUSINESSES"],
+      "domains": ["BUSINESS_EMPLOYMENT", "ECONOMY_BUDGET", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "לא הכינו לפני אירועי שבעה באוקטובר תוכנית מגירה כלכלית, המתואמת עם משרד האוצר"
+    },
+    {
+      "key": "F3",
+      "statement_he": "אגף התקציבים לא ערך הפקת לקחים מסודרת ממשבר הקורונה ולא גיבש תוכנית מגירה כלכלית, ובכלל זה תוכנית סיוע לעסקים קטנים, לקראת אירועי חירום.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOF"],
+      "places": [],
+      "population_groups": ["SMALL_BUSINESSES"],
+      "domains": ["ECONOMY_BUDGET", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "אג\"ת לא גיבש, בשיתוף משרדי הממשלה השונים, תוכנית מגירה כלכלית"
+    },
+    {
+      "key": "F4",
+      "statement_he": "מתווה הפיצויים שפרסם משרד האוצר ב-19.10.23 לא תואם עם משרד הכלכלה ועם המגזר העסקי; המתווה אושר בממשלה רק ב-2.11.23, בכנסת מאוחר יותר, ומערכת התביעות נפתחה בסוף נובמבר, מה שהאריך את אי-הוודאות.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-MOF", "ORG-MOEC", "ORG-TAX"],
+      "places": [],
+      "population_groups": ["SMALL_BUSINESSES"],
+      "domains": ["ECONOMY_BUDGET", "BUSINESS_EMPLOYMENT"],
+      "figures": [
+        {"value": 47, "unit": "DAYS", "measure_he": "ימים מפרוץ המלחמה עד פתיחת מערכת התביעות המקוונות לכל המסלולים (19.11.23 - כחודש וחצי)", "as_of": "2023-11-19"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "רק ב-2.11.23 אושר המתווה בממשלה"
+    },
+    {
+      "key": "F5",
+      "statement_he": "לבנק ישראל לא הייתה תוכנית מגירה כלכלית סדורה לסיוע לעסקים זעירים וקטנים בחירום, וההחלטות על התוכנית ועל ההקלות התקבלו תוצאתית לאחר 7 באוקטובר.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-BOI"],
+      "places": [],
+      "population_groups": ["SMALL_BUSINESSES"],
+      "domains": ["ECONOMY_BUDGET"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "לא הייתה לבנק תוכנית מגירה כלכלית סדורה שעיקרה סיוע לעסקים זעירים וקטנים בשעת חירום"
+    },
+    {
+      "key": "F6",
+      "statement_he": "חלק ניכר מתשלומי הפיצויים של קרן הפיצויים שולם לעסקים רק חודשיים וחצי לפחות מפרוץ המלחמה (כ-4 מיליארד ש״ח עד דצמבר 2023 ועוד כ-8.7 מיליארד עד יוני 2024), ובתקופה זו העסקים מימנו את נזקיהם ממקורותיהם.",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "CRITICAL",
+      "layer": 8,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-TAX"],
+      "places": [],
+      "population_groups": ["SMALL_BUSINESSES", "EVACUEES", "RESIDENTS_NORTH", "RESIDENTS_SOUTH"],
+      "domains": ["ECONOMY_BUDGET", "BUSINESS_EMPLOYMENT"],
+      "figures": [
+        {"value": 4000000000, "unit": "NIS", "measure_he": "פיצויים ששולמו עד דצמבר 2023 בגין אוקטובר 2023", "as_of": "2023-12"},
+        {"value": 8700000000, "unit": "NIS", "measure_he": "פיצויים נוספים ששולמו עד יוני 2024 בגין אוקטובר-דצמבר 2023", "as_of": "2024-06"}
+      ],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "חלק ניכר מתשלומי הפיצויים שולמו לעסקים רק לאחר חודשיים וחצי לכל הפחות מפרוצ המלחמה"
+    },
+    {
+      "key": "F7",
+      "statement_he": "לרשות המסים אין הבחנה ייעודית בתביעות של עסקים זעירים והיא לא ביצעה בקרה ייעודית עליהן; רק באפריל 2024, במהלך הביקורת, זירזה את הטיפול בכ-10,000 תביעות של עסקים עד 300,000 ש״ח מחזור, ובסיום הביקורת טרם הושלם הטיפול בכ-60,000 תביעות (כ-17%).",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-TAX"],
+      "places": [],
+      "population_groups": ["SMALL_BUSINESSES"],
+      "domains": ["ECONOMY_BUDGET", "BUSINESS_EMPLOYMENT"],
+      "figures": [
+        {"value": 10000, "unit": "COUNT", "measure_he": "תביעות של עוסקים פטורים ועסקים קטנים שזורזו באפריל 2024", "as_of": "2024-04"},
+        {"value": 60000, "unit": "COUNT", "measure_he": "תביעות שלא הושלם בהן הטיפול בסיום הביקורת (כ-17%)", "as_of": "2024-05"}
+      ],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "רק באפריל 2024, במהלך הביקורת זירזה רשות המיסים את הטיפול בכ-10,000 תביעות"
+    },
+    {
+      "key": "F8",
+      "statement_he": "כ-63% מהתביעות לפיצוי הוגשו באמצעות מייצגים, בעמלה של כ-10% מהפיצוי (כ-1.27 מיליארד ש״ח עד יוני 2024), מה שמעיד על מורכבות הגשה ומכביד על עסקים קטנים.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-TAX"],
+      "places": [],
+      "population_groups": ["SMALL_BUSINESSES"],
+      "domains": ["ECONOMY_BUDGET", "BUSINESS_EMPLOYMENT"],
+      "figures": [
+        {"value": 63, "unit": "PERCENT", "measure_he": "תביעות שהוגשו באמצעות מייצגים (OCR לא ודאי)", "as_of": "2024-06"},
+        {"value": 1270000000, "unit": "NIS", "measure_he": "עמלות למייצגים מכספי הפיצוי עד יוני 2024", "as_of": "2024-06"}
+      ],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "כ-63% מהתביעות בכלל המסלולים הוגשו באמצעות מייצגים"
+    },
+    {
+      "key": "F9",
+      "statement_he": "צה״ל העביר לרשות המסים את קובץ משרתי המילואים הפעילים רק בינואר 2024, כשלושה חודשים אחרי הפרוץ, ולכן הרשות לא יכלה ליישם כראוי את חוק דחיית המועדים ולתת עדיפות לבעלי עסקים במילואים; מערכת איתור בעלי עסקים במילואים שלא הגישו תביעות טרם הופעלה.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "HIGH",
+      "layer": 4,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-IDF", "ORG-TAX"],
+      "places": [],
+      "population_groups": ["RESERVISTS", "SMALL_BUSINESSES"],
+      "domains": ["RESERVISTS", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 3, "unit": "MONTHS", "measure_he": "חודשים מהפרוץ עד העברת קובץ המילואים לרשות המסים", "as_of": "2024-01"}
+      ],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "העביר לרשות המיסים קוב הכולל את משרתי המילואים הפעילים מאז אירועי שבעה באוקטובר רק בינואר"
+    },
+    {
+      "key": "F10",
+      "statement_he": "באתר רשות המסים אין סימולטור לבחירת מסלול הפיצוי המיטבי, מה שמגביר את התלות במייצגים, בעיקר בקרב עסקים קטנים בעלי משאבים מוגבלים.",
+      "finding_type": "MISSING_CAPABILITY_OR_REQUIREMENT",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-TAX"],
+      "places": [],
+      "population_groups": ["SMALL_BUSINESSES"],
+      "domains": ["ECONOMY_BUDGET", "INFORMATION_SYSTEMS"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "אין באתר של רשות המיסים כלי (סימולטור) המאפשר לבעלי עסקים לבחור את המסלול"
+    },
+    {
+      "key": "F11",
+      "statement_he": "קרן הסיוע של צה״ל ניכתה מס במקור בשיעור גורף מפיצויים לבני זוג של משרתי מילואים, ללא אפשרות להציג אישור ניכוי או תיאום מס, והנפיקה את האישור השנתי על שם משרת המילואים ולא על שם בן הזוג; החזר המס מתקבל רק אחרי תום שנת המס.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-IDF", "ORG-TAX"],
+      "places": [],
+      "population_groups": ["RESERVISTS", "SMALL_BUSINESSES"],
+      "domains": ["RESERVISTS", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 25, "unit": "PERCENT", "measure_he": "שיעור ניכוי המס במקור הגורף מפיצוי בני זוג (OCR לא ודאי)", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "במקור בשיעור של 25% באופן גורף, מבלי לאפשר הצגת אישור ניכוי מס במקור"
+    },
+    {
+      "key": "F12",
+      "statement_he": "מימוש התוכנית המוניטרית של בנק ישראל נמוך: כ-4.4 מיליארד ש״ח מתוך 10 (כ-44%) לעסקים קטנים, ורק כ-0.9 מיליארד לעסקים זעירים לפי הגדרת הסוכנות; בנק ישראל לא מיפה את קבוצות העסקים ולא אבחן את צרכיהן.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": null,
+      "orgs": ["ORG-BOI"],
+      "places": [],
+      "population_groups": ["SMALL_BUSINESSES"],
+      "domains": ["ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 4400000000, "unit": "NIS", "measure_he": "מימוש התוכנית המוניטרית לעסקים קטנים עד פברואר 2024", "as_of": "2024-02"},
+        {"value": 900000000, "unit": "NIS", "measure_he": "מימוש התוכנית לעסקים זעירים", "as_of": "2024-02"}
+      ],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "היקף מימוש התוכנית לעסקים זעירים לפי הגדרת הסוכנות עמד על כ-0.9 מיליארד ש\"ח בלבד"
+    },
+    {
+      "key": "F13",
+      "statement_he": "התוכנית המוניטרית הסתיימה בפברואר 2024 בעיצומה של המלחמה, ולבעלי עסקים שפונו או ששירתו במילואים לא הייתה פניות נפשית או זמינות פיזית לקחת הלוואות בתקופה; במועד סיום הביקורת לא היה מענה לקבוצות אלה.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": null,
+      "orgs": ["ORG-BOI"],
+      "places": [],
+      "population_groups": ["SMALL_BUSINESSES", "EVACUEES", "RESERVISTS"],
+      "domains": ["ECONOMY_BUDGET", "RESERVISTS", "EVACUATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 11,
+      "quote": "לחלק מבעלי העסקים שפונו מבתיהם ולחלק מבעלי העסקים ששירתו במילואים לא הייתה פניות"
+    },
+    {
+      "key": "F14",
+      "statement_he": "קרן ההלוואות בערבות המדינה נוצלה בכ-59% בלבד (4.7 מיליארד מתוך 8), ומסלול המילואים נפתח רק בינואר 2024, כשלושה חודשים אחרי הפרוץ, ונסגר ביוני 2024 ללא מענה לבעלי עסקים במילואים.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-MOF"],
+      "places": [],
+      "population_groups": ["SMALL_BUSINESSES", "RESERVISTS"],
+      "domains": ["ECONOMY_BUDGET", "RESERVISTS"],
+      "figures": [
+        {"value": 4700000000, "unit": "NIS", "measure_he": "הלוואות שהועמדו במסלולי חרבות ברזל בקרן ההלוואות עד 18.1.24", "as_of": "2024-01-18"},
+        {"value": 59, "unit": "PERCENT", "measure_he": "ניצול תקציב הקרן (מתוך 8 מיליארד ש״ח)", "as_of": "2024-01-18"}
+      ],
+      "repeat_of": null,
+      "page": 11,
+      "quote": "ניצול של כ-59% בלבד מתקציב קרן ההלוואות"
+    },
+    {
+      "key": "F15",
+      "statement_he": "כלי הסיוע של הסוכנות לעסקים קטנים לא נתנו מענה לצרכי בעלי עסקים שפונו (אתרי מכירה מקוונים, מתחמי עבודה משותפים, גיוס לקוחות, ירידי תוצרת חקלאית); רק כ-1% מבעלי העסקים נעזרו בה בבקשות להלוואה וכ-0.2% בייעוץ עסקי.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-SBA", "ORG-MOEC"],
+      "places": [],
+      "population_groups": ["SMALL_BUSINESSES", "EVACUEES"],
+      "domains": ["BUSINESS_EMPLOYMENT", "EVACUATION"],
+      "figures": [
+        {"value": 1, "unit": "PERCENT", "measure_he": "בעלי עסקים שנעזרו בסוכנות בהגשת בקשת הלוואה", "as_of": "2024"},
+        {"value": 0.2, "unit": "PERCENT", "measure_he": "בעלי עסקים שנעזרו בייעוץ עסקי של הסוכנות", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 11,
+      "quote": "אך היא לא נתנה מענה על צרכים אחרים שלהם, במיוחד צרכים של בעלי עסקים שפונו מבתיהם"
+    },
+    {
+      "key": "F16",
+      "statement_he": "בשונה ממשבר הקורונה, עסקים שבעליהם פונו לא קיבלו פטור מארנונה, וחייבים לשלם אותה אף שאינם פעילים; הפיצוי במסלול המחזורים כולל רכיב הוצאות קבועות כארנונה.",
+      "finding_type": "GAP_INEQUITY",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOF", "ORG-MOIN"],
+      "places": [],
+      "population_groups": ["SMALL_BUSINESSES", "EVACUEES"],
+      "domains": ["ECONOMY_BUDGET", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 12,
+      "quote": "בשונה מהפטור מארנונה שהעניקה המדינה לאותם עסקים בתקופת משבר הקורונה"
+    },
+    {
+      "key": "F17",
+      "statement_he": "הקבינט החברתי-כלכלי התכנס חמש פעמים מאז 7 באוקטובר עד סוף 2023 ולא קיים דיון בקרה ומעקב על תוכניות הסיוע לעסקים קטנים, ובשנת 2024 עד סוף הביקורת לא התכנס כלל.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-SECOCAB", "ORG-PMO", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["SMALL_BUSINESSES"],
+      "domains": ["ECONOMY_BUDGET", "GOVERNANCE"],
+      "figures": [
+        {"value": 5, "unit": "COUNT", "measure_he": "ישיבות הקבינט החברתי-כלכלי עד סוף 2023, ללא דיון בקרה על הסיוע לעסקים קטנים", "as_of": "2023-12"}
+      ],
+      "repeat_of": null,
+      "page": 12,
+      "quote": "התכנס הקבינט החברתי-כלכלי חמש פעמים אך במהלכם לא קיים דיון בקרה ומעקב"
+    },
+    {
+      "key": "F18",
+      "statement_he": "אין לרשויות המדינה הגדרה אחידה לעסק זעיר ולעסק קטן (החשכ״ל לפי מחזור, הסוכנות לפי מחזור או עובדים, רשות המסים וקרן הסיוע ללא הגדרה), מה שמקשה על בניית מאגר נתונים ותוכניות סיוע מותאמות.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "CONTRADICTORY",
+      "phase": null,
+      "orgs": ["ORG-MOF", "ORG-SBA", "ORG-TAX", "ORG-CBS"],
+      "places": [],
+      "population_groups": ["SMALL_BUSINESSES"],
+      "domains": ["ECONOMY_BUDGET", "BUSINESS_EMPLOYMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 13,
+      "quote": "אין לרשויות המדינה הגדרה אחידה לגודלם של עסקים, לרבות הגדרה לעסק זעיר"
+    },
+    {
+      "key": "F19",
+      "statement_he": "אין העברה שוטפת של מידע חיוני (דיווחי מע״מ ומחזור) מרשות המסים לסוכנות לעסקים קטנים, ולכן לסוכנות אין מאגר נתונים מקיף ועדכני, בעיקר בעיתות חירום.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "MEDIUM",
+      "layer": 4,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-TAX", "ORG-SBA"],
+      "places": [],
+      "population_groups": ["SMALL_BUSINESSES"],
+      "domains": ["ECONOMY_BUDGET", "INFORMATION_SYSTEMS"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 13,
+      "quote": "אין העברה שוטפת של מידע חיוני בין רשות המיסים לסוכנות לעסקים קטנים"
+    },
+    {
+      "key": "F20",
+      "statement_he": "בניגוד להחלטת הממשלה מאוגוסט 2007, שר הכלכלה ושר האוצר לא קבעו מדיניות מתואמת לעסקים קטנים ולא ריכזו את תוכניות הסיוע תחת הסוכנות, ואין גוף מתכלל שמפקח, מקבל דיווח ומתאם.",
+      "finding_type": "MISSING_SINGLE_OWNER",
+      "severity": "HIGH",
+      "layer": 1,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOEC", "ORG-MOF", "ORG-SBA"],
+      "places": [],
+      "population_groups": ["SMALL_BUSINESSES"],
+      "domains": ["ECONOMY_BUDGET", "BUSINESS_EMPLOYMENT", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": "החלטת ממשלה אוגוסט 2007",
+      "page": 13,
+      "quote": "לא קבעו שר הכלכלה ושר האוצר מדיניות מתואמת בנושא עסקים קטנים"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "ראש הממשלה ושר האוצר יכנסו את הקבינט החברתי-כלכלי לבקרה שוטפת על אפקטיביות תוכניות הסיוע לעסקים, בפרט עסקים קטנים באזורי קווי העימות, נוכח התמשכות המלחמה.",
+      "directed_to": ["ORG-PMO", "ORG-MOF", "ORG-SECOCAB"],
+      "addresses": ["F17"],
+      "intervention_type": ["DETECT"],
+      "urgency": "HIGH",
+      "page": 14,
+      "quote": "יכנסו את הקבינט החברתי-כלכלי לצורך ביצוע בקרה שוטפת אחר אפקטיביות"
+    },
+    {
+      "key": "R2",
+      "action_he": "משרד האוצר, בשיתוף משרד הכלכלה ורשות המסים, יכין תוכנית אופרטיבית סדורה למצבי חירום על בסיס לקחי הקורונה ו-7 באוקטובר, כולל מענה לעסקים זעירים וקטנים.",
+      "directed_to": ["ORG-MOF", "ORG-MOEC", "ORG-TAX"],
+      "addresses": ["F2", "F3", "F4"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 14,
+      "quote": "להכין תוכנית אופרטיבית סדורה למצבי חירום המבוססת על לקחי משבר הקורונה"
+    },
+    {
+      "key": "R3",
+      "action_he": "רשות המסים תשלים את הטיפול בכלל התביעות לפיצוי, בדגש על תביעות של עסקים קטנים, תביעות משנת 2023 ומסלולים ירוק וכלל-ארצי.",
+      "directed_to": ["ORG-TAX"],
+      "addresses": ["F6", "F7"],
+      "intervention_type": ["MITIGATE", "RECOVER"],
+      "urgency": "HIGH",
+      "page": 14,
+      "quote": "רשות המיסים תשלים את הטיפול בכלל התביעות לפיצוי, תוך מתן דגש על תביעות של עסקים קטנים"
+    },
+    {
+      "key": "R4",
+      "action_he": "רשות המסים תבחן את הסיבות לשיעור הגבוה של הגשה דרך מייצגים, תפשט את תהליך הגשת התביעה ותשקול הקצאת עובדים לסיוע למגישי התביעות.",
+      "directed_to": ["ORG-TAX"],
+      "addresses": ["F8", "F10"],
+      "intervention_type": ["MITIGATE"],
+      "urgency": "MEDIUM",
+      "page": 14,
+      "quote": "תבחן את האפשרות לפשט את תהליך הגשת התביעה במסלולים אלה"
+    },
+    {
+      "key": "R5",
+      "action_he": "בנק ישראל יעודד את הבנקים לקבוע מסלולי הלוואות לפי גודל העסק, כדי להקל על נגישות עסקים זעירים וקטנים להלוואות.",
+      "directed_to": ["ORG-BOI"],
+      "addresses": ["F12"],
+      "intervention_type": ["MITIGATE"],
+      "urgency": "MEDIUM",
+      "page": 14,
+      "quote": "שבנק ישראל יעודד את הבנקים המסחריים לקבוע מסלולי הלוואות שונים לפי גודלם של העסקים"
+    },
+    {
+      "key": "R6",
+      "action_he": "בנק ישראל ישקול להאריך את התוכנית המוניטרית, לפחות עבור בעלי עסקים שפונו או בבעלות משרתי מילואים, כל עוד המלחמה נמשכת.",
+      "directed_to": ["ORG-BOI"],
+      "addresses": ["F13"],
+      "intervention_type": ["MITIGATE"],
+      "urgency": "MEDIUM",
+      "page": 14,
+      "quote": "להאריך את התוכנית המוניטרית, לכל הפחות עבור בעלי עסקים שפונו מבתיהם"
+    },
+    {
+      "key": "R7",
+      "action_he": "הסוכנות לעסקים קטנים תאתר צרכים של עסקים קטנים בחירום ותפתח כלי סיוע חדשים, כגון משרדים ניידים או חלופיים וסיוע בהקמת אתרי אינטרנט לבעלי עסקים שפונו.",
+      "directed_to": ["ORG-SBA", "ORG-MOEC"],
+      "addresses": ["F15"],
+      "intervention_type": ["SUBSTITUTE", "MITIGATE"],
+      "urgency": "MEDIUM",
+      "page": 15,
+      "quote": "על הסוכנות לעסקים קטנים לאתר את הצרכים של עסקים קטנים בשעת חירום, ועל פיהם לפתח כלי סיוע חדשים"
+    },
+    {
+      "key": "R8",
+      "action_he": "רשות המסים תוציא הנחיה לקרן הסיוע של צה״ל להסדרת היבטי המס בתשלומי הפיצוי לבני זוג של משרתי מילואים, כולל פיצויים ששולמו.",
+      "directed_to": ["ORG-TAX", "ORG-IDF"],
+      "addresses": ["F11"],
+      "intervention_type": ["MITIGATE"],
+      "urgency": "MEDIUM",
+      "page": 15,
+      "quote": "רשות המיסים תוציא הנחיה לקרן הסיוע לצורך הסדרת היבטי המס החלים על תשלומי הפיצויים"
+    },
+    {
+      "key": "R9",
+      "action_he": "משרד הכלכלה יוביל וייתכלל את פעילות הסיוע לעסקים קטנים בשגרה ובחירום, ימפה את צרכיהם, ובתיאום עם בנק ישראל יגבש תוכניות סיוע כולל משאבים נדרשים.",
+      "directed_to": ["ORG-MOEC", "ORG-SBA", "ORG-BOI"],
+      "addresses": ["F20", "F15", "F19"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 15,
+      "quote": "משרד הכלכלה האחראי לפעילות הסוכנות לעסקים קטנים יוביל את הפעילות הנוגעת לעסקים קטנים בעת שגרה ובשעת חירום"
+    },
+    {
+      "key": "R10",
+      "action_he": "הסוכנות, משרד האוצר ובנק ישראל יקבעו הגדרות אחידות לעסק זעיר ולעסק קטן, לבניית מאגר נתונים משותף ותוכניות סיוע מותאמות.",
+      "directed_to": ["ORG-SBA", "ORG-MOF", "ORG-BOI"],
+      "addresses": ["F18"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 15,
+      "quote": "יקבעו הגדרות אחידות למונחים עסק זעיר ועסק קטן הרלוונטיות למציאות העסקית בישראל"
+    },
+    {
+      "key": "R11",
+      "action_he": "משרדי האוצר והפנים יבחנו מתן הנחות בארנונה לבעלי עסקים ברשויות שפונו שאינם פעילים; עד להחלטה הרשויות יבחנו הסדרי פירעון בתשלומים.",
+      "directed_to": ["ORG-MOF", "ORG-MOIN"],
+      "addresses": ["F16"],
+      "intervention_type": ["MITIGATE"],
+      "urgency": "MEDIUM",
+      "page": 15,
+      "quote": "משרדי האוצר והפנים יבחנו מתן הנחות בתשלום הארנונה לבעלי עסקים ברשויות המקומיות שפונו"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "הקמת קרן הסיוע והפיצוי למשרתי מילואים ובני זוגם ומסלול הפיצוי לעצמאים מסייעים לפתור בעיות ייחודיות; עד מרץ 2024 שולמו כ-67 מיליון ש״ח לעצמאים וכ-30 מיליון לבני זוג.",
+      "orgs": ["ORG-IDF", "ORG-GOV"],
+      "page": 14,
+      "quote": "הקמת קרן הסיוע והפיצוי למשרתי מילואים ובני זוגם עלידי הממשלה ופתיחת מסלול פיצוי"
+    },
+    {
+      "statement_he": "בנק ישראל פרסם באוקטובר-נובמבר 2023 הנחיות ומתווים רוחביים לבנקים למתן הקלות לעסקים, ותוכניות ההלוואות זכו למימוש גבוה יחסית בחודשים הראשונים.",
+      "orgs": ["ORG-BOI"],
+      "page": 7,
+      "quote": "בנק ישראל פרסם באוקטובר ובנובמבר 2023 הנחיות ומתווים רוחביים לבנקים"
+    }
+  ],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "החלטת הממשלה מאוגוסט 2007 הטילה על שר הכלכלה ושר האוצר לרכז את התמיכה בעסקים קטנים תחת הסוכנות; ההחלטה לא יושמה עד מועד הביקורת.",
+      "year": 2007,
+      "by": "ORG-GOV",
+      "acted_upon": "NO",
+      "page": 13,
+      "quote": "הוטל על שר הכלכלה ועל שר האוצר לרכז את התמיכה בעסקים קטנים תחת קורת הגג של הסוכנות"
+    }
+  ],
+  "assumptions": [],
+  "legal_bases": [
+    {"ref_he": "החלטת ממשלה - שיפור המוכנות למצבי חירום (30.10.16)", "basis_type": "GOV_DECISION", "year": 2016, "page": 6},
+    {"ref_he": "החלטת ממשלה מאוגוסט 2007 - ייעול הסיוע לעסקים ומיקודו", "basis_type": "GOV_DECISION", "year": 2007, "page": 13},
+    {"ref_he": "החלטות ממשלה מ-12.10.23 ומ-23.10.23 - הגדרת יישובי קו עימות", "basis_type": "GOV_DECISION", "year": 2023, "page": 2},
+    {"ref_he": "חוק דחיית מועדים (במלחמת חרבות ברזל)", "basis_type": "TEMPORARY_ORDER", "year": 2023, "page": 9}
+  ],
+  "systems": [
+    {"name_he": "מערכת הגשת תביעות מקוונות לפיצוי של רשות המסים", "operated_by": "ORG-TAX", "issue_he": "נפתחה כחודש וחצי אחרי הפרוץ, ללא סימולטור לבחירת מסלול וללא הבחנה ייעודית לעסקים זעירים", "page": 8},
+    {"name_he": "מערכת איתור בעלי עסקים משרתי מילואים שלא הגישו תביעות (רשות המסים)", "operated_by": "ORG-TAX", "issue_he": "פותחה אך טרם הופעלה עד סיום הביקורת", "page": 9}
+  ],
+  "programs": [
+    {"name_he": "התוכנית המוניטרית של בנק ישראל - הלוואות בתנאים מיטיבים לעסקים קטנים", "owner": "ORG-BOI", "budget_nis": 10000000000, "page": 5},
+    {"name_he": "קרן ההלוואות בערבות המדינה - מסלולי חרבות ברזל", "owner": "ORG-MOF", "budget_nis": 8000000000, "page": 11},
+    {"name_he": "קרן הפיצויים של רשות המסים - מסלולים אדום, ירוק וכלל-ארצי", "owner": "ORG-TAX", "budget_nis": null, "page": 8},
+    {"name_he": "קרן הסיוע והפיצוי למשרתי מילואים ובני זוגם שהם בעלי עסקים", "owner": "ORG-IDF", "budget_nis": null, "page": 14}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "תוכנית מגירה כלכלית לעסקים קטנים, מתואמת בין משרדי האוצר והכלכלה, רשות המסים ובנק ישראל, חייבת להיות מוכנה לפני משבר כדי לקצר את זמן הגעת הפיצוי.", "from": ["F2", "F3", "F4", "F5", "F6"]},
+    {"key": "L2", "statement_he": "תוכניות סיוע צריכות להתחשב בכך שבעלי עסקים שפונו או גויסו אינם זמינים להגשת בקשות, ולכן נדרשים מסלולים מוקדמים או פשוטים וגיבוי ממאגרי נתונים כמו קובץ המילואים.", "from": ["F9", "F13", "F14", "F15"]},
+    {"key": "L3", "statement_he": "גוף מתכלל יחיד עם הגדרות אחידות ונתונים משותפים נדרש לסיוע לעסקים קטנים.", "from": ["F18", "F19", "F20"]}
+  ]
+}

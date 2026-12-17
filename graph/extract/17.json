@@ -1,0 +1,254 @@
+{
+  "unit": "2025-Swords-of-Iron-300",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": "2025",
+    "audit_period": "12.2023–03.2024",
+    "summary_he": "הביקורת בחנה את ההסדרה והמשמעויות הכלכליות ארוכות הטווח של הסיוע לנפגעי פעולות איבה מ-7 באוקטובר, ואת הצורך במענה לנפגעי נפש ב\"מעגל השני\" שאינם מוכרים לפי חוק התגמולים. נמצא גידול חסר תקדים בהכרות, אומדנים תקציביים לא מספקים, פיצול סמכויות בין ביטוח לאומי לרשות המאשרת, והיעדר מענה חוקי למעגל השני.",
+    "domains": ["VICTIMS_COMPENSATION", "MENTAL_HEALTH", "ECONOMY_BUDGET", "WELFARE"],
+    "audited_orgs": ["ORG-NII", "ORG-MOD", "ORG-MOJ", "ORG-MOF"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "בעקבות 7 באוקטובר אישרה הרשות המאשרת הכרה בכ-59,000 נפגעי פעולות איבה בשנת 2023 (כ-61,100 עד מרץ 2024), לעומת ממוצע שנתי של כ-450 בשנים 2009–2022 - גידול של פי כ-130.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-NII", "ORG-MOD"],
+      "places": [],
+      "population_groups": ["VICTIMS_AND_BEREAVED"],
+      "domains": ["VICTIMS_COMPENSATION"],
+      "figures": [
+        {"value": 59000, "unit": "PERSONS", "measure_he": "נפגעי פעולות איבה שהוכרו בשנת 2023", "as_of": "2023-12"},
+        {"value": 450, "unit": "PERSONS", "measure_he": "ממוצע שנתי של הכרות בשנים 2009–2022", "as_of": "2022"}
+      ],
+      "repeat_of": null,
+      "page": 13,
+      "quote": "היקף התביעות להכרה שאישרה הרשות בשנת 2023 בשל אירועי שבעה באוקטובר הוא חריג"
+    },
+    {
+      "key": "F2",
+      "statement_he": "תהליך ההכרה המרוכזת בכ-54,700 נפגעים בטווח של 0–7 ק\"מ מעזה גובש בסיוע ביטוח לאומי בלבד, כי המשטרה וצה\"ל לא השיבו לפניות; התהליך יצר חוסר בהירות ולא כלל את כל תושבי אזורי הלחימה, בייחוד באופקים ובשדרות.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "HIGH",
+      "layer": 4,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-MOD", "ORG-NII", "ORG-POLICE", "ORG-IDF"],
+      "places": ["אופקים", "שדרות", "עוטף עזה"],
+      "population_groups": ["VICTIMS_AND_BEREAVED", "RESIDENTS_SOUTH"],
+      "domains": ["VICTIMS_COMPENSATION", "EMERGENCY_MANAGEMENT"],
+      "figures": [{"value": 54700, "unit": "PERSONS", "measure_he": "נפגעים שהוכרו בהכרה מרוכזת (OCR לא ודאי)", "as_of": "2024-03"}],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "המשטרה וצה\"ל לא השיבו על פניות בט\"ל והרשות המאשרת לקבלת מידע הנדרש"
+    },
+    {
+      "key": "F3",
+      "statement_he": "סמכות ההכרה מפוצלת בין הרשות המאשרת במשרד הביטחון לביטוח לאומי, ולעיתים אין לרשות המאשרת יתרון או מידע עצמאי; בין הגופים קיימת מחלוקת עקרונית אם להעביר את הסמכות לביטוח לאומי.",
+      "finding_type": "MISSING_SINGLE_OWNER",
+      "severity": "MEDIUM",
+      "layer": 1,
+      "gap_type": "SPOF",
+      "phase": null,
+      "orgs": ["ORG-NII", "ORG-MOD"],
+      "places": [],
+      "population_groups": ["VICTIMS_AND_BEREAVED"],
+      "domains": ["VICTIMS_COMPENSATION", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "לעיתים אין לרשות המאשרת יתרון יחסי או מידע עצמאי על פגיעות איבה"
+    },
+    {
+      "key": "F4",
+      "statement_he": "תמהיל התביעות השתנה: 95% מהתביעות לאחר 7 באוקטובר הן בגין פגיעה נפשית (לעומת כ-30% לפני כן), ו-84% מדרגות הנכות מזכות בקצבה חודשית, כך שהמערכת אינה מוכנה למענה נפשי ושיקומי הנדרש לנפגעים.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": null,
+      "orgs": ["ORG-NII", "ORG-MOH", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["VICTIMS_AND_BEREAVED", "WOUNDED"],
+      "domains": ["VICTIMS_COMPENSATION", "MENTAL_HEALTH"],
+      "figures": [
+        {"value": 95, "unit": "PERCENT", "measure_he": "מהתביעות לקביעת נכות לאחר 7 באוקטובר הן נפשיות", "as_of": "2024-03"},
+        {"value": 84, "unit": "PERCENT", "measure_he": "שיעור הזכאים לקצבה חודשית בדרגת נכות 20%+ (OCR לא ודאי)", "as_of": "2024-03"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "הרוב המוחלט של התביעות שהוגשו לבט\"ל לאחר אירועי שבעה באוקטובר"
+    },
+    {
+      "key": "F5",
+      "statement_he": "אומדני התוספת התקציבית השנתית לתגמולים נמוכים ולא עקביים: אג\"ת העריך 570 מיליון ש\"ח על בסיס 6,700 מוכרים, ביטוח לאומי העריך 20,000, ומבקר המדינה העריך 1–1.7 מיליארד ש\"ח בשנה; ביטוח לאומי לא אמד את ההשפעה ארוכת הטווח ולא שיקף למועצה ולאוצר.",
+      "finding_type": "GAP_BUDGET_SOURCE_MISSING",
+      "severity": "HIGH",
+      "layer": 5,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-NII", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["VICTIMS_AND_BEREAVED"],
+      "domains": ["VICTIMS_COMPENSATION", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 570000000, "unit": "NIS", "measure_he": "אומדן אג\"ת (דצמבר 2023) לתוספת תגמולים שנתית", "as_of": "2023-12"},
+        {"value": 1000000000, "unit": "NIS", "measure_he": "אומדן מזערי של המבקר לתוספת שנתית (מקסימום כ-1.7 מיליארד)", "as_of": "2024-03"},
+        {"value": 575000000, "unit": "NIS", "measure_he": "תגמולים שנתיים ששולמו ב-2021 לנפגעים קודמים (OCR לא ודאי)", "as_of": "2021"}
+      ],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "בט\"ל לא אמד את המשמעות התקציבית ארוכת הטווח של היקף התגמולים הצפוי"
+    },
+    {
+      "key": "F6",
+      "statement_he": "חוק התגמולים אינו נותן מענה לנפגעי \"המעגל השני\" - מי שנחשפו נפשית לאירועים ולא נכחו פיזית; ביטוח לאומי לא ידע את גודל המעגל, והמבקר העריך עד כ-138,000 בוגרים עם תסמינים חמורים.",
+      "finding_type": "GAP_LEGAL_BASIS_WEAK",
+      "severity": "CRITICAL",
+      "layer": 1,
+      "gap_type": "MISSING",
+      "phase": "PHS-6",
+      "orgs": ["ORG-NII", "ORG-MOF", "ORG-MOJ", "ORG-MOH"],
+      "places": [],
+      "population_groups": ["VICTIMS_AND_BEREAVED", "GENERAL"],
+      "domains": ["VICTIMS_COMPENSATION", "MENTAL_HEALTH"],
+      "figures": [
+        {"value": 138000, "unit": "PERSONS", "measure_he": "אומדן סף עליון של נפגעי נפש במעגל השני וטרם הוכרו (OCR לא ודאי)", "as_of": "2024-04"},
+        {"value": 180000, "unit": "PERSONS", "measure_he": "בוגרים שנכחו או שאדם קרוב להם נכח עם תסמינים חמורים", "as_of": "2024-04"}
+      ],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "הדין הקיים אינו תואם למציאות החריגה שנוצרה, שכן הוא מסדיר את זכויותיהם"
+    },
+    {
+      "key": "F7",
+      "statement_he": "סוגיית הסיוע למעגל השני נדונה מדצמבר 2023 אך לא הוכרעה עד מרץ 2024; ועדה ציבורית שהוקמה באפריל 2024 המליצה על מענק חד-פעמי וטיפולים לטווח קצר בלבד, ללא מענה לטווח הבינוני והארוך.",
+      "finding_type": "GAP_DECISION_LATENCY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-MOF", "ORG-NII", "ORG-MOJ", "ORG-GOV"],
+      "places": [],
+      "population_groups": ["VICTIMS_AND_BEREAVED"],
+      "domains": ["VICTIMS_COMPENSATION", "GOVERNANCE"],
+      "figures": [{"value": 1000000000, "unit": "NIS", "measure_he": "מסגרת תקציבית לוועדה הציבורית למענק חד-פעמי", "as_of": "2024-04"}],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "במועד סיום הביקורת, מרצ 2024, סוגיית הסיוע לנפגעי המעגל השני טרם הוכרעה."
+    },
+    {
+      "key": "F8",
+      "statement_he": "לא נקבע שכר טרחה מרבי לייצוג נפגעי פעולות איבה בתביעות לפי חוק התגמולים, בשונה מחוקים אחרים; הצעת חוק פרטית מלפני המלחמה לא קודמה, והצעת חוק ממשלתית הוגשה רק במרץ 2024.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOJ", "ORG-NII", "ORG-MOD", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["VICTIMS_AND_BEREAVED"],
+      "domains": ["VICTIMS_COMPENSATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "לא נקבע שכר טרחה מרבי שרשאים לגבות מייצגים"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "ביטוח לאומי ומשרד הביטחון יפיקו לקחים וידונו בפיצול הסמכויות בין שר העבודה לשר הביטחון, ובהעברת סמכויות הרשות המאשרת לביטוח לאומי או לגוף אחר, ויניעו תיקון בחוק התגמולים אם יוחלט.",
+      "directed_to": ["ORG-NII", "ORG-MOD"],
+      "addresses": ["F2", "F3"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 12,
+      "quote": "ידונו בהשלכות העולות מפיצול סמכויות ביצוע הוראות חוק התגמולים"
+    },
+    {
+      "key": "R2",
+      "action_he": "משרד האוצר, ביטוח לאומי ומשרד הבריאות ייערכו לטיפול בנפגעים כלכלית ורפואית-שיקומית, כולל תוכניות טיפול ושיקום בבריאות הנפש.",
+      "directed_to": ["ORG-MOF", "ORG-NII", "ORG-MOH"],
+      "addresses": ["F4", "F5"],
+      "intervention_type": ["MITIGATE", "RECOVER"],
+      "urgency": "HIGH",
+      "page": 12,
+      "quote": "ייערכו לטיפול בנפגעי שבעה באוקטובר הן מהבחינה הכלכלית"
+    },
+    {
+      "key": "R3",
+      "action_he": "משרד האוצר וביטוח לאומי ייערכו להשפעות הכלכליות של תוספת ההוצאה על קופת המדינה במשך עשרות שנים.",
+      "directed_to": ["ORG-MOF", "ORG-NII"],
+      "addresses": ["F5"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 12,
+      "quote": "ייערכו להשפעות הכלכליות של תוספת ההוצאה על קופת המדינה במשך עשרות שנים"
+    },
+    {
+      "key": "R4",
+      "action_he": "לשקול הקמת מינהלת שיקום שתיתן לנפגעי הנפש מאירועי 7 באוקטובר מעטפת סיוע מלאה בשיקום התפקודי, המשפחתי, המקצועי והחברתי.",
+      "directed_to": ["ORG-MOF", "ORG-MOH", "ORG-NII"],
+      "addresses": ["F6", "F7"],
+      "intervention_type": ["RECOVER"],
+      "urgency": "HIGH",
+      "page": 12,
+      "quote": "ישקלו להקים מינהלת שיקום שתיתן לנפגעי הנפש מאירועי"
+    },
+    {
+      "key": "R5",
+      "action_he": "לבחון עדכון מדיניות בנוגע לתחולת חוק התגמולים על נפגעים שאינם מוגדרים כיום נפגעי פעולות איבה, ושינויי חקיקה למענה הולם באירועים מורכבים בעתיד.",
+      "directed_to": ["ORG-MOF", "ORG-MOJ", "ORG-NII"],
+      "addresses": ["F6"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 12,
+      "quote": "יבחנו את הצורך בגיבוש מדיניות מעודכנת בנוגע לתחולת חוק התגמולים"
+    },
+    {
+      "key": "R6",
+      "action_he": "להסדיר בחקיקה את שכר הטרחה המרבי שמייצגים רשאים לגבות מנפגעי פעולות איבה.",
+      "directed_to": ["ORG-MOJ", "ORG-MOD", "ORG-MOF"],
+      "addresses": ["F8"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 10,
+      "quote": "שיסדירו בחקיקה את הגבלת גובה שכר הטרחה המרבי שמייצגים"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "ביטוח לאומי פישט תהליכים ושילם במהירות מענקים ומקדמות בסך כ-806 מיליון ש\"ח, ויזם עם הרשות המאשרת הכרה מרוכזת במעגל הראשון, למרות חוסר שיתוף פעולה של המשטרה וצה\"ל.",
+      "orgs": ["ORG-NII"],
+      "page": 11,
+      "quote": "פישוט תהליכים ותשלום מהיר של מענקים ומקדמות בסכום כולל"
+    },
+    {
+      "statement_he": "ביטוח לאומי הרחיב את זכאות נוהל טיפול בחרדה ל-36 טיפולים ללא צורך בהכרה כנפגע איבה.",
+      "orgs": ["ORG-NII"],
+      "page": 11,
+      "quote": "בסך הכול איפשרו לנפגעים לקבל 36 טיפולים במידת הצורך."
+    }
+  ],
+  "prior_warnings": [],
+  "assumptions": [],
+  "legal_bases": [
+    {"ref_he": "חוק התגמולים לנפגעי פעולות איבה, התש\"ל-1970", "basis_type": "PRIMARY_LAW", "year": 1970, "page": 2},
+    {"ref_he": "נוהל טיפול בנפגעי חרדה של המוסד לביטוח לאומי", "basis_type": "PROCEDURE", "year": 2015, "page": 11},
+    {"ref_he": "חוק תגמולים לבני משפחה של חטופים ונעדרים בפעולות איבה, התשפ\"ד-2023", "basis_type": "PRIMARY_LAW", "year": 2023, "page": 10}
+  ],
+  "systems": [],
+  "programs": [
+    {"name_he": "הוועדה הציבורית למענה ייחודי לנפגעי 7 באוקטובר (מענק חד-פעמי)", "owner": "ORG-MOF", "budget_nis": 1000000000, "page": 10}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "חוק התגמולים תוכנן לאירועי איבה קטנים וממוקדים; אירוע המוני דורש מנגנון מוכן לאומדן תקציבי, הכרה מהירה ומענה לנפגעים שלא נכחו פיזית.", "from": ["F1", "F5", "F6"]},
+    {"key": "L2", "statement_he": "שיתוף מידע בין המשטרה, צה\"ל לרשות המאשרת חיוני להכרה מהירה ומדויקת.", "from": ["F2"]}
+  ]
+}

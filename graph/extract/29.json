@@ -1,0 +1,405 @@
+{
+  "unit": "2026-Emergency-102-Education",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": "2026",
+    "audit_period": "01.2024–06.2025",
+    "summary_he": "מבקר המדינה בדק את היערכות משרד החינוך ללמידה במצב חירום ואת הפעלתה במלחמה. המשרד לא השלים תוכנית אסטרטגית ללמידה דיגיטלית, נותרו פערים בהצטיידות, בהכשרת מורים ובתרגול, ונמצאו ליקויים במרחבים המוגנים, ברכזי הביטחון ובקשר עם ההורים.",
+    "domains": ["EDUCATION", "EMERGENCY_MANAGEMENT", "PROTECTION"],
+    "audited_orgs": ["ORG-MOE", "ORG-HFC"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "משרד החינוך לא השלים תוכנית אסטרטגית לאומית רב-שנתית לקידום למידה דיגיטלית, אף שהמליץ על כך דוח המבקר משנת 2021 והמשרד התחייב; התהליך האסטרטגי נעצר בלי החלטה.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "HIGH",
+      "layer": 7,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOE"],
+      "places": [],
+      "population_groups": ["STUDENTS"],
+      "domains": ["EDUCATION", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": "דוח מבקר המדינה 2021 על הוראה ולמידה מרחוק בתקופת הקורונה",
+      "page": 5,
+      "quote": "תוכנית אסטרטגית לאומית רב-שנתית לקידום הלמידה הדיגיטלית: המשרד לא השלים את"
+    },
+    {
+      "key": "F2",
+      "statement_he": "בסקר ההצטיידות של המשרד בתחילת 2023 כ-23% מבתי הספר היו ברמת הצטיידות טכנולוגית נמוכה וכ-66% ברמה בינונית; רק מיעוט מבתי הספר היה ברמה גבוהה.",
+      "finding_type": "MISSING_CAPABILITY_OR_REQUIREMENT",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOE"],
+      "places": [],
+      "population_groups": ["STUDENTS", "TEACHERS"],
+      "domains": ["EDUCATION", "INFORMATION_SYSTEMS"],
+      "figures": [
+        {"value": 23, "unit": "PERCENT", "measure_he": "בתי ספר ברמת הצטיידות טכנולוגית נמוכה (OCR לא ודאי)", "as_of": "2023-02"},
+        {"value": 66, "unit": "PERCENT", "measure_he": "בתי ספר ברמת הצטיידות בינונית (OCR לא ודאי)", "as_of": "2023-02"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "שהשיבו על הסקר נמצאו ברמת הצטיידות נמוכה וכ-66% ברמת הצטיידות בינונית."
+    },
+    {
+      "key": "F3",
+      "statement_he": "גם בזמן המלחמה חסרו אמצעי קצה ללמידה מרחוק אצל התלמידים (בכ-77% מבתי הספר, OCR לא ודאי) ואצל המורים (בכ-48%); כרבע מהמנהלים שלא הפעילו למידה מרחוק ציינו זאת כסיבה עיקרית.",
+      "finding_type": "MISSING_CAPABILITY_OR_REQUIREMENT",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOE"],
+      "places": [],
+      "population_groups": ["STUDENTS", "TEACHERS"],
+      "domains": ["EDUCATION"],
+      "figures": [
+        {"value": 77, "unit": "PERCENT", "measure_he": "בתי ספר שחסרו בהם אמצעי קצה לתלמידים (OCR לא ודאי)", "as_of": null},
+        {"value": 48, "unit": "PERCENT", "measure_he": "בתי ספר שחסרו בהם אמצעי קצה למורים (OCR לא ודאי)", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "ניכר באמצעים ללמידה ולהוראה מרחוק, בעיקר בקרב התלמידים [(בכ-77% מבתיה\"ס), אך"
+    },
+    {
+      "key": "F4",
+      "statement_he": "ההורים לא היו מודעים מספיק לספריות ההשאלה של אמצעי קצה בבתי הספר: כ-85% מההורים שלילדם חסרו אמצעים לא פנו לבית הספר לסיוע.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "MEDIUM",
+      "layer": 4,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOE"],
+      "places": [],
+      "population_groups": ["STUDENTS", "GENERAL"],
+      "domains": ["EDUCATION"],
+      "figures": [
+        {"value": 85, "unit": "PERCENT", "measure_he": "הורים שחסרו לילדם אמצעים ולא פנו לבית הספר לסיוע (OCR לא ודאי)", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "מההורים שהשיבו כי לילדם חסרים אמצעים ללמידה מרחוק לא פנו אל ביה\"ס בבקשה"
+    },
+    {
+      "key": "F5",
+      "statement_he": "רק כ-15%-17% מעובדי ההוראה עברו השתלמויות בלמידה דיגיטלית בשנתיים שלפני המלחמה; 36%-40% מהמורים לא ראו עצמם מיומנים בהוראה מרחוק, ו-27% מבתי הספר לא מינו רכז תקשוב.",
+      "finding_type": "GAP_TRAINING",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOE"],
+      "places": [],
+      "population_groups": ["TEACHERS"],
+      "domains": ["EDUCATION", "TRAINING"],
+      "figures": [
+        {"value": 27, "unit": "PERCENT", "measure_he": "בתי ספר שלא מינו רכז תקשוב, 1,544 מתוך 5,647 (OCR לא ודאי)", "as_of": "2024"},
+        {"value": 40, "unit": "PERCENT", "measure_he": "מורים שלא ראו עצמם מיומנים בהוראה מרחוק, טווח 36%-40%", "as_of": "2024-04"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "בשנים התשפ\"ב והתשפ\"ג רק כ-17% - 15% מעובדי ההוראה עברו השתלמויות בתחום הלמידה"
+    },
+    {
+      "key": "F6",
+      "statement_he": "ערב המלחמה כרבע מהתלמידים (כ-350,000) לא השתתפו בתרגיל הלמידה מרחוק; במחוז החרדי השתתפו רק כ-16% מבתי הספר, הרחק מיעד המשרד של 100%.",
+      "finding_type": "GAP_EXERCISE",
+      "severity": "HIGH",
+      "layer": 6,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOE"],
+      "places": [],
+      "population_groups": ["STUDENTS", "HAREDI"],
+      "domains": ["EDUCATION", "TRAINING"],
+      "figures": [
+        {"value": 350000, "unit": "COUNT", "measure_he": "תלמידים שלא השתתפו בתרגיל הלמידה מרחוק (OCR לא ודאי)", "as_of": "2023"},
+        {"value": 16, "unit": "PERCENT", "measure_he": "בתי ספר במחוז החרדי שהשתתפו בתרגיל בשנת תשפ\"ג (OCR לא ודאי)", "as_of": "2023"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "מלחמת חרבות ברזל כרבע מהתלמידים (כ-350,000 תלמידים) לא השתתפו בתרגיל הלמידה"
+    },
+    {
+      "key": "F7",
+      "statement_he": "כ-59% ממנהלי בתי הספר (795 מתוך 1,347) משלבים למידה מרחוק בשגרה במידה מועטה או בכלל לא, ורק כ-21% במידה רבה, ולכן אין תשתית ללמידה מרחוק בחירום.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOE"],
+      "places": [],
+      "population_groups": ["STUDENTS", "TEACHERS"],
+      "domains": ["EDUCATION"],
+      "figures": [
+        {"value": 59, "unit": "PERCENT", "measure_he": "מנהלים המשלבים למידה מרחוק בשגרה במידה מועטה או בכלל לא, 795 מתוך 1,347 (OCR לא ודאי)", "as_of": "2024"},
+        {"value": 21, "unit": "PERCENT", "measure_he": "מנהלים המשלבים למידה מרחוק במידה רבה או רבה מאוד, 284 מתוך 1,347 (OCR לא ודאי)", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "כי כ-59% מבין המנהלים (795 מתוך 1,347 מנהלים)] משלבים בבתיה\"ס שלהם למידה מרחוק"
+    },
+    {
+      "key": "F8",
+      "statement_he": "בקרוב ל-40% מבתי הספר לא כל התלמידים הגיעו למרחב המוגן בתוך זמן ההתרעה, בגלל חוסר שטח, מרחקים גדולים ודרכי גישה צרות, ובמיוחד בחינוך המיוחד.",
+      "finding_type": "GAP_PROTECTION",
+      "severity": "CRITICAL",
+      "layer": 3,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOE", "ORG-HFC"],
+      "places": [],
+      "population_groups": ["STUDENTS", "PEOPLE_WITH_DISABILITIES"],
+      "domains": ["PROTECTION", "EDUCATION"],
+      "figures": [
+        {"value": 40, "unit": "PERCENT", "measure_he": "בתי ספר שבהם לא כל התלמידים הגיעו למרחב המוגן בזמן ההתרעה (כ-15% עד מחצית ועוד כ-24% יותר ממחצית)", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "מבתיה\"ס (של כ-1,300 המנהלים שענו על השאלה), לא כל התלמידים הצליחו להגיע בתוך זמן"
+    },
+    {
+      "key": "F9",
+      "statement_he": "בסקר המיגון של המשרד נמצאו דלתות וחלונות לא תקינים ב-186 בתי ספר ופתח מילוט לא תקין ב-96; בכ-55% מבתי הספר אין שירותים במרחב המוגן, בכ-69% אין סינון אוויר ובכ-87% אין מערכת תקשורת (OCR לא ודאי).",
+      "finding_type": "GAP_PROTECTION",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOE"],
+      "places": [],
+      "population_groups": ["STUDENTS"],
+      "domains": ["PROTECTION", "EDUCATION"],
+      "figures": [
+        {"value": 186, "unit": "COUNT", "measure_he": "בתי ספר עם דלתות או חלונות לא תקינים במרחב מוגן (OCR לא ודאי)", "as_of": "2024"},
+        {"value": 55, "unit": "PERCENT", "measure_he": "בתי ספר ללא שירותים במרחב המוגן (OCR לא ודאי)", "as_of": "2024"},
+        {"value": 69, "unit": "PERCENT", "measure_he": "בתי ספר ללא מערכת סינון במרחב המוגן (OCR לא ודאי)", "as_of": "2024"},
+        {"value": 87, "unit": "PERCENT", "measure_he": "בתי ספר ללא מערכת תקשורת במרחב המוגן (OCR לא ודאי)", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "בכ-55% מבתיה\"ס לא היו שירותים"
+    },
+    {
+      "key": "F10",
+      "statement_he": "נכון ליוני 2025 לא הייתה למשרד החינוך תמונת מצב של תיקון הליקויים שהועלו בסקר המיגון.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "MISSING",
+      "phase": "PHS-6",
+      "orgs": ["ORG-MOE"],
+      "places": [],
+      "population_groups": ["STUDENTS"],
+      "domains": ["PROTECTION", "EDUCATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "ליוני 7075 למשרד החינוך לא הייתה תמונת של מצב תיקון הליקויים שהועלו בסקר המיגון,"
+    },
+    {
+      "key": "F11",
+      "statement_he": "ב-257 בתי ספר (כ-5%) לא היה רכז ביטחון, ובחברה החרדית כ-12% מבתי הספר; ב-741 בתי ספר (כ-15.5%) הרכז לא עבר הכשרה מקצועית (OCR לא ודאי).",
+      "finding_type": "GAP_TRAINING",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOE"],
+      "places": [],
+      "population_groups": ["STUDENTS", "HAREDI"],
+      "domains": ["EDUCATION", "EMERGENCY_MANAGEMENT", "TRAINING"],
+      "figures": [
+        {"value": 257, "unit": "COUNT", "measure_he": "בתי ספר ללא רכז ביטחון (OCR לא ודאי)", "as_of": "2024"},
+        {"value": 741, "unit": "COUNT", "measure_he": "בתי ספר שרכז הביטחון בהם לא עבר הכשרה (OCR לא ודאי)", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "ב-257 בתי\"ס לא היה רכז ביטחון במועד שנבדקו (כ-5% מבתיה\"ס שנבדקו בסקר המיגון). בחתך"
+    },
+    {
+      "key": "F12",
+      "statement_he": "הקשר בין בתי הספר להורים במלחמה התבסס בעיקר על קבוצות וואטסאפ ודוא\"ל, וקשר אישי (שיחה, זום, קו פתוח) התקיים רק אצל כ-15%-17%; יותר ממחצית ההורים לא היו מרוצים במידה רבה.",
+      "finding_type": "GAP_COMMUNICATION",
+      "severity": "MEDIUM",
+      "layer": 4,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOE"],
+      "places": [],
+      "population_groups": ["STUDENTS", "GENERAL"],
+      "domains": ["EDUCATION", "COMMUNICATION"],
+      "figures": [
+        {"value": 68, "unit": "PERCENT", "measure_he": "הורים שציינו וואטסאפ או דוא\"ל כאמצעי הקשר העיקרי (OCR לא ודאי)", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "דואר אלקטרוני ,68% מהמשיבים), וכי אמצעי קשר אחרים, כאלה המאפשרים תקשורת אישית"
+    },
+    {
+      "key": "F13",
+      "statement_he": "מתווה ההקלות בבחינות הבגרות מנע פגיעה בציונים אך גרם לעלייה בציונים, גדולה ככל שההקלות רבות (במתמטיקה 4 יח\"ל מ-5.5% במעגל 1 עד 17.5% במעגל 4), ועלול להיות 'הינף יתר' שפוגע במעמד הבגרות.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOE"],
+      "places": [],
+      "population_groups": ["STUDENTS", "EVACUEES"],
+      "domains": ["EDUCATION"],
+      "figures": [
+        {"value": 17.5, "unit": "PERCENT", "measure_he": "עלייה בציון הממוצע בבגרות במתמטיקה 4 יח\"ל במעגל פגיעה 4 (OCR לא ודאי)", "as_of": "2024"},
+        {"value": 5.5, "unit": "PERCENT", "measure_he": "עלייה בציון הממוצע במעגל פגיעה 1 (OCR לא ודאי)", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "ככל שמעגל ההקלות היה גבוה יותה דהיינו ככל שההקלות היו רבות יותה שיעור העלייה בציוני"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "להשלים תוכנית אסטרטגית לקידום למידה דיגיטלית ולגזור ממנה תוכניות אופרטיביות עם יעדים, מדדים ובקרה, ולקבוע גורם מתכלל להובלה ולתיאום.",
+      "directed_to": ["ORG-MOE"],
+      "addresses": ["F1", "F7"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 10,
+      "quote": "כי משרד החינוך יסיים לגבש תוכנית אסטרטגית לקידום למידה דיגיטלית כבסיס לפעולות"
+    },
+    {
+      "key": "R2",
+      "action_he": "לשלב למידה מרחוק סינכרונית בשגרה באופן קבוע, להגדיל את ימי התרגול, לאכוף השתתפות בתרגיל, בעיקר במחוז החרדי, ולמפות בתי ספר שאינם משתתפים.",
+      "directed_to": ["ORG-MOE"],
+      "addresses": ["F6", "F7"],
+      "intervention_type": ["PREVENT", "DETECT"],
+      "urgency": "HIGH",
+      "page": 10,
+      "quote": "החינוך יערוך בקרה הדוקה על ההשתתפות בתרגילי הלמידה מרחוק ויאכוף אותה על כלל"
+    },
+    {
+      "key": "R3",
+      "action_he": "להבטיח שכל צוותי ההוראה יעברו הכשרות להוראה מרחוק באופן עיתי, ולהשלים מינוי רכזי תקשוב בכל בתי הספר.",
+      "directed_to": ["ORG-MOE"],
+      "addresses": ["F5"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 10,
+      "quote": "במערכת החינוך יעברו הכשרות מספקות להוראה מרחוק שיקנו להם את הכלים והמיומנויות"
+    },
+    {
+      "key": "R4",
+      "action_he": "לרכז באופן עיתי נתונים על מחסור באמצעי קצה, לבחון שינוי מדיניות ההצטיידות לאוכלוסיות ספציפיות ולהשלים את המחסור.",
+      "directed_to": ["ORG-MOE"],
+      "addresses": ["F2", "F3", "F4"],
+      "intervention_type": ["DETECT", "PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 11,
+      "quote": "ירכז את הנתונים על המחסור באמצעי קצה באופן עיתי ויבחן אם יש צורך לשנות את מדיניותו"
+    },
+    {
+      "key": "R5",
+      "action_he": "לעדכן את סקר המיגון, להשלים נתוני מרחקים בין המרחבים המוגנים לכיתות ולצמצם פערים בעמידה בזמני ההגעה, ובפרט בחינוך המיוחד.",
+      "directed_to": ["ORG-MOE"],
+      "addresses": ["F8"],
+      "intervention_type": ["PREVENT", "DETECT"],
+      "urgency": "HIGH",
+      "page": 11,
+      "quote": "יעדכן את סקר המיגון שערך או יבצע סקר מיגון עדכני ובוישלים את הנתונים בדבר המרחקים"
+    },
+    {
+      "key": "R6",
+      "action_he": "להשלים את המרכיבים החיוניים החסרים במרחבים המוגנים בבתי הספר ולתקן את הלא תקינים.",
+      "directed_to": ["ORG-MOE"],
+      "addresses": ["F9", "F10"],
+      "intervention_type": ["PREVENT", "RECOVER"],
+      "urgency": "CRITICAL",
+      "page": 11,
+      "quote": "במרחבים המוגנים בבתיה\"ס, וכן שיתוקנו המרכיבים שנמצאו בלתי תקינים."
+    },
+    {
+      "key": "R7",
+      "action_he": "לערוך בדיקה מהירה של איוש תפקיד רכז הביטחון והכשרתו בכל בתי הספר, ולמנות ולהכשיר רכזים בדחיפות.",
+      "directed_to": ["ORG-MOE"],
+      "addresses": ["F11"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 11,
+      "quote": "בכל בתיה\"ס בנושא איושו של תפקיד רכז הביטחון והכשרתו המקצועית, ובהתאם לתוצאותיה"
+    },
+    {
+      "key": "R8",
+      "action_he": "להנחות את בתי הספר להגביר את הקשר האישי של מחנכי הכיתות עם ההורים בחירום, ולעדכן אותם בתדירות ובפירוט.",
+      "directed_to": ["ORG-MOE"],
+      "addresses": ["F12"],
+      "intervention_type": ["MITIGATE"],
+      "urgency": "MEDIUM",
+      "page": 11,
+      "quote": "להגביר את הקשר האישי של מחנכי הכיתות עם ההורים בעיתות חירום - לעדכן אותם באופן"
+    },
+    {
+      "key": "R9",
+      "action_he": "להפיק לקחים ממדיניות ההקלות בבגרות במלחמה כדי לגבש בחירום עתידי מדיניות מדויקת יותר.",
+      "directed_to": ["ORG-MOE"],
+      "addresses": ["F13"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 11,
+      "quote": "ההקלות שנקט במלחמת חרבות ברזל - מדיניות שאומנם מנעה פגיעה של מצב החירום בציוני"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "צוותי ההוראה והחינוך ומטה המשרד נרתמו לאורך זמן לספק שירותי חינוך לכלל ילדי ישראל, כולל מפונים ואזורים תחת אש.",
+      "orgs": ["ORG-MOE"],
+      "page": 9,
+      "quote": "לאורך תקופה ארוכה נרתמו צוותי ההוראה והחינוך בבתי הספר והגורמים במטה משרד החינוך"
+    },
+    {
+      "statement_he": "המשרד הקים 'פורום שותפים בחירום' לתיאום ושיתוף פעולה עם רשויות מקומיות, ההורים, מועצת התלמידים ורשתות חינוך.",
+      "orgs": ["ORG-MOE"],
+      "page": 10,
+      "quote": "בסמוך לפרוצ המלחמה הנהיג משרד החינוך \"פורום שותפים בחירום\" בניהול מטה המשרד"
+    },
+    {
+      "statement_he": "המשרד הקים מיזמים לתמיכה מרחוק בתלמידי החברה הערבית, הבדואית והדרוזית באמצעות סטודנטים ומתנדבים.",
+      "orgs": ["ORG-MOE"],
+      "page": 9,
+      "quote": "משרד החינוך הקים מיזמים ייעודיים לתמיכה מרחוק בתלמידים בחברה הערבית, הבדואית"
+    }
+  ],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "דוח המבקר משנת 2021 על הוראה ולמידה מרחוק בקורונה המליץ לקדם למידה דיגיטלית, והמשרד הודיע שגיבש תפיסה אסטרטגית, אך לא השלים תוכנית.",
+      "year": 2021,
+      "by": "מבקר המדינה",
+      "acted_upon": "PARTIAL",
+      "page": 5,
+      "quote": "בנושא הוראה ולמידה מרחוק בתקופת הקורונה:, ועל אף הודעת משרד"
+    }
+  ],
+  "assumptions": [
+    {"key": "A1", "statement_he": "הלמידה מרחוק היא פתרון מרכזי שיבטיח למידה רציפה בכל מצב, בהנחה שהיא מוטמעת בשגרה.", "status": "REFUTED", "criticality": "HIGH", "page": 2}
+  ],
+  "legal_bases": [],
+  "systems": [
+    {"name_he": "סקר המיגון של משרד החינוך (2018-2024)", "operated_by": "ORG-MOE", "issue_he": "לא עודכן במצב תיקון הליקויים עד יוני 2025", "page": 8}
+  ],
+  "programs": [
+    {"name_he": "תרגיל הלמידה מרחוק הארצי", "owner": "ORG-MOE", "budget_nis": null, "page": 7},
+    {"name_he": "פורום שותפים בחירום", "owner": "ORG-MOE", "budget_nis": null, "page": 10}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "למידה מרחוק אפקטיבית בחירום נשענת על שילובה בשגרה, בהצטיידות ובהכשרת מורים.", "from": ["F1", "F2", "F5", "F7"]},
+    {"key": "L2", "statement_he": "המוכנות לחירום בבתי הספר תלויה במרחבים מוגנים תקינים ובבעלי תפקיד מוסמכים, כולל רכז ביטחון, וצריך מעקב אחרי תיקון ליקויים.", "from": ["F8", "F9", "F10", "F11"]}
+  ]
+}

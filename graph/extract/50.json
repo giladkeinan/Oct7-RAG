@@ -1,0 +1,506 @@
+{
+  "unit": "2026-Negev",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": "2026",
+    "audit_period": "01.2024–08.2025",
+    "summary_he": "מבקר המדינה בדק את הליכי השיקום והפיתוח של חבל התקומה בנגב המערבי בידי מינהלת תקומה, משרדי הממשלה והרשויות המקומיות. הממשלה הקימה את המינהלת וגיבשה תוכנית חומש, אך היישום חלקי: התוכנית המעודכנת התעכבה, תקציבי חיזוק השלטון המקומי לא מומשו, ויש ליקויים בחינוך, בשקיפות, בבקרה ובראייה האזורית.",
+    "domains": ["REHABILITATION", "LOCAL_GOVERNMENT", "EDUCATION", "ECONOMY_BUDGET", "GOVERNANCE"],
+    "audited_orgs": ["ORG-TKUMA", "ORG-PMO", "ORG-MOF", "ORG-MOE", "ORG-MOW", "ORG-MOIN", "ORG-MONEGEV", "NEW:המשרד להגנת הסביבה", "NEW:מערך הדיגיטל הלאומי", "NEW:החטיבה להתיישבות", "LA:מועצה אזורית אשכול", "LA:מועצה אזורית חוף אשקלון", "LA:מועצה אזורית שדות נגב", "LA:מועצה אזורית שער הנגב", "LA:שדרות"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "תוכנית החומש המעודכנת פורסמה באוקטובר 2025, כ-18 חודשים אחרי המועד המקורי, לאחר קיצוץ של 1.5 מיליארד ש\"ח בתקציבי הפיתוח; העיכוב פגע בפעולות שיקום וביוזמות פיתוח, בעוד פעילות המינהלת מוגבלת עד 2028.",
+      "finding_type": "GAP_DECISION_LATENCY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "STALE",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA", "ORG-MOF"],
+      "places": ["חבל התקומה"],
+      "population_groups": ["RESIDENTS_SOUTH"],
+      "domains": ["REHABILITATION", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 1500000000, "unit": "NIS", "measure_he": "קיצוץ בתקציבי הפיתוח", "as_of": "2025-04"},
+        {"value": 18, "unit": "MONTHS", "measure_he": "איחור בפרסום תוכנית החומש המעודכנת", "as_of": "2025-10"}
+      ],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "תוכנית החומש המעודכנת פורסמה באוקטובר 7075 - כ-18 חודשים לאחר המועד המקורי שבו"
+    },
+    {
+      "key": "F2",
+      "statement_he": "התוכנית המעודכנת אינה מפרטת את השינויים שנעשו בשל הקיצוץ ואינה מאפשרת ללמוד על סדר העדיפויות, למשל ירידת תקציב הרווחה ללא פירוט כלי הפעולה שנפגעו.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "MEDIUM",
+      "layer": 4,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA"],
+      "places": ["חבל התקומה"],
+      "population_groups": ["RESIDENTS_SOUTH"],
+      "domains": ["REHABILITATION", "ECONOMY_BUDGET"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "לא מפרטת את השינויים שנעשו בשל הקיצוצ התקציבי ברכיבי תוכנית החומש המעודכנת"
+    },
+    {
+      "key": "F3",
+      "statement_he": "תוכנית החומש לחינוך (1.7 מיליארד ש\"ח) גובשה בתחילת 2024 ללא מעורבות או היוועצות עם המועצה האזורית אשכול, ולכן לא נשקלו תפיסותיה, וכן נושא תמרוץ המורים לא נתן מענה לפריפריה.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA", "ORG-MOE", "LA:מועצה אזורית אשכול"],
+      "places": ["אשכול"],
+      "population_groups": ["CHILDREN", "STUDENTS", "RESIDENTS_SOUTH"],
+      "domains": ["EDUCATION", "LOCAL_GOVERNMENT"],
+      "figures": [
+        {"value": 1700000000, "unit": "NIS", "measure_he": "תקציב תוכנית החומש בתחום החינוך", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "ללא מעורבות או למצער היוועצות עם המועצה האזורית אשכול, שתושביה נפגעו באופן"
+    },
+    {
+      "key": "F4",
+      "statement_he": "מודל התקצוב של סל תקומה לחינוך אינו מבטיח חלוקה הוגנת: הסל ניתן לפי תלמידי החבל הרשומים בבית הספר אך מתחלק בין כלל התלמידים; בבית ספר אחד בחוף אשקלון הגיע הסל ל-447 ש\"ח במקום 6,750 ש\"ח לתלמיד (OCR לא ודאי).",
+      "finding_type": "GAP_INEQUITY",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA", "ORG-MOE"],
+      "places": ["חוף אשקלון", "אשכול"],
+      "population_groups": ["CHILDREN", "STUDENTS"],
+      "domains": ["EDUCATION"],
+      "figures": [
+        {"value": 6750, "unit": "NIS", "measure_he": "סכום סל תקומה המיועד לתלמיד (OCR לא ודאי)", "as_of": null},
+        {"value": 447, "unit": "NIS", "measure_he": "סל תקומה בפועל לתלמיד בבית ספר אחד בחוף אשקלון (OCR לא ודאי)", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "מודל התקצוב הנוכחי של סל תקומה למוסדות החינוך אינו מבטיח חלוקה הוגנת של המשאבים"
+    },
+    {
+      "key": "F5",
+      "statement_he": "הסדרת מנגנון העברת הכספים לחינוך ילדי גיל לידה עד שש בקיבוצים, כולל ניר עוז, התעכבה בשל מחלוקות על השימוש בתקציב, על התוכניות ועל מועדי הקבלה.",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA", "ORG-MOE", "LA:מועצה אזורית אשכול", "LA:מועצה אזורית שער הנגב"],
+      "places": ["ניר עוז"],
+      "population_groups": ["CHILDREN"],
+      "domains": ["EDUCATION", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "כי הסדרת מנגנון העברת הכספים דרך המועצות האזוריות בעבור ילדים מגיל לידה עד שש"
+    },
+    {
+      "key": "F6",
+      "statement_he": "החלטה לתקצב תמרוץ למורים ב-200 מיליון ש\"ח התקבלה ללא מעורבות אגף השכר והרשויות הגדולות, אף שלא נמצא מחסור של ממש; ליישום בשנה הראשונה הוקצו כ-16.8 מיליון ש\"ח בלבד, ולשנת תשפ\"ו לא גובשה תוכנית.",
+      "finding_type": "GAP_PLAN_OUTDATED",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA", "ORG-MOE", "ORG-MOF"],
+      "places": ["חבל התקומה"],
+      "population_groups": ["STUDENTS"],
+      "domains": ["EDUCATION", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 200000000, "unit": "NIS", "measure_he": "תקציב החלטת הממשלה לתמרוץ צוותי הוראה", "as_of": "2024"},
+        {"value": 16800000, "unit": "NIS", "measure_he": "תקציב יישום תוכנית שימור וגיוס צוותי הוראה בשנת תשפ\"ה", "as_of": "2025"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "החלטת הממשלה לתקצב תמרוץ של צוותי הוראה בחבל התקומה ב-200 מיליוני ש\"ח התקבלה"
+    },
+    {
+      "key": "F7",
+      "statement_he": "כוונת המינהלת להתנות את הסל היישובי בצמיחה דמוגרפית מקשה על היישובים, בעיקר אלה שנפגעו קשה והפריפריאליים.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA"],
+      "places": ["חבל התקומה"],
+      "population_groups": ["RESIDENTS_SOUTH"],
+      "domains": ["REHABILITATION", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "עלה כי היישובים מגלים קושי רב עם כוונתה של מינהלת תקומה להתנות את הסל היישובי"
+    },
+    {
+      "key": "F8",
+      "statement_he": "אף על פי הבטחות המדינה, טרם ניתן מענה מקיף לתושבים שעברו את הטראומה ואינם רוצים לשוב לחבל התקומה, בעוד הוכרז שניתן לשוב מיולי 2025.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": "PHS-5",
+      "orgs": ["ORG-PMO", "ORG-TKUMA"],
+      "places": ["חבל התקומה"],
+      "population_groups": ["RESIDENTS_SOUTH", "EVACUEES"],
+      "domains": ["REHABILITATION", "EVACUATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "עלאף הבטחות שנתנה המדינה לקהילות לאורך חודשים ארוכים טרם ניתן מענה מקיף לתושבים"
+    },
+    {
+      "key": "F9",
+      "statement_he": "משרד הפנים לא יישם את תוכנית חיזוק הרשויות המקומיות שגיבש (190 מיליון ש\"ח); ההובלה הועברה למינהלת תקומה, ובמשך יותר משנה לא מומשו התקציבים, עד קול קורא של 138 מיליון ש\"ח בספטמבר 2025.",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-MOIN", "ORG-TKUMA"],
+      "places": ["חבל התקומה"],
+      "population_groups": ["RESIDENTS_SOUTH"],
+      "domains": ["LOCAL_GOVERNMENT", "REHABILITATION"],
+      "figures": [
+        {"value": 190000000, "unit": "NIS", "measure_he": "תקציב שהוקצה למשרד הפנים לחיזוק הרשויות המקומיות", "as_of": "2024"},
+        {"value": 138000000, "unit": "NIS", "measure_he": "תקציב הקול הקורא לחיזוק הרשויות המקומיות", "as_of": "2025-09"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "משרד הפנים לא פעל להוציא לפועל את התוכנית לחיזוק ופיתוח הרשויות המקומיות בחבל"
+    },
+    {
+      "key": "F10",
+      "statement_he": "אי-בהירות בתחומי האחריות בין המועצות האזוריות ליישוביהן במבנה הדו-רובדי יוצרת מחלוקות על תקציבים; שיח ישיר של המינהלת עם היישובים מעמיס על המועצות ויוצר מתחים.",
+      "finding_type": "AMBIGUITY",
+      "severity": "MEDIUM",
+      "layer": 1,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA", "LA:מועצה אזורית אשכול", "LA:מועצה אזורית שער הנגב"],
+      "places": ["חבל התקומה"],
+      "population_groups": ["RESIDENTS_SOUTH"],
+      "domains": ["LOCAL_GOVERNMENT", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "בשל אי-הבהירות בתחומי האחריות של שיקום ופיתוח של היישובים והחבל במסגרת תוכנית"
+    },
+    {
+      "key": "F11",
+      "statement_he": "המשרד להגנת הסביבה לא יצר מתווה לשיקום מלא של כ-7,900 דונם שטחים פתוחים שנפגעו; רק באוגוסט 2025 פורסם קול קורא של 43 מיליון ש\"ח, ואין גורם מתכלל ומסד נתונים משותף.",
+      "finding_type": "MISSING_SINGLE_OWNER",
+      "severity": "MEDIUM",
+      "layer": 1,
+      "gap_type": "MISSING",
+      "phase": "PHS-6",
+      "orgs": ["NEW:המשרד להגנת הסביבה", "ORG-TKUMA", "NEW:רשות הטבע והגנים"],
+      "places": ["חבל התקומה"],
+      "population_groups": ["RESIDENTS_SOUTH"],
+      "domains": ["REHABILITATION", "INFRASTRUCTURE"],
+      "figures": [
+        {"value": 7900, "unit": "COUNT", "measure_he": "דונם שטחים פתוחים לא חקלאיים שנפגעו בחבל התקומה", "as_of": null},
+        {"value": 43000000, "unit": "NIS", "measure_he": "תקציב הקול הקורא של המשרד להגנת הסביבה", "as_of": "2025-08"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "לא השכיל המשרד להגנת הסביבה לייצר מתווה שיבטיח שיקום מלא ומקיף לשטחים"
+    },
+    {
+      "key": "F12",
+      "statement_he": "למינהלת תקומה אין מנגנון מוסדר לבקרה על מימוש התקציב, אלא קובץ 'פרויקטים' חסר נתונים כמו מועד אחרון למימוש הרשאה והגורם המטפל.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "MISSING",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["ECONOMY_BUDGET", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "עוד נמצא כי למינהלת תקומה אין מנגנון מוסדר לבקרה על"
+    },
+    {
+      "key": "F13",
+      "statement_he": "בדוח הביצוע הראשון לא סופק מידע מפורט על סכומים שהועברו בפועל לגופים המבצעים, ובתוכנית המעודכנת חסרו נתונים כספיים לכל כלי פעולה, ולכן קשה להעריך מימוש וקצב התקדמות.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "MEDIUM",
+      "layer": 4,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA"],
+      "places": ["חבל התקומה"],
+      "population_groups": ["RESIDENTS_SOUTH"],
+      "domains": ["GOVERNANCE", "ECONOMY_BUDGET"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "אך לא סופק מידע ברור ומפורט לגבי סכומים שהועברו בפועל לגופים המבצעים."
+    },
+    {
+      "key": "F14",
+      "statement_he": "התוכניות לפיתוח חבל התקומה אינן מתייחסות להיותו חלק ממטרופולין באר שבע, והתוכניות למטרופולין ולחבל מקודמות במקביל בלי ממשקים.",
+      "finding_type": "GAP_STRATEGY",
+      "severity": "MEDIUM",
+      "layer": 7,
+      "gap_type": "MISSING",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA", "ORG-PMO"],
+      "places": ["באר שבע", "חבל התקומה"],
+      "population_groups": ["RESIDENTS_SOUTH"],
+      "domains": ["REHABILITATION", "NATIONAL_STRATEGY"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "התקומה, המוגדר ברובו חלק ממטרופולין באר שבע, התייחסות להיותו חלק מהמטרופולין."
+    },
+    {
+      "key": "F15",
+      "statement_he": "תוכנית לקלאסטר אגרו-טק בחבל התקומה גובשה בלי שיח עם עיריית אופקים, שיש בה קלאסטר מקביל מ-2010, ולא נבחנה פגיעה אפשרית בו; גם לאחר פנייה לא התקיים תיאום אפקטיבי עד דצמבר 2025.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA", "LA:אופקים", "ORG-MOAG"],
+      "places": ["אופקים"],
+      "population_groups": ["FARMERS_AND_LIVESTOCK"],
+      "domains": ["AGRICULTURE", "ECONOMY_BUDGET"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "(התמחות כלכלית אזורית) בתחום האגרו-טק גובשה בלי שהתקיים שיח ותיאום עם הגורמים"
+    },
+    {
+      "key": "F16",
+      "statement_he": "במגורי הביניים של תושבי בארי, חולית וכפר עזה בקיבוצים חצרים, רביבים ורוחמה נמצאו תקלות בחלק ניכר מהמבנים (נזילות, עובש, סדקים), ורבות מהתקלות לא טופלו גם אחרי שבועיים.",
+      "finding_type": "GAP_SERVICE_CONTINUITY",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-4",
+      "orgs": ["NEW:החטיבה להתיישבות", "ORG-TKUMA"],
+      "places": ["בארי", "חולית", "כפר עזה", "חצרים", "רביבים", "רוחמה"],
+      "population_groups": ["EVACUEES", "RESIDENTS_SOUTH"],
+      "domains": ["EVACUATION", "REHABILITATION"],
+      "figures": [
+        {"value": 74, "unit": "PERCENT", "measure_he": "מבנים עם תקלות בחצרים (OCR לא ודאי)", "as_of": null},
+        {"value": 44, "unit": "PERCENT", "measure_he": "מבנים עם תקלות ברביבים (OCR לא ודאי)", "as_of": null},
+        {"value": 40, "unit": "PERCENT", "measure_he": "מבנים עם תקלות ברוחמה (OCR לא ודאי)", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "זמניים בקיבוצים חצרים, רביבים ורוחמה (בהתאמה), בחלק ניכר מהמבנים היו תקלות (74%"
+    },
+    {
+      "key": "F17",
+      "statement_he": "בחלק מהיישובים הנהגת היישוב השתנתה בשל האירועים, וצריך להתאים את המבנה הארגוני ולהחזיר ניהול אוטונומי כדי למנוע התפרקות או היחלשות של הקהילות.",
+      "finding_type": "GAP_COMMUNITY_UNASSIGNED",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA", "LA:מועצה אזורית אשכול"],
+      "places": ["חבל התקומה"],
+      "population_groups": ["RESIDENTS_SOUTH"],
+      "domains": ["REHABILITATION", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 13,
+      "quote": "מערכותיו. בחלק מהיישובים הנהגת היישוב השתנתה בשל המאורעות - חלק מחבריה עזבו את"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "לפרסם את ההיקף התקציבי של כל כלי פעולה בתוכנית המעודכנת ולהציג את השינויים בסדרי העדיפויות.",
+      "directed_to": ["ORG-TKUMA"],
+      "addresses": ["F2", "F13"],
+      "intervention_type": ["DETECT"],
+      "urgency": "HIGH",
+      "page": 10,
+      "quote": "מומלל למינהלת תקומה לפרסם את ההיקף התקציבי של כל אחד מכלי הפעולה של התוכנית"
+    },
+    {
+      "key": "R2",
+      "action_he": "לבחון התאמות בתוכנית החומש לחינוך לשנים הבאות לאחר שיח עם הרשויות והיישובים ומיפוי צורכיהם.",
+      "directed_to": ["ORG-TKUMA", "ORG-MOE"],
+      "addresses": ["F3"],
+      "intervention_type": ["MITIGATE"],
+      "urgency": "MEDIUM",
+      "page": 10,
+      "quote": "מומלל למינהלת תקומה ולמשרד החינוך לבחון אם נדרשות התאמות ביישום תוכנית החומש"
+    },
+    {
+      "key": "R3",
+      "action_he": "לבדוק את שיעור תלמידי החבל בבתי הספר המקבלים סל תקומה, לשנות את פריסת התקציב, ולהסדיר את מחלוקות חינוך גיל לידה עד שש ואת העברת הכספים במהירות.",
+      "directed_to": ["ORG-TKUMA", "ORG-MOE", "LA:מועצה אזורית אשכול", "LA:מועצה אזורית שער הנגב"],
+      "addresses": ["F4", "F5"],
+      "intervention_type": ["MITIGATE"],
+      "urgency": "HIGH",
+      "page": 10,
+      "quote": "מומלל למינהלת תקומה ולמשרד החינוך לבדוק ביסודיות את שיעורם של תלמידי חבל"
+    },
+    {
+      "key": "R4",
+      "action_he": "למדוד את אפקטיביות מנגנון תמרוץ המורים, לבחון מחסור בכל בית ספר ולהתאים את המנגנון לשנים הבאות.",
+      "directed_to": ["ORG-TKUMA", "ORG-MOF", "ORG-MOE"],
+      "addresses": ["F6"],
+      "intervention_type": ["DETECT"],
+      "urgency": "MEDIUM",
+      "page": 10,
+      "quote": "מומלל למינהלת תקומה בשיתוף אגף השכר והסכמי עבודה במשרד האוצה משרד החינוך"
+    },
+    {
+      "key": "R5",
+      "action_he": "ליידע את הציבור מראש על כוונה לעדכן את מבחני התמיכה של הסל היישובי, באמצעות פרסום להערות הציבור.",
+      "directed_to": ["ORG-TKUMA"],
+      "addresses": ["F7"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 10,
+      "quote": "בעבור מימוש הסל היישובי יחולו גם בשנים 7075 - 2028, מומלץ כי בעתיד מינהלת"
+    },
+    {
+      "key": "R6",
+      "action_he": "לקדם ללא דיחוי מענים לתושבים שאינם מסוגלים לשוב לבתיהם, בשיתוף הגורמים הרלוונטיים.",
+      "directed_to": ["ORG-PMO"],
+      "addresses": ["F8"],
+      "intervention_type": ["RECOVER"],
+      "urgency": "HIGH",
+      "page": 10,
+      "quote": "משרד מבקר המדינה ממליצ למשרד ראש הממשלה לפעול ללא דיחוי נוסף לקידום המענים"
+    },
+    {
+      "key": "R7",
+      "action_he": "מינהלת תקומה ומשרד הפנים יפעלו ביתר שאת לחיזוק הרשויות המקומיות בחבל, ומשרד הפנים יגביר מעורבותו.",
+      "directed_to": ["ORG-TKUMA", "ORG-MOIN"],
+      "addresses": ["F9"],
+      "intervention_type": ["RECOVER", "BACKUP"],
+      "urgency": "HIGH",
+      "page": 11,
+      "quote": "על מינהלת תקומה ומשרד הפנים - המופקד על תחום השלטון המקומי במדינת ישראל -"
+    },
+    {
+      "key": "R8",
+      "action_he": "לשתף את המועצות האזוריות בהליכי השיקום גם כשהם נעשים ישירות מול היישובים, כדי לחזק את מעמד המועצה בשלטון הדו-רובדי.",
+      "directed_to": ["ORG-TKUMA"],
+      "addresses": ["F10"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 11,
+      "quote": "לשתף את המועצות האזוריות בהליכי השיקום גם אם אלה נעשים במישרין עם היישובים,"
+    },
+    {
+      "key": "R9",
+      "action_he": "למנות גורם מתכלל שיבנה מסד נתונים מרחבי לשיקום כ-7,900 דונם שטחים פתוחים, בשיתוף כל הגורמים, ולהשתמש בו גם בצפון.",
+      "directed_to": ["NEW:המשרד להגנת הסביבה"],
+      "addresses": ["F11"],
+      "intervention_type": ["RECOVER"],
+      "urgency": "MEDIUM",
+      "page": 11,
+      "quote": "מומלצ למשרד להגנת הסביבה למנות גורם מתכלל שיבנה מסד נתונים מרחבי מעודכן"
+    },
+    {
+      "key": "R10",
+      "action_he": "להסדיר מנגנון בקרה על מימוש התקציב והרשאות להתחייב, בכלי בינה עסקית, כדי לזהות סיבות לעיכובים.",
+      "directed_to": ["ORG-TKUMA"],
+      "addresses": ["F12", "F13"],
+      "intervention_type": ["DETECT"],
+      "urgency": "HIGH",
+      "page": 11,
+      "quote": "מומלל למינהלת תקומה להסדיר מנגנון בקרה על מימוש תקציביה, לרבות מימוש הרשאות"
+    },
+    {
+      "key": "R11",
+      "action_he": "משרד ראש הממשלה והשר באוצר יסנכרנו בין תוכניות מטרופולין באר שבע, היישובים הסמוכים וחבל התקומה, ויקימו מסגרת שיתוף פעולה בין משרדים, המינהלת, מינהל התכנון והרשויות.",
+      "directed_to": ["ORG-PMO", "ORG-MOF", "ORG-TKUMA"],
+      "addresses": ["F14"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 11,
+      "quote": "מומלצ למשרד ראש הממשלה המוביל את התוכנית לשיקום ופיתוח של היישובים הסמוכים"
+    },
+    {
+      "key": "R12",
+      "action_he": "לפתח מנועי צמיחה בנגב המערבי מנקודת מבט אזורית ולשתף פעולה עם הרשויות הסמוכות, ובפרט בתחום האגרו-טק.",
+      "directed_to": ["ORG-PMO", "ORG-TKUMA"],
+      "addresses": ["F14", "F15"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 12,
+      "quote": "מומלץ למשרד ראש הממשלה ולמינהלת תקומה לפעול לפיתוח מנועי צמיחה בנגב המערבי"
+    },
+    {
+      "key": "R13",
+      "action_he": "החטיבה להתיישבות תאכוף בכלים שבהסכמי ההתקשרות את תיקון הליקויים במגורים הזמניים.",
+      "directed_to": ["NEW:החטיבה להתיישבות"],
+      "addresses": ["F16"],
+      "intervention_type": ["RECOVER"],
+      "urgency": "HIGH",
+      "page": 12,
+      "quote": "מומלצ כי החטיבה להתיישבות תפעל בכלים העומדים לרשותה בהתאם להסכמי ההתקשרות"
+    },
+    {
+      "key": "R14",
+      "action_he": "משרד ראש הממשלה, השר באוצר ומינהלת תקומה יפעלו ללא דיחוי לתיקון הממצאים ולהסרת חסמים לשיקום החבל, תושביו וקהילותיו.",
+      "directed_to": ["ORG-PMO", "ORG-MOF", "ORG-TKUMA"],
+      "addresses": ["F1", "F9", "F12"],
+      "intervention_type": ["RECOVER"],
+      "urgency": "HIGH",
+      "page": 14,
+      "quote": "כי משרד ראש הממשלה, השר במשרד האוצר ומינהלת תקומה יפעלו ללא דיחוי לתיקון"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "הממשלה הקימה את מינהלת תקומה וגיבשה תוכניות מקיפות ומפורטות לשיקום ולפיתוח של חבל התקומה והיישובים הסמוכים.",
+      "orgs": ["ORG-GOV", "ORG-TKUMA"],
+      "page": 13,
+      "quote": "להקים את מינהלת תקומה ולגבש תוכניות מקיפות ומפורטות לשיקום ולפיתוח של חבל התקומה"
+    },
+    {
+      "statement_he": "צוותי מינהלת תקומה פועלים ללא לאות ומתוך תחושת שליחות ציבורית לסייע לתושבים.",
+      "orgs": ["ORG-TKUMA"],
+      "page": 4,
+      "quote": "צוותיה של מינהלת תקומה פועלים ללא"
+    },
+    {
+      "statement_he": "נכון למאי 2025 למעלה מ-59,000 מתוך כ-64,000 תושבי חבל התקומה (כ-92%) חזרו לבתיהם.",
+      "orgs": ["ORG-TKUMA"],
+      "page": 2,
+      "quote": "מ-59,000 מתוך כ-64,000 תושבי חבל התקומה (כ-92%) חזרו לבתיהם."
+    }
+  ],
+  "prior_warnings": [],
+  "assumptions": [],
+  "legal_bases": [
+    {"ref_he": "חוק שיקום נרחב לחבל התקומה כאזור מיקוד לאומי וסיוע ליישובים הסמוכים אליו", "basis_type": "PRIMARY_LAW", "year": 2025, "page": 2},
+    {"ref_he": "החלטת ממשלה המאשרת את תוכנית החומש לשיקום ופיתוח חבל התקומה", "basis_type": "GOV_DECISION", "year": 2024, "page": 7}
+  ],
+  "systems": [
+    {"name_he": "קובץ 'פרויקטים' לבקרת מימוש הרשאות להתחייב במינהלת תקומה", "operated_by": "ORG-TKUMA", "issue_he": "חסרים בו נתונים כמו המועד האחרון למימוש הרשאה והגורם המטפל, ולכן אינו מאפשר בקרה", "page": 8}
+  ],
+  "programs": [
+    {"name_he": "תוכנית החומש לשיקום ופיתוח חבל התקומה", "owner": "ORG-TKUMA", "budget_nis": null, "page": 2},
+    {"name_he": "תוכנית החומש לחינוך בחבל התקומה (סל תקומה)", "owner": "ORG-MOE", "budget_nis": 1700000000, "page": 5},
+    {"name_he": "הסל היישובי", "owner": "ORG-TKUMA", "budget_nis": null, "page": 6},
+    {"name_he": "תוכנית חיזוק הרשויות המקומיות בחבל התקומה", "owner": "ORG-MOIN", "budget_nis": 190000000, "page": 7}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "תוכנית שיקום רב-שנתית זקוקה לתקציב יציב, לפרסום שקוף של שינויים ולבקרה על מימוש, כדי לשמר אמון.", "from": ["F1", "F2", "F12", "F13"]},
+    {"key": "L2", "statement_he": "שיקום קהילות מחייב שיתוף המועצות האזוריות והיישובים בגיבוש התוכניות ובחלוקת התקציבים.", "from": ["F3", "F4", "F10"]},
+    {"key": "L3", "statement_he": "שיקום אזור גבול צריך להשתלב בראייה מטרופולינית ואזורית, ולא כיחידה מנהלית נפרדת.", "from": ["F14", "F15"]}
+  ]
+}

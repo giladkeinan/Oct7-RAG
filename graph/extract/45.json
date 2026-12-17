@@ -1,0 +1,551 @@
+{
+  "unit": "2026-Gov-Structure",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": null,
+    "audit_period": "03.2024–03.2025",
+    "summary_he": "הביקורת בחנה את מבנה הממשלה בישראל בממשלות ה-35 עד ה-37: ריבוי משרדים, תכיפות שינויים והעברות של שטחי פעולה בין משרדים, ניהול המעברים והשפעתם על תפקוד היחידות והשירות לציבור, כולל מקרי בוחן ושיקום הצפון ותקומה. נמצא שההעברות התכופות נעשו ללא תשתית נתונים ועבודת מטה ופגעו בשירות לציבור, במערכות מידע וברציפות ניהולית, ובכלל זה בשיקום הצפון בעת מלחמה.",
+    "domains": ["GOVERNANCE", "REHABILITATION", "ECONOMY_BUDGET", "INFORMATION_SYSTEMS", "NATIONAL_STRATEGY"],
+    "audited_orgs": ["ORG-PMO", "ORG-CSC", "ORG-MOF", "ORG-MOAG", "ORG-MONEGEV", "ORG-MOEC", "NEW:משרד העבודה", "NEW:המשרד לשוויון חברתי", "NEW:הרשות לזכויות ניצולי השואה", "NEW:מזכירות הממשלה"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "בארבע וחצי שנות כהונה של שלוש ממשלות (מאמצע 2020 עד סוף 2024) התקבלו החלטות על 76 שינויים במבנה הממשלה (פתיחה וסגירה של משרדים והעברת שטחי פעולה), כמעט מחציתם בשנתיים הראשונות של הממשלה ה-37.",
+      "finding_type": "OTHER",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["ORG-GOV", "ORG-PMO"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["GOVERNANCE"],
+      "figures": [
+        {"value": 76, "unit": "COUNT", "measure_he": "שינויים במבנה הממשלה שהוחלטו בממשלות ה-35 עד ה-37", "as_of": "2024-12"},
+        {"value": 36, "unit": "COUNT", "measure_he": "שינויים בשנתיים הראשונות של הממשלה ה-37", "as_of": "2024-12"}
+      ],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "החלטות בנוגע למספר גבוה באופן חריג של שינויים במבנה הממשלה - 76 שינויים"
+    },
+    {
+      "key": "F2",
+      "statement_he": "מספר משרדי הממשלה בישראל גבוה בהרבה מאשר במדינות ההשוואה, ורבים מהם ייחודיים לישראל; הדבר מפצל תחומי פעולה בין משרדים וגובה מחיר תפקודי וכלכלי של מאות מיליוני ש״ח בשנה לכל הפחות.",
+      "finding_type": "GAP_STRATEGY",
+      "severity": "MEDIUM",
+      "layer": 1,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["ORG-GOV", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["GOVERNANCE", "ECONOMY_BUDGET"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "ריבוי משרדי ממשלה - מספרם הגיע לשיא בממשלה ה-35, בראשות בנימין נתניהו"
+    },
+    {
+      "key": "F3",
+      "statement_he": "כינון ממשלות בתדירות של כל שנתיים בממוצע במקום כל ארבע שנים מגביר את תכיפות השינויים במפת המשרדים ובתחומי פעולתם.",
+      "finding_type": "OTHER",
+      "severity": "MEDIUM",
+      "layer": 1,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["ORG-GOV"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["GOVERNANCE"],
+      "figures": [
+        {"value": 2, "unit": "YEARS", "measure_he": "משך כהונה ממוצע של ממשלה בישראל", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "תכיפות רבה מהמתוכנן של כינון ממשלות (מדי שנתיים בממוצע במקום מדי ארבע שנים)"
+    },
+    {
+      "key": "F4",
+      "statement_he": "המלצות צוותים מקצועיים לצמצום מספר המשרדים וביטול כפילויות לא יושמו לאורך שנים: מתגלה דפוס חוזר של בחינה, ממצאים על חוסר יעילות והימנעות מפעולה, ושיקולים פוליטיים גוברים.",
+      "finding_type": "GAP_REPEAT_FINDING",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["ORG-GOV", "ORG-PMO"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["GOVERNANCE"],
+      "figures": [],
+      "repeat_of": "המלצות צוותים מקצועיים משנים קודמות",
+      "page": 7,
+      "quote": "ממצאי הביקורת מלמדים על דפוס חוזר של פעולות הממשלה"
+    },
+    {
+      "key": "F5",
+      "statement_he": "משרד רה״מ לא פעל כנדרש בהחלטת הממשלה מאוקטובר 2024 לבחון ביטול חמישה משרדים ואיחוד מטות; תשעה חודשים אחרי המועד לא סיים את הבחינה ולא גיבש הצעת החלטה.",
+      "finding_type": "GAP_DECISION_LATENCY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["ORG-PMO"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["GOVERNANCE"],
+      "figures": [
+        {"value": 9, "unit": "MONTHS", "measure_he": "חודשי איחור אחרי המועד שנקבע בהחלטת הממשלה (עד אוגוסט 2025)", "as_of": "2025-08"}
+      ],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "נמצא כי משרד רה\"ם לא פעל כנדרש בהחלטת הממשלה"
+    },
+    {
+      "key": "F6",
+      "statement_he": "הממשלה כמעט שלא פעלה לביטול כפילויות בין משרדים: מתוך 12 תחומי כפילות שזיהה אג״ת בדצמבר 2023, עד מאי 2025 הוחלט על ביטול כפילות רק באחד, ובשבעה לא התקבלה כל החלטה.",
+      "finding_type": "GAP_REPEAT_FINDING",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-GOV", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["GOVERNANCE", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 12, "unit": "COUNT", "measure_he": "תחומי כפילות בין משרדים שזיהה אג״ת בדצמבר 2023", "as_of": "2023-12"}
+      ],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "הממשלה כמעט שלא פעלה לביטול כפילויות"
+    },
+    {
+      "key": "F7",
+      "statement_he": "בתקופת שלוש הממשלות הועברו 50 שטחי פעולה בין משרדים, ו-40% מהם הועברו יותר מפעם אחת (כמה עד ארבע פעמים), מה שיוצר טלטלה ליחידות ופוגע בשירות לציבור.",
+      "finding_type": "OTHER",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["ORG-GOV"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["GOVERNANCE"],
+      "figures": [
+        {"value": 50, "unit": "COUNT", "measure_he": "שטחי פעולה שהועברו בין משרדים בארבע וחצי שנים", "as_of": "2024-12"},
+        {"value": 40, "unit": "PERCENT", "measure_he": "שטחי פעולה שהועברו יותר מפעם אחת", "as_of": "2024-12"}
+      ],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "40% משטחי הפעולה הועברו יותר מפעם אחת"
+    },
+    {
+      "key": "F8",
+      "statement_he": "החלטות על העברת שטחי פעולה התקבלו ברובן המכריע ללא נתונים על המשרות והתקציב שיועברו, ללא תשתית נתונים מרוכזת במזכירות הממשלה ובלי תיעוד של צוותי ניהול המעברים באגף החשכ״ל ובאג״ת.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "HIGH",
+      "layer": 4,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["NEW:מזכירות הממשלה", "ORG-MOF", "ORG-PMO"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["GOVERNANCE", "ECONOMY_BUDGET"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "חברי הממשלה קיבלו החלטות על העברת שטחי פעולה בין משרדי ממשלה בלי שעמדו לנגד עיניהם נתונים על המשאבים שיועברו"
+    },
+    {
+      "key": "F9",
+      "statement_he": "לנציבות שירות המדינה אין מידע, אסמכתאות או מעקב על ניהול ההון האנושי בהעברות; שיעורי האיוש ביחידות המועברות נמוכים באופן מובהק מהממוצע, והדבר מעיד על עזיבת עובדים סביב המעבר.",
+      "finding_type": "GAP_WORKFORCE",
+      "severity": "MEDIUM",
+      "layer": 4,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-CSC"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["GOVERNANCE", "BUSINESS_EMPLOYMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "לנש\"ם אין מידע על המעברים בהיבט ניהול ההון האנושי"
+    },
+    {
+      "key": "F10",
+      "statement_he": "העברת שטח פעולה נמשכת בממוצע כ-7.5 חודשים (בין שלושה שבועות ל-30 חודשים), כשליש מתקופת כהונה ממוצעת; אין גוף שמחזיק נתונים מרוכזים על משך המעברים.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "MEDIUM",
+      "layer": 4,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-CSC", "ORG-MOF", "ORG-PMO"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["GOVERNANCE"],
+      "figures": [
+        {"value": 7.5, "unit": "MONTHS", "measure_he": "משך ממוצע להשלמת העברת שטח פעולה", "as_of": "2024-12"},
+        {"value": 30, "unit": "MONTHS", "measure_he": "משך מעבר ארוך ביותר", "as_of": "2024-12"}
+      ],
+      "repeat_of": null,
+      "page": 11,
+      "quote": "היחידה היה ממושך והסתכם בכ-7.5 חודשים בממוצע"
+    },
+    {
+      "key": "F11",
+      "statement_he": "אגף ממשל וחברה במשרד רה״מ אינו עוסק באופן שיטתי ורציף במעקב אחר העברת שטחי פעולה בין משרדים.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "MEDIUM",
+      "layer": 9,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-PMO"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 11,
+      "quote": "אינו עוסק באופן שיטתי וקבוע בבחינה של העברת שטחי פעולה בין משרדים"
+    },
+    {
+      "key": "F12",
+      "statement_he": "העברת הרשות לתכנון החקלאות פעמיים בשנתיים בין משרד החקלאות למשרד הנגב והגליל הייתה לקויה ומשובשת: הרשות הועברה ללא עובדים, פעלה שנה ללא תקציב, ושתי ועדות הקצאת הקרקע כמעט לא פעלו, והשטח שאושר ירד ב-87%.",
+      "finding_type": "GAP_SERVICE_CONTINUITY",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOAG", "ORG-MONEGEV", "ORG-MOF", "ORG-CSC"],
+      "places": [],
+      "population_groups": ["FARMERS_AND_LIVESTOCK"],
+      "domains": ["AGRICULTURE", "GOVERNANCE"],
+      "figures": [
+        {"value": 87, "unit": "PERCENT", "measure_he": "ירידה בשטח שבו החליטה ועדת הקרקעות", "as_of": "2025-02"},
+        {"value": 68, "unit": "PERCENT", "measure_he": "ירידה במספר הבקשות שנדונו בוועדת הקרקעות", "as_of": "2025-02"}
+      ],
+      "repeat_of": null,
+      "page": 11,
+      "quote": "תהליך העברת הרשות לתכנון החקלאות ממשרד החקלאות למשרד הנגב והגליל"
+    },
+    {
+      "key": "F13",
+      "statement_he": "בתחום ההכשרה המקצועית, שני שרים פיצלו שטח פעולה בסטייה מהחלטת הממשלה, ובעקבות ההעברות ירד מספר המשתתפים בהכשרה למבוגרים ב-22% בשנת 2023 והתקציב להכשרות מעסיקים ירד לכ-47% מהשנה הקודמת.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-MOEC", "NEW:משרד העבודה"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["BUSINESS_EMPLOYMENT", "GOVERNANCE"],
+      "figures": [
+        {"value": 22, "unit": "PERCENT", "measure_he": "ירידה במספר המשתתפים בהכשרה מקצועית למבוגרים ב-2023 לעומת 2022", "as_of": "2023"},
+        {"value": 47, "unit": "PERCENT", "measure_he": "תקציב הכשרות מעסיקים ב-2023 מתקציב השנה הקודמת (כ-95 מיליון ש״ח)", "as_of": "2023"}
+      ],
+      "repeat_of": null,
+      "page": 13,
+      "quote": "מספר המשתתפים בהכשרה המקצועית למבוגרים פחת בשנת 7073 ב-22% יחסית לשנת 2022"
+    },
+    {
+      "key": "F14",
+      "statement_he": "הרשות לפיתוח והתיישבות הבדואים בנגב הועברה שש פעמים בין משרדים מאז 2007, והעברות תכופות פגעו בניהול מערכות המידע שלה, המאוחסנות עדיין על שרתי משרד החקלאות ואין למשרד הקולט תשתית מתאימה.",
+      "finding_type": "GAP_SERVICE_CONTINUITY",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["NEW:הרשות לפיתוח והתיישבות הבדואים בנגב", "NEW:משרד התפוצות", "ORG-MOAG"],
+      "places": ["נגב"],
+      "population_groups": ["BEDOUIN"],
+      "domains": ["GOVERNANCE", "INFORMATION_SYSTEMS"],
+      "figures": [
+        {"value": 6, "unit": "COUNT", "measure_he": "העברות הרשות בין משרדי ממשלה מאז הקמתה", "as_of": "2025"},
+        {"value": 300000, "unit": "PERSONS", "measure_he": "תושבים שהרשות נותנת להם שירותים", "as_of": "2025"}
+      ],
+      "repeat_of": null,
+      "page": 14,
+      "quote": "פגעו הלכה למעשה בניהול מערכות המידע הממוחשבות של הרשות ובטיפול הנדרש בהן"
+    },
+    {
+      "key": "F15",
+      "statement_he": "בעקבות העברות והחלפות ניהול, לרשות לקידום מעמד האישה אין פרטים על שלושה מאגרי מידע שבבעלותה, לרבות פרטי רישומם כחוק.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "LOW",
+      "layer": 3,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["NEW:הרשות לקידום מעמד האישה"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["GOVERNANCE", "INFORMATION_SYSTEMS"],
+      "figures": [
+        {"value": 3, "unit": "COUNT", "measure_he": "מאגרי מידע ללא פרטים", "as_of": "2025-10"}
+      ],
+      "repeat_of": null,
+      "page": 14,
+      "quote": "אין ברשותה פרטים על שלושה מאגרי מידע, לרבות פרטי רישומם כחוק"
+    },
+    {
+      "key": "F16",
+      "statement_he": "העברות הרשות לזכויות ניצולי השואה בין משרדים וחילופי שרים תכופים הביאו לכך שמערכות המידע שלה מיושנות, לא נתמכות 17 שנה ובסיכון קריסה, וכ-14 מתוך 24 מיליון ש״ח שהושקעו בשיפורן ירדו לטמיון.",
+      "finding_type": "GAP_SERVICE_CONTINUITY",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "STALE",
+      "phase": null,
+      "orgs": ["NEW:הרשות לזכויות ניצולי השואה", "ORG-PMO", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["ELDERLY"],
+      "domains": ["GOVERNANCE", "INFORMATION_SYSTEMS", "WELFARE"],
+      "figures": [
+        {"value": 120000, "unit": "PERSONS", "measure_he": "ניצולי שואה שהרשות נותנת להם שירות", "as_of": "2025"},
+        {"value": 14000000, "unit": "NIS", "measure_he": "השקעה בשיפור מערכות מידע שירדה לטמיון מתוך 24 מיליון ש״ח (OCR לא ודאי)", "as_of": "2025"},
+        {"value": 17, "unit": "YEARS", "measure_he": "שנים שהמערכת הישנה אינה נתמכת על ידי היצרן", "as_of": "2025"}
+      ],
+      "repeat_of": null,
+      "page": 15,
+      "quote": "מערכות המחשוב הישנות של הרשות אינן עדכניות ומצויות \"בסיכון ממשי לקריסה\""
+    },
+    {
+      "key": "F17",
+      "statement_he": "מטה היישום לשיקום הצפון ולשיקום ארוך טווח אחרי אסונות הועבר ממשרד רה״מ למשרד האוצר חצי שנה אחרי הקמתו; ראש המטה התפטר חמישה חודשים אחרי מינויו עקב צמצום סמכויותיו, והוחלף בממלאת מקום בכירה ממשרד הפנים.",
+      "finding_type": "MISSING_SINGLE_OWNER",
+      "severity": "CRITICAL",
+      "layer": 1,
+      "gap_type": "SPOF",
+      "phase": "PHS-6",
+      "orgs": ["ORG-PMO", "ORG-MOF", "ORG-MOIN"],
+      "places": ["הצפון", "חבל תקומה"],
+      "population_groups": ["EVACUEES", "RESIDENTS_NORTH", "RESIDENTS_SOUTH"],
+      "domains": ["REHABILITATION", "GOVERNANCE"],
+      "figures": [
+        {"value": 5, "unit": "MONTHS", "measure_he": "חודשים מהמינוי ועד הודעת ראש המטה על סיום תפקידו", "as_of": "2024-12"}
+      ],
+      "repeat_of": null,
+      "page": 15,
+      "quote": "הודיע ראש מטה היישום על סיום תפקידו, לנוכח צמצום ניכר של סמכויותיו ואחריותו"
+    },
+    {
+      "key": "F18",
+      "statement_he": "בעקבות העברות שטחי הפעולה בין משרד רה״מ למשרד האוצר, שטח הפעולה של שיקום ארוך טווח אחרי אסונות לא הוקם בפועל, ולאחר שנה הוחזר למשרד רה״מ, אף שנצבר ידע רב אחרי 7 באוקטובר.",
+      "finding_type": "MISSING_CAPABILITY_OR_REQUIREMENT",
+      "severity": "HIGH",
+      "layer": 1,
+      "gap_type": "MISSING",
+      "phase": "PHS-6",
+      "orgs": ["ORG-PMO", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["REHABILITATION", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 16,
+      "quote": "לא הוקם למעשה אחד משטחי הפעולה של המטה"
+    },
+    {
+      "key": "F19",
+      "statement_he": "היעדר קו ממשלתי יציב ופיצול האחריות בין משרד רה״מ, האוצר והפנים עומדים במרכז כישלון הממשלה במתן מענה לחזרת תושבי הצפון לבתיהם ולשיקום הצפון; נכון לפברואר 2026 טרם הובא לממשלה מתווה לפיתוח מרחבי של מחוז הצפון.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "CRITICAL",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": "PHS-5",
+      "orgs": ["ORG-PMO", "ORG-MOF", "ORG-MOIN"],
+      "places": ["מחוז הצפון", "יישובי קו העימות בצפון"],
+      "population_groups": ["EVACUEES", "RESIDENTS_NORTH"],
+      "domains": ["REHABILITATION", "EVACUATION", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": "דוח מבקר המדינה יוני 2025 בעניין שיקום הצפון",
+      "page": 16,
+      "quote": "טרם הובא לבחינה ולאישור של הממשלה מתווה לפיתוח מרחבי של מחוז הצפון"
+    },
+    {
+      "key": "F20",
+      "statement_he": "נזק הנגרם בשגרה בשל העברה תדירה של שטחי פעולה עלול להתעצם בשעת חירום, שבה נדרשת רציפות ניהולית ותפקודית.",
+      "finding_type": "GAP_SERVICE_CONTINUITY",
+      "severity": "HIGH",
+      "layer": 6,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["ORG-GOV"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["GOVERNANCE", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 20,
+      "quote": "נזק הנגרם בשגרה לפעילות הממשלתית עקב העברה תדירה של שטחי פעולה בין משרדי ממשלה עלול להתעצם בשעת חירום"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "משרד רה״מ יפעל כנדרש בהחלטת הממשלה מאוקטובר 2024: יסיים את בחינת ביטול חמישה משרדים ויגבש הצעת החלטה, ויגבש בשיתוף אג״ת ונש״ם המלצות לאיחוד מטות והעברת שטחי פעולה.",
+      "directed_to": ["ORG-PMO", "ORG-MOF", "ORG-CSC"],
+      "addresses": ["F4", "F5", "F6"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 17,
+      "quote": "על משרד רה\"ם לפעול כנדרש בהחלטת ממשלה מאוקטובר 7024: לסיים את בחינת ביטול"
+    },
+    {
+      "key": "R2",
+      "action_he": "משרד רה״מ יגבש מאגר נתונים על משך ביצוע המעברים, יקבע לוח זמנים לביצועם, ואג״ת ואגף החשכ״ל יתעדו את פעילות צוותי ניהול המעברים ויפיקו לקחים.",
+      "directed_to": ["ORG-PMO", "ORG-MOF", "ORG-CSC"],
+      "addresses": ["F10", "F8"],
+      "intervention_type": ["DETECT"],
+      "urgency": "MEDIUM",
+      "page": 17,
+      "quote": "יגבש מאגר נתונים על משך ביצוע המעברים"
+    },
+    {
+      "key": "R3",
+      "action_he": "מזכירות הממשלה תוודא שדברי ההסבר להצעות החלטה על שינוי מבנה הממשלה יכללו נתונים מלאים על המשרות והתקציב של היחידה המועברת, כנדרש בתקנון הממשלה.",
+      "directed_to": ["NEW:מזכירות הממשלה"],
+      "addresses": ["F8"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 17,
+      "quote": "על מזכירות הממשלה לוודא כי דברי הסבר להצעת החלטה על שינוי במבנה הממשלה יכללו נתונים מלאים"
+    },
+    {
+      "key": "R4",
+      "action_he": "מזכירות הממשלה, נש״ם, אגף החשכ״ל ואג״ת יפעלו להקמת צוותי ניהול מעברים יעילים ולמעקב סדיר אחר ביצוע החלטות על העברת שטחי פעולה.",
+      "directed_to": ["NEW:מזכירות הממשלה", "ORG-CSC", "ORG-MOF", "ORG-PMO"],
+      "addresses": ["F9", "F11"],
+      "intervention_type": ["DETECT"],
+      "urgency": "MEDIUM",
+      "page": 17,
+      "quote": "על מזכירות הממשלה, נש\"ם, אגף החשכ\"ל ואג\"ת לפעול באמצעות הכלים שברשותם כדי שיוקמו צוותי ניהול מעברים"
+    },
+    {
+      "key": "R5",
+      "action_he": "מזכירות הממשלה תגבש לקחים מכלל השינויים במבנה הממשלה בממשלות ה-35 עד ה-37, תיזום הנחיות בנושא ותציגן בעת הקמת ממשלה חדשה.",
+      "directed_to": ["NEW:מזכירות הממשלה", "ORG-PMO"],
+      "addresses": ["F7", "F8"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 17,
+      "quote": "מוצע שמזכירות הממשלה תגבש לקחים במכלול ההיבטים של יישום כלל השינויים במבנה הממשלה"
+    },
+    {
+      "key": "R6",
+      "action_he": "שר הכלכלה ושר העבודה לשעבר יקפידו לפעול על פי החלטות הממשלה בהעברת שטחי פעולה.",
+      "directed_to": ["ORG-MOEC", "NEW:משרד העבודה"],
+      "addresses": ["F13"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "LOW",
+      "page": 18,
+      "quote": "על שר הכלכלה והתעשייה ועל שר העבודה לשעבר להקפיד לפעול על פי החלטות הממשלה"
+    },
+    {
+      "key": "R7",
+      "action_he": "משרד התפוצות ורשות הבדואים יבצעו טיפול נדרש במערכות המחשוב של הרשות ויוודאו שהן מספקות את כלי העבודה לביצוע תפקידיה.",
+      "directed_to": ["NEW:משרד התפוצות", "NEW:הרשות לפיתוח והתיישבות הבדואים בנגב"],
+      "addresses": ["F14"],
+      "intervention_type": ["RECOVER"],
+      "urgency": "MEDIUM",
+      "page": 18,
+      "quote": "על משרד התפוצות לפעול עם רשות הבדואים לביצוע הטיפול הנדרש במערכות הממוחשבות"
+    },
+    {
+      "key": "R8",
+      "action_he": "הרשות לקידום מעמד האישה תרשום את פרטי מאגרי המידע לפי חוק הגנת הפרטיות ותסגור מאגרים שאינם בשימוש.",
+      "directed_to": ["NEW:הרשות לקידום מעמד האישה"],
+      "addresses": ["F15"],
+      "intervention_type": ["RECOVER"],
+      "urgency": "LOW",
+      "page": 18,
+      "quote": "לפעול לרישום פרטי המאגרים שבבעלותה, כנדרש על פי חוק הגנת הפרטיות"
+    },
+    {
+      "key": "R9",
+      "action_he": "משרד רה״מ, משרד האוצר והרשות לזכויות ניצולי השואה יבססו את מערכות המידע על תשתית איתנה שכל רכיביה נתמכים על ידי היצרנים.",
+      "directed_to": ["ORG-PMO", "ORG-MOF", "NEW:הרשות לזכויות ניצולי השואה"],
+      "addresses": ["F16"],
+      "intervention_type": ["RECOVER", "PREVENT"],
+      "urgency": "HIGH",
+      "page": 18,
+      "quote": "לנקוט את הפעולות הדרושות כדי שמערכות המידע של הרשות יתבססו על תשתית איתנה"
+    },
+    {
+      "key": "R10",
+      "action_he": "משרד רה״מ יגבש את המתווה לפיתוח מרחבי של מחוז הצפון ויביאו לאישור הממשלה, ומשרד רה״מ והאוצר יבססו תשתית ארגונית ליישום שטחי הפעולה של תקומה, הצפון ושיקום ארוך טווח אחרי אסונות.",
+      "directed_to": ["ORG-PMO", "ORG-MOF"],
+      "addresses": ["F17", "F18", "F19"],
+      "intervention_type": ["RECOVER", "PREVENT"],
+      "urgency": "HIGH",
+      "page": 18,
+      "quote": "על משרד רה\"ם לפעול לגיבוש המתווה לפיתוח מרחבי של מחוז הצפון, כנדרש בהחלטת הממשלה"
+    },
+    {
+      "key": "R11",
+      "action_he": "ראש הממשלה יפעל להבטחת פעילות ממשלתית רצופה ותקינה גם בעת פתיחה וסגירה של משרדים והעברות שטחי פעולה, וישלים בחינת הצעות להגבלת מספר המשרדים.",
+      "directed_to": ["ORG-PMO", "ORG-GOV"],
+      "addresses": ["F2", "F4", "F7", "F20"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 21,
+      "quote": "יפעל כדי להבטיח פעילות ממשלתית רצופה ותקינה"
+    },
+    {
+      "key": "R12",
+      "action_he": "להתנות החלטות על הקמת משרדים או העברת שטחי פעולה בעבודת מטה מקדימה ומלאה המשקפת במדויק את המשאבים המועברים.",
+      "directed_to": ["ORG-PMO", "ORG-GOV"],
+      "addresses": ["F8", "F12", "F13"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 21,
+      "quote": "התניית החלטות בדבר הקמת משרדים או העברת שטחי פעולה ביניהם, בעבודת מטה מקדימה ומלאה"
+    }
+  ],
+  "positive_aspects": [],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "בשנים האחרונות קיבלו ממשלות החלטות לצמצם את מספר המשרדים, אך המלצות צוותים מקצועיים לצמצום משרדים וביטול כפילויות לא הובילו להחלטת ממשלה.",
+      "year": null,
+      "by": "צוותים מקצועיים שמונו על ידי הממשלה",
+      "acted_upon": "NO",
+      "page": 7,
+      "quote": "המלצות של צוותים מקצועיים, שתכליתן צמצום מספר משרדי הממשלה או ביטול כפילויות ביניהם לא הובילו להחלטת ממשלה"
+    },
+    {
+      "key": "W2",
+      "statement_he": "בדצמבר 2023 זיהה אג״ת 12 תחומי כפילות בין משרדי ממשלה והמליץ על צמצום; הממשלה פעלה רק בחלק קטן מהם.",
+      "year": 2023,
+      "by": "ORG-MOF",
+      "acted_upon": "PARTIAL",
+      "page": 8,
+      "quote": "הממשלה כמעט שלא פעלה לביטול כפילויות"
+    }
+  ],
+  "assumptions": [],
+  "legal_bases": [
+    {"ref_he": "החלטת ממשלה מאוקטובר 2024 - בחינת ביטול חמישה משרדים ואיחוד מטות", "basis_type": "GOV_DECISION", "year": 2024, "page": 8},
+    {"ref_he": "החלטת ממשלה מאי 2024 - הקמת מטה יישום לשיקום הצפון ושיקום ארוך טווח במשרד רה״מ", "basis_type": "GOV_DECISION", "year": 2024, "page": 15},
+    {"ref_he": "החלטת ממשלה מנובמבר 2024 - העברת שטחי הפעולה של מטה היישום למשרד האוצר", "basis_type": "GOV_DECISION", "year": 2024, "page": 15},
+    {"ref_he": "החלטת ממשלה מדצמבר 2025 - גיבוש מתווה לפיתוח מרחבי של מחוז הצפון", "basis_type": "GOV_DECISION", "year": 2025, "page": 18},
+    {"ref_he": "חוק הרשות לקידום מעמד האישה, התשנ״ח-1998", "basis_type": "PRIMARY_LAW", "year": 1998, "page": 14}
+  ],
+  "systems": [
+    {"name_he": "מערכות המידע של הרשות לפיתוח והתיישבות הבדואים בנגב", "operated_by": "NEW:הרשות לפיתוח והתיישבות הבדואים בנגב", "issue_he": "מאוחסנות על שרתי משרד החקלאות, משאבי פיתוח לא נוצלו ולמשרד הקולט אין תשתית מתאימה להפעלתן", "page": 14},
+    {"name_he": "מערכות המידע של הרשות לזכויות ניצולי השואה", "operated_by": "NEW:הרשות לזכויות ניצולי השואה", "issue_he": "מערכת ישנה שאינה נתמכת על ידי היצרן 17 שנה, בסיכון ממשי לקריסה", "page": 15},
+    {"name_he": "מאגרי המידע של הרשות לקידום מעמד האישה", "operated_by": "NEW:הרשות לקידום מעמד האישה", "issue_he": "אין פרטים על שלושה מאגרים ועל רישומם כחוק", "page": 14}
+  ],
+  "programs": [
+    {"name_he": "מטה היישום לשיקום הצפון ולשיקום ארוך טווח אחרי אסונות", "owner": "ORG-MOF", "budget_nis": null, "page": 15},
+    {"name_he": "שיקום ופיתוח של חבל תקומה ואוכלוסייתו", "owner": "ORG-MOF", "budget_nis": null, "page": 15}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "העברת שטחי פעולה בין משרדים צריכה להתבסס על עבודת מטה מלאה, נתוני משרות ותקציב וצוותי ניהול מעבר, אחרת נפגעים השירות והזיכרון הארגוני.", "from": ["F7", "F8", "F9", "F12", "F13"]},
+    {"name_he": "ריכוז אחריות יציבה לשיקום אזורים שנפגעו מלחמה חיוני; העברת מטות שיקום בין משרדים תוך כדי מלחמה פוגעת ביכולת הביצוע.", "key": "L2", "from": ["F17", "F18", "F19"]},
+    {"key": "L3", "statement_he": "מערכות מידע של יחידות שמועברות בין משרדים נפגעות ללא בעלות ברורה ותשתית יציבה.", "from": ["F14", "F15", "F16"]}
+  ]
+}

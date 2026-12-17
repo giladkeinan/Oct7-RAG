@@ -1,0 +1,461 @@
+{
+  "unit": "מנהלת תקומה - דוח ביצוע אוקטובר 2024",
+  "review": {
+    "review_type": "GOV_REPORT",
+    "issuer": "ORG-TKUMA",
+    "published_at": "2024-10",
+    "audit_period": "10.2023–09.2024",
+    "summary_he": "דוח ביצוע ראשון של מנהלת תקומה (משרד ראש הממשלה) על שנת פעילותה הראשונה: פתרונות דיור מיידיים וביניים, שיבה הביתה, תוכנית חומש בהיקף 19 מיליארד ש\"ח והתקדמות הפרויקטים בתחומים השונים. הדוח הוא דיווח עצמי של המנהלת ולא ביקורת חיצונית; הוא מציג התקדמות לצד פערי ביצוע ותקצוב.",
+    "domains": ["REHABILITATION", "EVACUATION", "ECONOMY_BUDGET", "LOCAL_GOVERNMENT", "INFRASTRUCTURE"],
+    "audited_orgs": ["ORG-TKUMA"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "לפני המלחמה התגוררו בחבל תקומה כ-64 אלף תושבים, כמחציתם בשדרות והיתר ב-46 יישובים כפריים בארבע מועצות אזוריות; רוב התושבים פונו לאחר המתקפה והתרחש נזק פיזי רב לבתים, למבני ציבור ולתשתיות.",
+      "finding_type": "OTHER",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": null,
+      "phase": "PHS-2",
+      "orgs": ["ORG-TKUMA"],
+      "places": ["שדרות", "אשכול", "שער הנגב", "שדות נגב", "חוף אשקלון"],
+      "population_groups": ["EVACUEES", "RESIDENTS_SOUTH"],
+      "domains": ["EVACUATION", "REHABILITATION"],
+      "figures": [{"value": 63978, "unit": "PERSONS", "measure_he": "תושבי החבל לפני המלחמה (OCR לא ודאי: 63,675 בעמוד 11)", "as_of": "2023-10-06"}],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "למני המלחמה, התגוררו בחבל תקומה 63,978 תושובים"
+    },
+    {
+      "key": "F2",
+      "statement_he": "נכון לספטמבר 2024 כ-87% מהתושבים שיכולים לשוב ליישוביהם חזרו לבתיהם; מיעוט נותר בפתרונות דיור ביניים ובמלונות ומחוץ לחבל.",
+      "finding_type": "OTHER",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": null,
+      "phase": "PHS-5",
+      "orgs": ["ORG-TKUMA"],
+      "places": ["חבל תקומה"],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "REHABILITATION"],
+      "figures": [
+        {"value": 87, "unit": "PERCENT", "measure_he": "משיעור התושבים שיכולים לחזור שחזרו ליישוביהם", "as_of": "2024-09"},
+        {"value": 7639, "unit": "PERSONS", "measure_he": "תושבים בפתרונות הביניים עד סיום שיקום יישוביהם (OCR לא ודאי)", "as_of": "2024-09"}
+      ],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "87% מתושבי החבל שיכולים לחזור, חזרו לביתם ומקבלים מעטפת תומכת לחזרה"
+    },
+    {
+      "key": "F3",
+      "statement_he": "ליישובים שונים נקבעו סטטוסים: שמונה יישובים עם מניעה ביטחונית ושיקומית-הנדסית, שלושה עם מניעה ביטחונית בלבד ושניים עם מניעה שיקומית בלבד, כך שחזרת התושבים תלויה בתנאים נפרדים ליישוב.",
+      "finding_type": "OTHER",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": null,
+      "phase": "PHS-5",
+      "orgs": ["ORG-TKUMA", "ORG-IDF"],
+      "places": ["חולית", "כיסופים", "כפר עזה", "כרם שלום", "נחל עוז", "ניר עוז", "נירים", "ניר יצחק", "נתיב העשרה", "סופה", "בארי", "רעים"],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "SECURITY"],
+      "figures": [{"value": 3655, "unit": "PERSONS", "measure_he": "תושבי היישובים עם מניעה ביטחונית ושיקומית (OCR לא ודאי)", "as_of": "2024-09"}],
+      "repeat_of": null,
+      "page": 17,
+      "quote": "יישובים עם מניעה ביטחונית ומניעה שיקומית-הנדסית"
+    },
+    {
+      "key": "F4",
+      "statement_he": "המנהלת הקימה פתרונות דיור זמניים ל-13 יישובים: 921 יחידות דיור שכורות בערים ו-716 יחידות בשכונות כפריות, לצד פתרונות משולבים; פרויקטי הדיור הכפריים דרשו זמן ומשאבים רבים.",
+      "finding_type": "OTHER",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": null,
+      "phase": "PHS-4",
+      "orgs": ["ORG-TKUMA", "ORG-MOHOUSE"],
+      "places": ["ארז", "חולית", "כפר עזה", "נירים", "ניר עוז", "נתיב העשרה", "סופה", "עין השלושה", "רעים", "כרם שלום", "נחל עוז", "בארי", "כיסופים", "חצרים", "רוחמה", "עומר"],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "REHABILITATION"],
+      "figures": [
+        {"value": 921, "unit": "COUNT", "measure_he": "יחידות דיור עירוניות לתקופת הביניים", "as_of": "2024-09"},
+        {"value": 716, "unit": "COUNT", "measure_he": "יחידות דיור כפריות לתקופת הביניים", "as_of": "2024-09"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "921 דירות שכורות בערים, 716 יחידות דיור שנבנו ביישובים כפריים"
+    },
+    {
+      "key": "F5",
+      "statement_he": "מיד לאחר המתקפה שוכנו כ-11,870 מפונים ב-397 פתרונות מיידיים, ובסוף נובמבר כבר כ-3,000 (OCR לא ודאי) מפונים ב-1,244 פתרונות דיור, בעיקר מלונות ובתי הארחה; הפינוי פיזר את הקהילות בין מוקדים רבים.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": null,
+      "phase": "PHS-3",
+      "orgs": ["ORG-TKUMA", "ORG-MOTOUR"],
+      "places": ["חבל תקומה"],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION"],
+      "figures": [
+        {"value": 397, "unit": "COUNT", "measure_he": "פתרונות דיור מיידיים בימים הראשונים", "as_of": "2023-10"},
+        {"value": 1244, "unit": "COUNT", "measure_he": "פתרונות דיור מיידיים בסוף נובמבר 2023 (OCR לא ודאי)", "as_of": "2023-11"}
+      ],
+      "repeat_of": null,
+      "page": 19,
+      "quote": "בעקבות הפינוי התערער המרקם הקהילתי, והיישובים והרשויות פוזרו בין מוקדים רבים"
+    },
+    {
+      "key": "F6",
+      "statement_he": "הממשלה אישרה תוכנית חומש בהיקף 19 מיליארד ש\"ח, אך רק 14 מיליארד הוקצו בשלב זה; יתרת הפיתוח לשנים 2025–2028 מותנית בהחלטת ממשלה נוספת.",
+      "finding_type": "GAP_BUDGET_SOURCE_MISSING",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-GOV", "ORG-TKUMA", "ORG-MOF"],
+      "places": ["חבל תקומה"],
+      "population_groups": ["RESIDENTS_SOUTH"],
+      "domains": ["ECONOMY_BUDGET", "REHABILITATION"],
+      "figures": [
+        {"value": 19000000000, "unit": "NIS", "measure_he": "תקציב תוכנית החומש לשיקום ופיתוח החבל", "as_of": "2024-04-17"},
+        {"value": 14050000000, "unit": "NIS", "measure_he": "תקציב שאושר להקצאה בשלב זה", "as_of": "2024-04-17"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "ויתר פ מיליארדי ₪ מיועדים לפיתוח החבל עונים 2029-2028 ומותנים בהחלטת ממשולה נוסמת",
+      "note": "היתרה מוזכרת בטקסט במספר שאינו קריא"
+    },
+    {
+      "key": "F7",
+      "statement_he": "תקציב המנהלת לשנת 2024 הוא כ-7 מיליארד ש\"ח ל-300 עד 320 פרויקטים; עד ספטמבר 244 פרויקטים (כ-90% מהתקציב) כבר עברו את שלב התכנון, אך כ-3% מהפרויקטים שתוכננו לא יצאו לפועל בשנה זו.",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA"],
+      "places": ["חבל תקומה"],
+      "population_groups": ["RESIDENTS_SOUTH"],
+      "domains": ["REHABILITATION", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 7000000000, "unit": "NIS", "measure_he": "תקציב הפרויקטים לשנת 2024", "as_of": "2024-09"},
+        {"value": 244, "unit": "COUNT", "measure_he": "פרויקטים שמעבר לשלב התכנון", "as_of": "2024-09"}
+      ],
+      "repeat_of": null,
+      "page": 30,
+      "quote": "244 פרויקטים בהיקף של קרוב ל-6.4 מיליארד ₪"
+    },
+    {
+      "key": "F8",
+      "statement_he": "בביצוע התקציבי נכון לספטמבר 2024 רק כמחצית מהתקציב שהועמד בתקנות (2.8 מיליארד) חויבה או שולמה, וכ-2.2 מיליארד ש\"ח עדיין ממתינים לאישור לתקצוב.",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA", "ORG-MOF"],
+      "places": ["חבל תקומה"],
+      "population_groups": ["RESIDENTS_SOUTH"],
+      "domains": ["ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 2200000000, "unit": "NIS", "measure_he": "יתרת תקציב 2024 הממתינה לאישור תקצוב", "as_of": "2024-09"},
+        {"value": 2800000000, "unit": "NIS", "measure_he": "תקציב שהועמד בתקנות", "as_of": "2024-09"}
+      ],
+      "repeat_of": null,
+      "page": 32,
+      "quote": "יתרת התקציב על סך 2.2 מיליארד ₪ ממתינה בימים אלה לאישור לתקצוב."
+    },
+    {
+      "key": "F9",
+      "statement_he": "תוכנית 2024 מתמקדת בצרכים מיידיים ובבינוי: כ-90% מהתקציב מופנה לבנייה מחדש, כ-1.3 מיליארד לשיבה הביתה וכ-0.6 מיליארד למרכיבי ביטחון, כך שחלק קטן מהתקציב מופנה לפעילות חברתית וכלכלית.",
+      "finding_type": "OTHER",
+      "severity": "LOW",
+      "layer": 8,
+      "gap_type": null,
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA"],
+      "places": ["חבל תקומה"],
+      "population_groups": ["EVACUEES"],
+      "domains": ["REHABILITATION", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 1.3, "unit": "NIS", "measure_he": "מיליארדי ש\"ח למענקי שיבה הביתה והארכת שהייה מחוץ לחבל (OCR לא ודאי)", "as_of": "2024"},
+        {"value": 0.6, "unit": "NIS", "measure_he": "מיליארדי ש\"ח למרכיבי ביטחון בשנת 2024", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 25,
+      "quote": "מתקציב מנהלת תקומה לשנת 2024 (3 מיליארד ₪) נמצאים בתחום הבנייה מחדו של בתים"
+    },
+    {
+      "key": "F10",
+      "statement_he": "המנהלת מבצעת בעצמה כמחצית מתקציב 2024 (כ-3.5 מיליארד), בעיקר בפתרונות מיידיים וביניים, והיתר באמצעות משרדי ממשלה; ההנחה היא שהמנהלת אינה באה להחליף את המשרדים.",
+      "finding_type": "OTHER",
+      "severity": "LOW",
+      "layer": 1,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["ORG-TKUMA"],
+      "places": ["חבל תקומה"],
+      "population_groups": [],
+      "domains": ["GOVERNANCE", "REHABILITATION"],
+      "figures": [{"value": 49, "unit": "PERCENT", "measure_he": "משיעור התקציב שהמנהלת בחרה לבצע בעצמה (OCR לא ודאי)", "as_of": "2024"}],
+      "repeat_of": null,
+      "page": 26,
+      "quote": "המנהלת לא נועדה להחליף את משרדי הממשלה ולכן במקרים שלמשרדים יש סמכות ויכולות ביצוע"
+    },
+    {
+      "key": "F11",
+      "statement_he": "מערך מדדי ההצלחה (מדדי על, תוצאה ותפוקה) עדיין בפיתוח; יעדים כמותיים טרם נקבעו ותוצר סופי יוצג בדוחות הבאים, כך שאין עדיין מדידה של תוצאות.",
+      "finding_type": "UNMEASURABLE_CRITERION",
+      "severity": "MEDIUM",
+      "layer": 9,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA"],
+      "places": ["חבל תקומה"],
+      "population_groups": [],
+      "domains": ["GOVERNANCE", "REHABILITATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 11,
+      "quote": "למדדים שיתוארו להלן ייקנעו נחודשים הקרובים יעדים כמותיים.",
+      "note": "OCR של 'ייקבעו בחודשים הקרובים'"
+    },
+    {
+      "key": "F12",
+      "statement_he": "אחריות חיזוק הרשויות המקומיות טרם הועברה למנהלת תקומה בהחלטת ממשלה, ולכן תוכנית חיזוק הרשויות מתעכבת בהמתנה להחלטה; בינתיים אושרו תקנים זמניים לשנתיים.",
+      "finding_type": "MISSING_SINGLE_OWNER",
+      "severity": "MEDIUM",
+      "layer": 1,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA", "ORG-MOIN", "ORG-GOV"],
+      "places": ["חבל תקומה"],
+      "population_groups": [],
+      "domains": ["LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 46,
+      "quote": "בימים אלה מועלת המנהלת לשינוי החלטת הממשלה כדי להעביר את האחריות על משימת חיזוק הרשויות"
+    },
+    {
+      "key": "F13",
+      "statement_he": "אין חקיקה ייעודית לחבל תקומה; המנהלת פועלת מכוח החלטות ממשלה, ומקדמת הצעת חוק תקומה שתגדיר את החבל כאזור מיקוד לאומי ותקבע את סמכויותיה.",
+      "finding_type": "GAP_LEGAL_BASIS_WEAK",
+      "severity": "MEDIUM",
+      "layer": 1,
+      "gap_type": "MISSING",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA", "ORG-PMO"],
+      "places": ["חבל תקומה"],
+      "population_groups": [],
+      "domains": ["GOVERNANCE", "REHABILITATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 50,
+      "quote": "שתגדיר את חבל התקומה כ\"אזור מיקוד לאומי\", תגדיר את סמכויות המנהלת ותקציביה"
+    },
+    {
+      "key": "F14",
+      "statement_he": "תוכנית שיקום היישובים מבוססת על ביצוע עצמי בהובלת הנהגות היישובים, בהיקף של כ-1.5 מיליארד ש\"ח; אושרו תוכניות ל-10 יישובים והשאר טרם הגישו תוכניות מלאות.",
+      "finding_type": "OTHER",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-TKUMA", "ORG-TAX"],
+      "places": ["חבל תקומה"],
+      "population_groups": ["EVACUEES"],
+      "domains": ["REHABILITATION", "INFRASTRUCTURE"],
+      "figures": [
+        {"value": 1500000000, "unit": "NIS", "measure_he": "היקף תוכניות שיקום יישוביות בקול הקורא", "as_of": "2024-04"},
+        {"value": 10, "unit": "COUNT", "measure_he": "יישובים שאושרו להם תוכניות שיקום", "as_of": "2024-09"}
+      ],
+      "repeat_of": null,
+      "page": 37,
+      "quote": "עד כה אושרו תוכניות ל-10 יישובים, והשאר מגישים את תוכניותיהם בימים אלה."
+    },
+    {
+      "key": "F15",
+      "statement_he": "מענקי השיבה הביתה ומתווה סיוע בשכר דירה נועדו לתושבים שאין מניעה לחזרתם; כ-500 משקי בית הגישו בקשה לסיוע בשכר דירה לתקופה של עד יוני 2025.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "LOW",
+      "layer": 8,
+      "gap_type": null,
+      "phase": "PHS-5",
+      "orgs": ["ORG-TKUMA", "ORG-NII"],
+      "places": ["חבל תקומה"],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "WELFARE"],
+      "figures": [
+        {"value": 500, "unit": "COUNT", "measure_he": "בקשות משקי בית לסיוע בשכר דירה", "as_of": "2024-09"},
+        {"value": 1300000000, "unit": "NIS", "measure_he": "היקף סיוע לשיבה הביתה ולפתרונות מלונאיים מאז מרץ 2024", "as_of": "2024-09"}
+      ],
+      "repeat_of": null,
+      "page": 24,
+      "quote": "סך הכול הוגשו כ-500 בקשות על ידי משקי בית שמעוניינים להיכלל במתווה."
+    },
+    {
+      "key": "F16",
+      "statement_he": "מרכיבי הביטחון ביישובים (כיתות כוננות, נשקיות, כספות, חמ\"לים) נמצאים עדיין בהליכי רכש וחלוקה, והשלמת עבודות השיקום צפויה ברבעון הראשון של 2025; פיילוט טכנולוגי נערך בחמישה יישובי ליבה קדמית.",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-MOD", "ORG-IDF", "ORG-TKUMA", "ORG-COMMUNITY_TEAMS"],
+      "places": ["עוטף עזה"],
+      "population_groups": ["RESIDENTS_SOUTH"],
+      "domains": ["SECURITY", "CIVIL_PROTECTION"],
+      "figures": [
+        {"value": 856000000, "unit": "NIS", "measure_he": "הקצאה למרכיבי ביטחון (מנהלת אופק חדש) בפתרונות המיידיים והביניים", "as_of": "2024-09"},
+        {"value": 5, "unit": "COUNT", "measure_he": "יישובים בפיילוט הרכיבים הטכנולוגיים", "as_of": "2024-09"}
+      ],
+      "repeat_of": null,
+      "page": 35,
+      "quote": "מרכיבי הגנת היישוב והמעטפת המשלימה נמצאים כולם בתהליכי רכש וחלוקה"
+    },
+    {
+      "key": "F17",
+      "statement_he": "מערכת החינוך והבריאות בחבל מתבססת על תוכניות תמרוץ לעובדי הוראה, סל תקומה לחינוך והרחבת מרכזי חוסן מ-18 ל-24 טיפולים; לצד זאת, מרכזים רפואיים וחוסן אזורי עדיין בשלב ועדות מקצועיות.",
+      "finding_type": "GAP_SERVICE_CONTINUITY",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-4",
+      "orgs": ["ORG-TKUMA", "ORG-MOE", "ORG-MOH", "ORG-RESILIENCE"],
+      "places": ["שדרות", "אשכול"],
+      "population_groups": ["STUDENTS", "CHILDREN", "RESIDENTS_SOUTH"],
+      "domains": ["EDUCATION", "HEALTH", "MENTAL_HEALTH"],
+      "figures": [{"value": 12000, "unit": "PERSONS", "measure_he": "תלמידים שפתחו את שנת הלימודים תשפ\"ה בחבל", "as_of": "2024-09"}],
+      "repeat_of": null,
+      "page": 38,
+      "quote": "גובשו תוכניות תמרוץ להתארגנות ולייצוב עובדי ההוראה והפסיכולוגים החינוכיים לשנת הלימודים תשפ\"ה"
+    },
+    {
+      "key": "F18",
+      "statement_he": "הקמת מרכז הנצחה לאומי ותאגיד הנצחה נקבעה בהחלטת ממשלה 2172 מ-8.9.2024 עם מקדמה צנועה לשנת 2024, והתוכנית הרחבה טרם יצאה לפועל.",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "LOW",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-6",
+      "orgs": ["ORG-PMO", "ORG-TKUMA"],
+      "places": ["חבל תקומה"],
+      "population_groups": ["VICTIMS_AND_BEREAVED"],
+      "domains": ["REHABILITATION"],
+      "figures": [{"value": 150000000, "unit": "NIS", "measure_he": "היקף תוכנית ההנצחה הרחבה המתוכננת", "as_of": "2024-09"}],
+      "repeat_of": null,
+      "page": 48,
+      "quote": "הטילה הממשלה על משורד ראפו הממשולה לפעול לקידום הקמת תאגיד"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "קידום חוק תקומה שיגדיר את חבל התקומה כאזור מיקוד לאומי ויקבע את סמכויות המנהלת ותקציבה.",
+      "directed_to": ["ORG-TKUMA", "ORG-PMO"],
+      "addresses": ["F13"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 50,
+      "quote": "בכוונת המנהלת לקדם הצעת חוק שתגדיר את חבל התקומה כ\"אזור מיקוד לאומי\""
+    },
+    {
+      "key": "R2",
+      "action_he": "קידום החלטת ממשלה משלימה לרכיבי הפיתוח של התוכנית האסטרטגית לשנים 2025–2028.",
+      "directed_to": ["ORG-GOV", "ORG-TKUMA", "ORG-MOF"],
+      "addresses": ["F6"],
+      "intervention_type": ["RECOVER"],
+      "urgency": "HIGH",
+      "page": 50,
+      "quote": "תקודם החלטת ממשלה משלימה למרכיבי הפיתוח בתוכנית האסטרטגית לשונים"
+    },
+    {
+      "key": "R3",
+      "action_he": "קביעת ערכי יעד למדדי השיקום והטמעתם בפרויקטים בשטח, והעמקת המעקב והבקרה עם דיונים רבעוניים.",
+      "directed_to": ["ORG-TKUMA"],
+      "addresses": ["F11"],
+      "intervention_type": ["DETECT"],
+      "urgency": "MEDIUM",
+      "page": 50,
+      "quote": "המנהלת תקבע ערכי יעד למפת המדדים לשיקום ופיתוח החבל שפורסמה בדוח זה"
+    },
+    {
+      "key": "R4",
+      "action_he": "העברת אחריות חיזוק הרשויות המקומיות למנהלת תקומה בשיתוף משרד הפנים והכנת מבחני תמיכה ליישום.",
+      "directed_to": ["ORG-GOV", "ORG-MOIN", "ORG-TKUMA"],
+      "addresses": ["F12"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 46,
+      "quote": "להעביר את האחריות על משימת חיזוק הרשויות למנהלת תקומה בשיתוף משרד הפנים"
+    },
+    {
+      "key": "R5",
+      "action_he": "השלמת האכלוס באתרי הביניים הכפריים ואישור תוכניות השיקום לעשרת היישובים שנפגעו קשה ביותר ברבעון האחרון של 2024.",
+      "directed_to": ["ORG-TKUMA", "ORG-MOHOUSE"],
+      "addresses": ["F4", "F14"],
+      "intervention_type": ["RECOVER"],
+      "urgency": "HIGH",
+      "page": 49,
+      "quote": "אישור כלל תוכניות השיקום ל-10 היישובים עם הפגיעה הקשה ביותר."
+    },
+    {
+      "key": "R6",
+      "action_he": "הארכת והרחבת ההקלות בהתקשרויות, בתמיכות וברכש כדי להאיץ ביצוע פרויקטים בחבל.",
+      "directed_to": ["ORG-TKUMA", "ORG-MOF"],
+      "addresses": ["F7", "F8"],
+      "intervention_type": ["MITIGATE"],
+      "urgency": "MEDIUM",
+      "page": 50,
+      "quote": "בכוונת המנהלת לפעול להארכת ולהרחבת ההקלות ככל שיידרש"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "המנהלת הקימה בתוך כשבועיים מהמתקפה גוף ממשלתי ייעודי והתחילה אכלוס פתרונות דיור עירוניים כבר בדצמבר 2023, כחודש וחצי מהקמתה.",
+      "orgs": ["ORG-TKUMA"],
+      "page": 21,
+      "quote": "וכבר בחודש דצמבר, כחודש וחצי מהקמת המנהלת, החל האכלוס בהם."
+    },
+    {
+      "statement_he": "לכל אחת מ-86 קהילות החבל הוצמד מלווה קהילה לליווי תהליכי חוסן והחזרה, בתקציב של 12 מיליון ש\"ח לשנה.",
+      "orgs": ["ORG-TKUMA"],
+      "page": 20,
+      "quote": "לכל אחת מ-86 קהילות החבל, הוצמד יועץ לבעלי תפקידים סטטורים בקהילה"
+    },
+    {
+      "statement_he": "לעשרת היישובים שנפגעו קשה גובש מתווה התחשבנות ייחודי מול קרן הפיצויים שמצמצם בירוקרטיה ונותן גמישות ליישובים.",
+      "orgs": ["ORG-TKUMA", "ORG-TAX"],
+      "page": 23,
+      "quote": "בכך המדינה מאפשרת למעשה הקלה וצמצום של המנגנון הבירוקרטי"
+    }
+  ],
+  "prior_warnings": [],
+  "assumptions": [],
+  "legal_bases": [
+    {"ref_he": "החלטת ממשלה 980 מיום 19.10.2023 (הקמת מנהלת תקומה)", "basis_type": "GOV_DECISION", "year": 2023, "page": 8},
+    {"ref_he": "החלטת ממשלה 1127 מיום 10.12.2023 (מתווה התוכנית האסטרטגית)", "basis_type": "GOV_DECISION", "year": 2023, "page": 8},
+    {"ref_he": "החלטת ממשלה 1193 מיום 23.12.2023 (חזרה הדרגתית ומענק אכלוס עצמאי)", "basis_type": "GOV_DECISION", "year": 2023, "page": 23},
+    {"ref_he": "החלטת ממשלה 1478 (מענקי שיבה הביתה)", "basis_type": "GOV_DECISION", "year": 2024, "page": 23},
+    {"ref_he": "החלטת ממשלה 1699 מיום 17.4.2024 (אישור תוכנית החומש, 19 מיליארד ש\"ח)", "basis_type": "GOV_DECISION", "year": 2024, "page": 8},
+    {"ref_he": "החלטת ממשלה 1890 (הסמכת המנהלת להאריך שהות במתקני הקליטה)", "basis_type": "GOV_DECISION", "year": 2024, "page": 23},
+    {"ref_he": "החלטת ממשלה 2172 מיום 8.9.2024 (הנצחה ומורשת)", "basis_type": "GOV_DECISION", "year": 2024, "page": 48},
+    {"ref_he": "תקנות חובת המכרזים הייעודיות (דצמבר 2023) ותיקון חוק התכנון והבנייה לעניין פטור מהיתר", "basis_type": "REGULATION", "year": 2023, "page": 50}
+  ],
+  "systems": [
+    {"name_he": "מערכת מעקב ובקרה לניהול פרויקטים של המנהלת", "operated_by": "ORG-TKUMA", "issue_he": null, "page": 14},
+    {"name_he": "מערכת \"יחד\" ומרשם האוכלוסין למדידת שיעור החזרה לחבל", "operated_by": "ORG-TKUMA", "issue_he": null, "page": 11}
+  ],
+  "programs": [
+    {"name_he": "תוכנית החומש האסטרטגית לשיקום ופיתוח חבל תקומה", "owner": "ORG-TKUMA", "budget_nis": 19000000000, "page": 8},
+    {"name_he": "משל\"ט אופק חדש (מרכיבי ביטחון ביישובים)", "owner": "ORG-MOD", "budget_nis": 856000000, "page": 19},
+    {"name_he": "מענקי שיבה הביתה", "owner": "ORG-TKUMA", "budget_nis": 1300000000, "page": 20},
+    {"name_he": "סל תקומה לחינוך", "owner": "ORG-MOE", "budget_nis": null, "page": 38},
+    {"name_he": "מלווי קהילות", "owner": "ORG-TKUMA", "budget_nis": 12000000, "page": 20}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "גוף ייעודי אחד לשיקום מאפשר מענה מהיר, אך ללא בסיס חקיקתי וללא תקצוב מלא מראש התקדמות הביצוע תלויה בהחלטות ממשלה נוספות ובאישורי תקציב.", "from": ["F6", "F8", "F13"]},
+    {"key": "L2", "statement_he": "מדידת הצלחה של שיקום דורשת מדדים ויעדים כמותיים שנקבעים מראש, ולא רק דיווח על פעילות ותקציב.", "from": ["F11"]}
+  ]
+}

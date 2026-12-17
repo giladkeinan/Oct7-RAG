@@ -1,0 +1,249 @@
+{
+  "unit": "2025.12-76B-103-Ramon",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": "2025-12",
+    "audit_period": "08.2024–02.2025",
+    "summary_he": "הביקורת בחנה את אבטחת נמל התעופה רמון מפני איומים ביטחוניים ואת המענה לאירוע רב-נפגעים בנמל; חלקים מהדוח מסווגים ולא פורסמו. נמצאו פערים בפיקוד ושליטה של המשטרה, העדר מקור תקציבי ומענה רפואי מיידי שלא מומש כשש שנים, פערים באבטחה בכוח אדם, אמצעים ותשתיות, העדר גורם מתכלל בטחון ברש\"ת, וקיבולת חלקית של הנמל כנמל חלופי לנתב\"ג.",
+    "domains": ["AVIATION_SECURITY", "MASS_CASUALTY", "CRITICAL_INFRASTRUCTURE"],
+    "audited_orgs": ["NEW:רשות שדות התעופה", "ORG-POLICE", "NEW:שירות הביטחון הכללי", "NEW:רשות התעופה האזרחית", "ORG-NSC", "ORG-MOH", "NEW:מגן דוד אדום"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "פערים בפיקוד ושליטה של המשטרה באירוע רב-נפגעים בנמל; המשרד לביטחון לאומי לא קבע את המקור התקציבי להשלמת המענה.",
+      "finding_type": "GAP_COMMAND_CONTROL",
+      "severity": "HIGH",
+      "layer": 1,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-0",
+      "orgs": ["ORG-POLICE", "NEW:המשרד לביטחון לאומי"],
+      "places": ["נמל התעופה רמון", "אילת"],
+      "population_groups": ["GENERAL"],
+      "domains": ["MASS_CASUALTY", "CRITICAL_INFRASTRUCTURE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 4,
+      "quote": "המשרד לביטחון לאומי לא קבע את המקור התקציבי הנדרש להשלמת המענה לסוגיית הפיקוד"
+    },
+    {
+      "key": "F2",
+      "statement_he": "המענה הרפואי המיידי לנמל בשגרה ובחירום לא מומש: משרד הבריאות הודיע ב-2019 שלא ישא באחריות, המל\"ל לא קיים דיון המשך, ומשרד הבריאות והאוצר לא סיכמו מקור תקציבי כשש שנים, מה שמעמיד נוסעים ושוהים בסיכון.",
+      "finding_type": "GAP_BUDGET_SOURCE_MISSING",
+      "severity": "CRITICAL",
+      "layer": 5,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOH", "ORG-MOF", "ORG-NSC"],
+      "places": ["נמל התעופה רמון"],
+      "population_groups": ["GENERAL"],
+      "domains": ["MASS_CASUALTY", "HEALTH", "ECONOMY_BUDGET"],
+      "figures": [{"value": 6, "unit": "YEARS", "measure_he": "משך היעדר סיכום תקציבי למענה הרפואי (מרץ 2019 עד פברואר 2025, בקירוב)", "as_of": "2025-02"}],
+      "repeat_of": null,
+      "page": 4,
+      "quote": "היעדר סיכום של הנושא במשך כשש שנים... מעכב את הסדרת מתן המענה הרפואי"
+    },
+    {
+      "key": "F3",
+      "statement_he": "חוסר הלימה בין הנחיית המל\"ל ומשרד הבריאות (אמבולנס ונט\"ן בשעות פעילות) לבין עמדת מנהל רת\"א שהמענה הקיים \"מספק\".",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "MEDIUM",
+      "layer": 1,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-0",
+      "orgs": ["ORG-NSC", "ORG-MOH", "NEW:רשות התעופה האזרחית"],
+      "places": ["נמל התעופה רמון"],
+      "population_groups": [],
+      "domains": ["MASS_CASUALTY", "HEALTH"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "קיים חוסר הלימה בין הנחיית המל\"ל מינואר 2019... לבין קביעתו של מנהל רת\"א"
+    },
+    {
+      "key": "F4",
+      "statement_he": "המענה הרפואי המשלים באר\"ן בנמל לא יעמוד ב\"שעת הזהב\", כי צבירת כוחות הרפואה נמשכת זמן; רת\"א, המשטרה, מד\"א ומשרד הבריאות הסכימו במל\"ל (מרץ 2025) שהמענה אינו מספק.",
+      "finding_type": "GAP_RESPONSE_DELAY",
+      "severity": "CRITICAL",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-1",
+      "orgs": ["NEW:מגן דוד אדום", "ORG-MOH", "ORG-POLICE", "NEW:רשות התעופה האזרחית"],
+      "places": ["נמל התעופה רמון"],
+      "population_groups": ["GENERAL"],
+      "domains": ["MASS_CASUALTY", "HEALTH"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "המענה הרפואי לא יעמוד בעיקרו ב\"שעת הזהב\", שבה הטיפול הרפואי"
+    },
+    {
+      "key": "F5",
+      "statement_he": "למרות החלטת קבינט והנחיית המל\"ל, המשטרה טרם מימשה את אחריותה לפיקוד ושליטה בתרחיש מסוים בנמל (מסווג), וצה\"ל ממשיך לשאת באחריות עד שהמשטרה תקבל אותה.",
+      "finding_type": "MISSING_SINGLE_OWNER",
+      "severity": "HIGH",
+      "layer": 1,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-0",
+      "orgs": ["ORG-POLICE", "ORG-IDF", "ORG-CABINET", "ORG-NSC"],
+      "places": ["נמל התעופה רמון"],
+      "population_groups": [],
+      "domains": ["CRITICAL_INFRASTRUCTURE", "SECURITY"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "המשטרה טרם מימשה את אחריותה לפיקוד ושליטה בתרחיש מסוים"
+    },
+    {
+      "key": "F6",
+      "statement_he": "פערים בסדרי אבטחת הנמל בכוח אדם, אמצעים ותשתיות, ופערים בהפקת לקחים בעקבות המלחמה (פרטים מסווגים).",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-0",
+      "orgs": ["NEW:רשות שדות התעופה", "ORG-POLICE"],
+      "places": ["נמל התעופה רמון"],
+      "population_groups": [],
+      "domains": ["AVIATION_SECURITY", "CRITICAL_INFRASTRUCTURE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "עלו פערים בסדרי אבטחתו של הנמל בהיבטי כוח אדם, אמצעים ותשתיות"
+    },
+    {
+      "key": "F7",
+      "statement_he": "במטה רשות שדות התעופה אין גורם המתכלל את אבטחת התעופה בנמלים בהיבטי מדיניות, אמל\"ח, טכנולוגיה ופיקוח.",
+      "finding_type": "MISSING_SINGLE_OWNER",
+      "severity": "MEDIUM",
+      "layer": 1,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["NEW:רשות שדות התעופה"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["AVIATION_SECURITY", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "במטה רש\"ת אין גורם המתכלל את הטיפול באבטחת התעופה בנמלי התעופה"
+    },
+    {
+      "key": "F8",
+      "statement_he": "נמל רמון יכול לשמש חלופה חלקית בלבד לנתב\"ג: עד 150 טיסות ביום (כ-38% מכ-400 בנתב\"ג), בעיקר חברות ישראליות, ללא מטוסי מטען, עם השפעה על התנועה האווירית והסחר הבין-לאומי.",
+      "finding_type": "GAP_BACKUP",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["NEW:רשות שדות התעופה", "NEW:משרד התחבורה"],
+      "places": ["נמל התעופה רמון", "נתב\"ג"],
+      "population_groups": [],
+      "domains": ["AVIATION_SECURITY", "CRITICAL_INFRASTRUCTURE", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 150, "unit": "COUNT", "measure_he": "מקסימום טיסות ביום ברמון", "as_of": "2025-02"},
+        {"value": 400, "unit": "COUNT", "measure_he": "טיסות ממוצעות ביום בנתב\"ג", "as_of": "2025-02"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "נמל התעופה רמון יכול לטפל לכל היותר ב-150 טיסות ביום בלבד"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "שרת התחבורה והשר לביטחון לאומי יוודאו שהנמל ערוך לטיפול באירועי חירום, בפרט לנוכח מאפייני האיום במתקפת 7 באוקטובר.",
+      "directed_to": ["NEW:משרד התחבורה", "NEW:המשרד לביטחון לאומי"],
+      "addresses": ["F1", "F2", "F4", "F6"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 6,
+      "quote": "לוודא כי הנמל ערוך לטיפול באירועי חירום, בפרט נוכח מאפייני האיומים"
+    },
+    {
+      "key": "R2",
+      "action_he": "המשרד לביטחון לאומי והמשטרה יוודאו מענה הולם לפיקוד ושליטה באירועי חירום בנמל ואת תקצובו.",
+      "directed_to": ["NEW:המשרד לביטחון לאומי", "ORG-POLICE"],
+      "addresses": ["F1", "F5"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 6,
+      "quote": "לוודא מענה הולם לסוגיית הפיקוד והשליטה באירועי חירום בנמל, ואת תקצובו"
+    },
+    {
+      "key": "R3",
+      "action_he": "המל\"ל, בשיתוף האוצר, משרד הבריאות ומד\"א, יסדיר את מימון המענה הרפואי המיידי, יבחן את קצב צבירת הכוחות, ויביא להכרעת הממשלה במידת הצורך; משרד הבריאות ומד\"א ישלימו את היערכותם ללא דיחוי.",
+      "directed_to": ["ORG-NSC", "ORG-MOF", "ORG-MOH", "NEW:מגן דוד אדום"],
+      "addresses": ["F2", "F3", "F4"],
+      "intervention_type": ["PREVENT", "ESCALATE"],
+      "urgency": "CRITICAL",
+      "page": 6,
+      "quote": "להסדיר את סוגיית הקצאת המימון הנדרש למתן המענה הרפואי המיידי"
+    },
+    {
+      "key": "R4",
+      "action_he": "המשטרה ורש\"ת יתקנו את הליקויים באבטחת הנמל.",
+      "directed_to": ["ORG-POLICE", "NEW:רשות שדות התעופה"],
+      "addresses": ["F6"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 7,
+      "quote": "על המשטרה ורש\"ת לפעול לתיקון הליקויים שעלו באבטחת נמל התעופה רמון"
+    },
+    {
+      "key": "R5",
+      "action_he": "המל\"ל יבצע עבודת מטה מערכתית עם המשרד לביטחון לאומי, המשטרה, צה\"ל, משרד הבריאות, רש\"ת, האוצר ומד\"א להסדרת מענה לאירועי חירום בנמל ובסביבתו, כולל סיכום התקציב.",
+      "directed_to": ["ORG-NSC"],
+      "addresses": ["F1", "F2", "F5"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 7,
+      "quote": "על המל\"ל לבצע עבודת מטה מערכתית בשיתוף המשרד לביטחון לאומי"
+    },
+    {
+      "key": "R6",
+      "action_he": "רש\"ת תבחן מינוי ממונה על תחום הביטחון במטה שיתכלל את אבטחת התעופה בנמלים.",
+      "directed_to": ["NEW:רשות שדות התעופה"],
+      "addresses": ["F7"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 7,
+      "quote": "רש\"ת תבחן את הצורך למנות בעל תפקיד במטה שלה לממונה על תחום הביטחון"
+    },
+    {
+      "key": "R7",
+      "action_he": "שרת התחבורה תבחן את משמעות היכולת החלקית של רמון כנמל חלופי ואת היעדר טיפול במטוסי מטען, ותבחן מענה מתאים.",
+      "directed_to": ["NEW:משרד התחבורה"],
+      "addresses": ["F8"],
+      "intervention_type": ["PREVENT", "BACKUP"],
+      "urgency": "MEDIUM",
+      "page": 7,
+      "quote": "לבחון את המשמעויות של העובדה שנמל התעופה רמון יוכל לתת בשעת חירום רק מענה חלופי חלקי"
+    }
+  ],
+  "positive_aspects": [],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "בינואר 2019 הנחה המל\"ל את משרד הבריאות והאוצר לטפל במענה הרפואי בנמל; משרד הבריאות הודיע במרץ 2019 שלא יוכל לשאת באחריות ללא תקציב.",
+      "year": 2019,
+      "by": "ORG-NSC",
+      "acted_upon": "NO",
+      "page": 4,
+      "quote": "משרד הבריאות לא יוכל לשאת באחריות למענה הרפואי בשגרה ובחירום בשדה התעופה רמון"
+    }
+  ],
+  "assumptions": [],
+  "legal_bases": [
+    {"ref_he": "סעיף 17(א) לחוק מבקר המדינה, התשי\"ח-1958 - אי-הנחת פרק במלואו על שולחן הכנסת", "basis_type": "PRIMARY_LAW", "year": 1958, "page": 4},
+    {"ref_he": "החלטת הקבינט המדיני-ביטחוני בעניין פיקוד ושליטה בתרחיש מסוים בנמל (מסווג)", "basis_type": "GOV_DECISION", "year": null, "page": 5}
+  ],
+  "systems": [],
+  "programs": [
+    {"name_he": "תוכנית המענה הרפואי המיידי לנמל התעופה רמון בשגרה ובחירום", "owner": "ORG-MOH", "budget_nis": null, "page": 8}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "פתיחת תשתית אסטרטגית מחייבת הסדרת תקציב ואחריות למענה רפואי ופיקוד ושליטה לפני הפעלה; היעדר סיכום תקציבי מעכב את המוכנות שנים.", "from": ["F1", "F2"]}
+  ]
+}

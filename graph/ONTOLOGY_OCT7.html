@@ -1,0 +1,231 @@
+<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8"><title>אונטולוגיה לאסון 7 באוקטובר</title><style>body{font-family:Arial;direction:rtl}table{border-collapse:collapse;margin:8px 0}td,th{border:1px solid #bbb;padding:4px 6px;vertical-align:top;font-size:10pt}th{background:#eef2f7}</style></head><body><h1>אונטולוגיה לאסון 7 באוקטובר – גרף ידע ו-GraphRAG</h1>
+<p>הרחבה של <a href="https://docs.google.com/document/d/1rwjpDZaAZbB70uByGDuSYBpPMhpNgejIieQbexqIb3w/edit">האונטולוגיה האידיאלית לתכנון פינוי יישובים בחירום – MRFPS</a> לגרף ידע על אסון 7 באוקטובר 2023 ומלחמת חרבות ברזל. דצמבר 2026.</p>
+<h2>מטרה, מקורות ועקרונות</h2>
+<p>הגרף מחבר בין שלוש שכבות: <b>הטקסט</b> (174 מסמכים, 26,020 קטעים עם וקטורים), <b>הביקורת</b> (ממצאים, המלצות, התרעות, הנחות ולקחים שחולצו מהדוחות) ו<b>העולם</b> (גופים, יישובים, אזורים, קבוצות אוכלוסייה, תחומים, תוכניות ובסיסים נורמטיביים). כך אפשר לשאול שאלות בשפה חופשית (RAG), ולקבל לצד הקטעים גם את הממצאים, הגופים וההמלצות שקשורים אליהם (GraphRAG).</p>
+<p><b>מקורות:</b> דוחות מבקר המדינה על מתקפת 7 באוקטובר ומלחמת חרבות ברזל (2025–2026: 162 קבצים, תקצירים ודוחות מלאים), ומסמכים ומחקרים נוספים (12): דוח ועדת החקירה האזרחית, בנק ישראל, מכון מאיירס-ג'וינט-ברוקדייל, מרכז המחקר והמידע של הכנסת, מנהלת תקומה ומשרד ראש הממשלה. הטקסט הופק ב-OCR מקובצי ה-PDF.</p>
+<p><b>עקרונות MRFPS שנשמרו:</b></p>
+<ol>
+<li><b>מוכנות מוכחת, לא מוצהרת.</b> כל ממצא, המלצה, טענה והתרעה מעוגנים לעמוד במסמך (DERIVED_FROM) ולקטע שבו מופיע הציטוט (EVIDENCED_IN), עם ציון התאמה.</li>
+<li><b>הבינה המלאכותית ממליצה, האדם מחליט.</b> כל צומת שחולץ מסומן created_by_type = AI_PROPOSED ו-status = AI_ANALYZED, עד בדיקת אדם. לקחים נשארים ברמת למידה 1 (זוהה).</li>
+<li><b>לא ממציאים ערכים.</b> נתונים מספריים נשמרים כפי שנכתבו בדוח (KeyFigure). כשה-OCR שיבש מספר, הדבר מצוין בשם הנתון.</li>
+<li><b>שום דבר לא נמחק.</b> הטעינה מבוססת MERGE, וכל הצמתים מסומנים kg = 'oct7', כך שהגרף יכול לשבת באותו מסד נתונים עם גרף הפיילוט.</li>
+</ol>
+<p><b>סימון:</b> ● ישות או קשר של MRFPS בשימוש כפי שהם · ◐ ישות של MRFPS עם שדות או שימוש חדשים · ✚ חדש באונטולוגיה הזו.</p>
+<h2>תמונת על</h2>
+<table><tr><th>שכבה</th><th>שאלה</th><th>ישויות</th></tr>
+<tr><td>טקסט</td><td>איפה זה כתוב?</td><td>Source, Chunk</td></tr>
+<tr><td>ביקורת</td><td>מה נמצא, מה הומלץ, מה הוזהר מראש?</td><td>AfterActionReview, Finding, Gap, Recommendation, Claim, EarlyWarning, Assumption, Lesson, KeyFigure</td></tr>
+<tr><td>עולם</td><td>על מי, איפה, באיזה תחום ועל סמך מה?</td><td>Organization, Community, Region, PopulationGroup, Domain, EvacuationPhase, LegalBasis, InformationSystem, GovernmentProgram, Incident</td></tr></table>
+<p>היקף הגרף כרגע: 30,616 צמתים ו-124,198 קשרים. 67 דוחות ומסמכים עברו חילוץ, ונמצאו בהם 961 ממצאים. 1,705 פריטים עוגנו לקטע המקור.</p>
+<h2>מילון הישויות</h2>
+<p>שדות השלד של MRFPS חלים על כל צומת: node_id, name_he, description, status, version, epistemic_class, confidence, created_by_type. נוסף שדה kg = 'oct7'. בטבלה מופיעים השדות הייחודיים בלבד.</p>
+<table><tr><th>ישות</th><th></th><th>שם</th><th>מזהה</th><th>שכבת MRFPS</th><th>שדות</th><th>משמעות</th><th>צמתים</th></tr>
+<tr><td><b>Chunk</b></td><td>✚</td><td>קטע טקסט</td><td>chunk_id (מספר)</td><td>טקסט</td><td>text, page, doc, lang, embedding (384), kg</td><td>קטע של כ-140 מילים מעמוד במסמך, עם וקטור multilingual-e5-small. יחידת השליפה של ה-RAG.</td><td>26,020</td></tr>
+<tr><td><b>Source</b></td><td>◐</td><td>מקור</td><td>SRC-nnn</td><td>4</td><td>file_name, folder, language, pages, version_kind, source_type, locator, source_rank</td><td>קובץ אחד: דוח מלא, תקציר, תקציר באנגלית או ספר תקצירים. locator מפנה ל-PDF ב-Drive.</td><td>174</td></tr>
+<tr><td><b>AfterActionReview</b></td><td>◐</td><td>ביקורת בדיעבד (דוח)</td><td>AAR-nn</td><td>9</td><td>review_type, published_at, audit_period, description, set_key</td><td>דוח אחד על כל גרסאותיו. קורא ל-Source דרך HAS_VERSION. מבקר המדינה, ועדה, מחקר, מרכז המחקר של הכנסת.</td><td>76</td></tr>
+<tr><td><b>Incident</b></td><td>◐</td><td>אירוע</td><td>INC-2023-01/02</td><td>9</td><td>started_at, name_he, name_en</td><td>INC-2023-01: מתקפת 7 באוקטובר ומלחמת חרבות ברזל. INC-2023-02: הפינוי 2023–2025.</td><td>2</td></tr>
+<tr><td><b>Finding</b></td><td>◐</td><td>ממצא</td><td>FND-&lt;דוח&gt;-&lt;nn&gt;</td><td>1–9</td><td>statement_he, finding_type, severity, layer, gap_type, repeat_of, detected_by=AUDIT, page, quote</td><td>ממצא של הביקורת, מעוגן לעמוד ולקטע (EVIDENCED_IN). layer = השכבה במודל שבה נמצא הכשל.</td><td>961</td></tr>
+<tr><td><b>Gap</b></td><td>●</td><td>פער</td><td>GAP-&lt;דוח&gt;-&lt;nn&gt;</td><td>5</td><td>gap_kind, gap_type, severity, gap_status=IDENTIFIED</td><td>נגזר מממצא שמתאר פער בין נדרש למצוי (INDICATES_GAP).</td><td>897</td></tr>
+<tr><td><b>Recommendation</b></td><td>●</td><td>המלצה</td><td>REC-&lt;דוח&gt;-&lt;nn&gt;</td><td>8</td><td>statement_he, intervention_type, urgency, recommendation_status=RECOMMENDED, page, quote</td><td>המלצת הביקורת, עם הגופים שאליהם היא מופנית והממצאים שבהם היא מטפלת.</td><td>551</td></tr>
+<tr><td><b>Claim</b></td><td>◐</td><td>טענה</td><td>CL-&lt;דוח&gt;-&lt;nn&gt;</td><td>4</td><td>statement_he, claim_type=STATE, claim_state=SUPPORTED</td><td>היבט חיובי שהביקורת מצאה. ABOUT מצביע על הגוף.</td><td>110</td></tr>
+<tr><td><b>EarlyWarning</b></td><td>◐</td><td>התרעה מוקדמת</td><td>EW-&lt;דוח&gt;-&lt;nn&gt;</td><td>6</td><td>statement_he, year, acted_upon (YES/PARTIAL/NO/UNKNOWN), decision_recorded</td><td>התרעה או המלצה שניתנה לפני 7 באוקטובר. PRECEDED מקשר לאירוע.</td><td>83</td></tr>
+<tr><td><b>Assumption</b></td><td>●</td><td>הנחה</td><td>ASM-&lt;דוח&gt;-&lt;nn&gt;</td><td>7</td><td>statement_he, assumption_status, criticality</td><td>הנחת תכנון. האירוע בודק אותה: (Incident)-[:TESTED {outcome}]-&gt;(Assumption).</td><td>56</td></tr>
+<tr><td><b>Lesson</b></td><td>●</td><td>לקח</td><td>LSN-&lt;דוח&gt;-&lt;nn&gt;</td><td>9</td><td>statement_he, learning_level=1</td><td>לקח שה-AI חילץ מהממצאים. נשאר ברמה 1 (זוהה) עד אישור אדם.</td><td>156</td></tr>
+<tr><td><b>KeyFigure</b></td><td>✚</td><td>נתון מפתח</td><td>FIG-&lt;דוח&gt;-&lt;nn&gt;-&lt;n&gt;</td><td>3–4</td><td>value, unit, name_he (מה נמדד), as_of</td><td>מספר שהביקורת מציגה (מפונים, תקציב, ימים, אחוזים), כפי שנכתב. QUANTIFIED_BY מהממצא.</td><td>768</td></tr>
+<tr><td><b>Organization</b></td><td>◐</td><td>גוף</td><td>ORG-&lt;קוד&gt; / ORG-LA-&lt;hash&gt; / ORG-X-&lt;hash&gt;</td><td>1</td><td>org_type, name_he</td><td>48 גופים קנוניים עם שמות חלופיים לזיהוי בטקסט; רשויות מקומיות (LOCAL_AUTHORITY); גופים נוספים שחולצו.</td><td>170</td></tr>
+<tr><td><b>Community</b></td><td>◐</td><td>יישוב</td><td>COM-&lt;hash&gt;</td><td>1</td><td>name_he</td><td>יישוב שהוזכר בממצא. cbs_code של האונטולוגיה עדיין ריק.</td><td>119</td></tr>
+<tr><td><b>Region</b></td><td>✚</td><td>אזור</td><td>REG-&lt;hash&gt;</td><td>1</td><td>name_he</td><td>אזור או קבוצת יישובים (עוטף עזה, קו העימות בצפון, הנגב המערבי). מבחין בין יישוב לאזור.</td><td>41</td></tr>
+<tr><td><b>PopulationGroup</b></td><td>◐</td><td>קבוצת אוכלוסייה</td><td>POP-&lt;קוד&gt;</td><td>1</td><td>group_type</td><td>כאן כסוג קבוצה ארצי, לא כקבוצה ביישוב. נוספו 10 סוגים (מפונים, נפגעי איבה, חטופים, פצועים, מילואימניקים ועוד).</td><td>22</td></tr>
+<tr><td><b>Domain</b></td><td>✚</td><td>תחום</td><td>DOM-&lt;קוד&gt;</td><td>—</td><td>code, name_he</td><td>28 תחומי מדיניות (ביטחון, פינוי, בריאות הנפש, חינוך, כלכלה, אנרגיה, סייבר ועוד).</td><td>28</td></tr>
+<tr><td><b>EvacuationPhase</b></td><td>●</td><td>שלב בפינוי</td><td>PHS-0..6</td><td>1</td><td>phase_order</td><td>שלבי הפינוי לפי האונטולוגיה, לממצאים שעוסקים בפינוי.</td><td>7</td></tr>
+<tr><td><b>LegalBasis</b></td><td>●</td><td>בסיס נורמטיבי</td><td>LAW-&lt;סוג&gt;-&lt;מספר&gt;</td><td>1</td><td>basis_type, reference_number, issued_year</td><td>חוק, החלטת ממשלה או נוהל שהדוח מצטט (CITES).</td><td>206</td></tr>
+<tr><td><b>InformationSystem</b></td><td>●</td><td>מערכת מידע</td><td>SYS-&lt;hash&gt;</td><td>3</td><td>name_he</td><td>מערכת מידע שהדוח בחן, עם הבעיה שנמצאה (EXAMINES.issue_he).</td><td>55</td></tr>
+<tr><td><b>GovernmentProgram</b></td><td>✚</td><td>תוכנית ממשלתית</td><td>PRG-&lt;hash&gt;</td><td>3</td><td>name_he, budget_nis</td><td>תוכנית או מסגרת ממשלתית: תקומה, מלון אורחים, מרחק בטוח, מענקים.</td><td>114</td></tr></table><h2>קשרים</h2><table><tr><th>קשר</th><th>מ-</th><th>אל</th><th>מאפיינים</th><th></th><th>משמעות</th><th>מופעים</th></tr>
+<tr><td><b>HAS_CHUNK</b></td><td>Source</td><td>Chunk</td><td>—</td><td>✚</td><td>הקטעים של המסמך</td><td>26,020</td></tr>
+<tr><td><b>NEXT</b></td><td>Chunk</td><td>Chunk</td><td>—</td><td>✚</td><td>הקטע הבא באותו מסמך</td><td>25,846</td></tr>
+<tr><td><b>MENTIONS</b></td><td>Chunk</td><td>Organization, Community, Region</td><td>count</td><td>✚</td><td>אזכור בטקסט (זיהוי לפי שמות חלופיים)</td><td>53,213</td></tr>
+<tr><td><b>EVIDENCED_IN</b></td><td>Finding, Recommendation, Claim, EarlyWarning</td><td>Chunk</td><td>match_score</td><td>✚</td><td>הקטע שבו מופיע הציטוט. בסיס ל&#x27;מוכנות מוכחת&#x27;</td><td>1,705</td></tr>
+<tr><td><b>DERIVED_FROM</b></td><td>Finding, Recommendation, Claim, EarlyWarning</td><td>Source</td><td>locator</td><td>●</td><td>המסמך והעמוד</td><td>1,705</td></tr>
+<tr><td><b>HAS_VERSION</b></td><td>AfterActionReview</td><td>Source</td><td>—</td><td>✚</td><td>גרסאות הדוח: מלא, תקציר, אנגלית</td><td>174</td></tr>
+<tr><td><b>PART_OF</b></td><td>AfterActionReview</td><td>AfterActionReview</td><td>—</td><td>✚</td><td>פרק שפורסם כקובץ נפרד</td><td>3</td></tr>
+<tr><td><b>REVIEWED_BY</b></td><td>Incident</td><td>AfterActionReview</td><td>—</td><td>●</td><td>הביקורות על האירוע</td><td>101</td></tr>
+<tr><td><b>PRODUCES</b></td><td>AfterActionReview</td><td>Finding, Recommendation, Claim, Lesson</td><td>—</td><td>◐</td><td>הורחב: גם המלצות וטענות</td><td>1,778</td></tr>
+<tr><td><b>DOCUMENTS</b></td><td>AfterActionReview</td><td>EarlyWarning, Assumption</td><td>—</td><td>✚</td><td>הדוח מתעד התרעה או הנחה</td><td>139</td></tr>
+<tr><td><b>AUDITED</b></td><td>AfterActionReview</td><td>Organization</td><td>—</td><td>✚</td><td>הגופים המבוקרים</td><td>524</td></tr>
+<tr><td><b>ISSUED_BY</b></td><td>Source, EarlyWarning</td><td>Organization</td><td>—</td><td>✚</td><td>מי פרסם</td><td>257</td></tr>
+<tr><td><b>IN_DOMAIN</b></td><td>AfterActionReview, Finding</td><td>Domain</td><td>—</td><td>✚</td><td>תחום המדיניות</td><td>1,999</td></tr>
+<tr><td><b>CONCERNS</b></td><td>Finding</td><td>Organization</td><td>—</td><td>✚</td><td>הגוף שהממצא עוסק בו או מבקר</td><td>2,182</td></tr>
+<tr><td><b>LOCATED_AT</b></td><td>Finding</td><td>Community, Region</td><td>—</td><td>✚</td><td>היכן</td><td>687</td></tr>
+<tr><td><b>AFFECTS_GROUP</b></td><td>Finding</td><td>PopulationGroup</td><td>—</td><td>✚</td><td>מי נפגע</td><td>1,020</td></tr>
+<tr><td><b>IN_PHASE</b></td><td>Finding</td><td>EvacuationPhase</td><td>—</td><td>◐</td><td>הורחב מ-CriticalTask גם לממצא</td><td>454</td></tr>
+<tr><td><b>INDICATES_GAP</b></td><td>Finding</td><td>Gap</td><td>—</td><td>✚</td><td>הממצא מצביע על פער</td><td>897</td></tr>
+<tr><td><b>QUANTIFIED_BY</b></td><td>Finding</td><td>KeyFigure</td><td>—</td><td>✚</td><td>הנתון המספרי</td><td>768</td></tr>
+<tr><td><b>ADDRESSES</b></td><td>Recommendation</td><td>Finding, Gap</td><td>—</td><td>●</td><td>הורחב: גם אל Finding</td><td>1,956</td></tr>
+<tr><td><b>DIRECTED_TO</b></td><td>Recommendation</td><td>Organization</td><td>—</td><td>✚</td><td>הגוף שההמלצה מופנית אליו</td><td>1,312</td></tr>
+<tr><td><b>ABOUT</b></td><td>Claim</td><td>Organization</td><td>—</td><td>◐</td><td>הורחב: טענה על גוף</td><td>194</td></tr>
+<tr><td><b>PRECEDED</b></td><td>EarlyWarning</td><td>Incident</td><td>—</td><td>✚</td><td>ההתרעה ניתנה לפני האירוע</td><td>83</td></tr>
+<tr><td><b>TESTED</b></td><td>Incident</td><td>Assumption</td><td>outcome</td><td>◐</td><td>האירוע כמבחן מציאות להנחה (במקום SimulationScenario)</td><td>56</td></tr>
+<tr><td><b>LEARNED_FROM</b></td><td>Lesson</td><td>Finding</td><td>—</td><td>✚</td><td>הממצאים שמהם נלמד הלקח</td><td>497</td></tr>
+<tr><td><b>CITES</b></td><td>AfterActionReview</td><td>LegalBasis</td><td>—</td><td>✚</td><td>הבסיס הנורמטיבי שהדוח מצטט</td><td>243</td></tr>
+<tr><td><b>EXAMINES</b></td><td>AfterActionReview</td><td>InformationSystem, GovernmentProgram</td><td>issue_he</td><td>✚</td><td>מה הדוח בחן</td><td>174</td></tr>
+<tr><td><b>OPERATED_BY</b></td><td>InformationSystem</td><td>Organization</td><td>—</td><td>●</td><td>המפעיל</td><td>53</td></tr>
+<tr><td><b>LED_BY</b></td><td>GovernmentProgram</td><td>Organization</td><td>—</td><td>◐</td><td>הגוף המוביל</td><td>114</td></tr>
+<tr><td><b>GOVERNS</b></td><td>Organization (רשות מקומית)</td><td>Community, Region</td><td>—</td><td>✚</td><td>הרשות והיישוב או האזור שבתחומה</td><td>44</td></tr></table><h2>מילוני ערכים</h2><h3>finding_type – ערכים חדשים</h3><p>כל 23 הערכים של MRFPS נשמרים. נוספו ערכים לתחומים שמעבר לפינוי:</p><table><tr><th>קוד</th><th>משמעות</th></tr>
+<tr><td>GAP_NO_PLAN</td><td>אין תוכנית או מדיניות כלל</td></tr>
+<tr><td>GAP_PLAN_OUTDATED</td><td>תוכנית לא עדכנית</td></tr>
+<tr><td>GAP_COORDINATION</td><td>כשל תיאום בין גופים</td></tr>
+<tr><td>GAP_INFORMATION_SHARING</td><td>מידע לא הועבר בין גופים</td></tr>
+<tr><td>GAP_WORKFORCE</td><td>כוח אדם והכשרה</td></tr>
+<tr><td>GAP_PHYSICAL_PROTECTION</td><td>מיגון ומרחבים מוגנים</td></tr>
+<tr><td>GAP_FUNDING_DELAY</td><td>כסף אושר באיחור או לא הועבר</td></tr>
+<tr><td>GAP_OVERSIGHT</td><td>אין בקרה ומעקב</td></tr>
+<tr><td>GAP_SERVICE_ACCESS</td><td>אנשים לא קיבלו שירות או זכות</td></tr>
+<tr><td>GAP_INEQUITY</td><td>אי-שוויון בין קבוצות או אזורים</td></tr>
+<tr><td>GAP_REGULATION</td><td>כללים ואמות מידה חסרים</td></tr>
+<tr><td>GAP_STRATEGY</td><td>אין תפיסה או אסטרטגיה לאומית</td></tr>
+<tr><td>GAP_SUPPLY_CHAIN</td><td>שרשרת אספקה</td></tr>
+<tr><td>OTHER</td><td>אחר</td></tr></table><h3>PopulationGroup.group_type – ערכים חדשים</h3><table><tr><th>קוד</th><th>תווית</th></tr>
+<tr><td>EVACUEES</td><td>מפונים</td></tr>
+<tr><td>VICTIMS_AND_BEREAVED</td><td>נפגעי איבה ומשפחות שכולות</td></tr>
+<tr><td>HOSTAGES_AND_FAMILIES</td><td>חטופים ומשפחותיהם</td></tr>
+<tr><td>WOUNDED</td><td>פצועים</td></tr>
+<tr><td>RESERVISTS</td><td>משרתי מילואים</td></tr>
+<tr><td>STUDENTS</td><td>סטודנטים</td></tr>
+<tr><td>SMALL_BUSINESSES</td><td>עסקים קטנים</td></tr>
+<tr><td>BEDOUIN</td><td>האוכלוסייה הבדואית</td></tr>
+<tr><td>RESIDENTS_SOUTH</td><td>תושבי הדרום</td></tr>
+<tr><td>RESIDENTS_NORTH</td><td>תושבי הצפון</td></tr></table><h3>Domain – תחומים</h3><table><tr><th>קוד</th><th>תחום</th></tr>
+<tr><td>SECURITY</td><td>ביטחון</td></tr>
+<tr><td>NATIONAL_STRATEGY</td><td>תפיסת ביטחון ואסטרטגיה</td></tr>
+<tr><td>EMERGENCY_MANAGEMENT</td><td>ניהול חירום</td></tr>
+<tr><td>EVACUATION</td><td>פינוי וקליטה</td></tr>
+<tr><td>LOCAL_GOVERNMENT</td><td>שלטון מקומי</td></tr>
+<tr><td>HEALTH</td><td>בריאות</td></tr>
+<tr><td>MENTAL_HEALTH</td><td>בריאות הנפש</td></tr>
+<tr><td>EDUCATION</td><td>חינוך</td></tr>
+<tr><td>HIGHER_EDUCATION</td><td>השכלה גבוהה</td></tr>
+<tr><td>WELFARE</td><td>רווחה</td></tr>
+<tr><td>ECONOMY_BUDGET</td><td>כלכלה ותקציב</td></tr>
+<tr><td>BUSINESS_EMPLOYMENT</td><td>עסקים ותעסוקה</td></tr>
+<tr><td>AGRICULTURE</td><td>חקלאות</td></tr>
+<tr><td>FOOD_SECURITY</td><td>ביטחון מזון</td></tr>
+<tr><td>ENERGY</td><td>אנרגיה</td></tr>
+<tr><td>INFRASTRUCTURE</td><td>תשתיות</td></tr>
+<tr><td>AVIATION</td><td>תעופה</td></tr>
+<tr><td>CYBER</td><td>סייבר</td></tr>
+<tr><td>CIVIL_PROTECTION</td><td>מיגון והתגוננות</td></tr>
+<tr><td>REHABILITATION</td><td>שיקום</td></tr>
+<tr><td>VICTIMS_COMPENSATION</td><td>נפגעים ופיצויים</td></tr>
+<tr><td>RESERVISTS</td><td>משרתי מילואים</td></tr>
+<tr><td>GOVERNANCE</td><td>ממשל ומבנה הממשלה</td></tr>
+<tr><td>CIVIL_SOCIETY</td><td>חברה אזרחית והתנדבות</td></tr>
+<tr><td>TOURISM</td><td>תיירות</td></tr>
+<tr><td>PRISONERS</td><td>אסירים ביטחוניים</td></tr>
+<tr><td>DEFENSE_INDUSTRY</td><td>תעשייה ביטחונית</td></tr>
+<tr><td>INFORMATION_SYSTEMS</td><td>מערכות מידע</td></tr></table><h3>AfterActionReview.review_type – ערכים חדשים</h3><table><tr><th>קוד</th><th>סוג</th></tr>
+<tr><td>STATE_COMPTROLLER</td><td>מבקר המדינה</td></tr>
+<tr><td>COMMISSION</td><td>ועדת חקירה או בדיקה</td></tr>
+<tr><td>RESEARCH</td><td>מחקר</td></tr>
+<tr><td>PARLIAMENT_RESEARCH</td><td>מרכז המחקר והמידע של הכנסת</td></tr>
+<tr><td>GOV_REPORT</td><td>דוח ממשלתי</td></tr>
+<tr><td>GOV_DECISION_DRAFT</td><td>הצעת החלטה</td></tr></table><h3>Source.version_kind</h3><table><tr><th>קוד</th><th>גרסה</th></tr>
+<tr><td>REPORT</td><td>דוח</td></tr>
+<tr><td>ABSTRACT</td><td>תקציר</td></tr>
+<tr><td>ABSTRACT_EN</td><td>תקציר באנגלית</td></tr>
+<tr><td>FULL_BOOK</td><td>דוח מלא (ספר)</td></tr>
+<tr><td>ABSTRACT_BOOK</td><td>ספר תקצירים</td></tr></table><h3>Organization – גופים קנוניים</h3><table><tr><th>קוד</th><th>גוף</th><th>org_type</th><th>שמות לזיהוי בטקסט</th></tr>
+<tr><td>ORG-GOV</td><td>הממשלה</td><td>GOVERNMENT</td><td>הממשלה · ממשלת ישראל</td></tr>
+<tr><td>ORG-CABINET</td><td>הקבינט המדיני-ביטחוני</td><td>GOVERNMENT</td><td>הקבינט המדיני-ביטחוני · הקבינט המדיני ביטחוני · הקבינט הביטחוני · קבינט המלחמה</td></tr>
+<tr><td>ORG-SECOCAB</td><td>הקבינט החברתי-כלכלי</td><td>GOVERNMENT</td><td>הקבינט החברתי-כלכלי · הקבינט החברתי כלכלי</td></tr>
+<tr><td>ORG-PMO</td><td>משרד ראש הממשלה</td><td>MINISTRY</td><td>משרד ראש הממשלה · רוה&quot;ם · ראש הממשלה</td></tr>
+<tr><td>ORG-NSC</td><td>המטה לביטחון לאומי</td><td>NATIONAL_AGENCY</td><td>המטה לביטחון לאומי · המל&quot;ל · מל&quot;ל</td></tr>
+<tr><td>ORG-MOF</td><td>משרד האוצר</td><td>MINISTRY</td><td>משרד האוצר · אגף התקציבים · החשב הכללי · אגף החשב הכללי</td></tr>
+<tr><td>ORG-TAX</td><td>רשות המסים</td><td>NATIONAL_AGENCY</td><td>רשות המסים · רשות המיסים · קרן הפיצויים</td></tr>
+<tr><td>ORG-MOD</td><td>משרד הביטחון</td><td>MINISTRY</td><td>משרד הביטחון · משהב&quot;ט</td></tr>
+<tr><td>ORG-IDF</td><td>צה&quot;ל</td><td>MILITARY</td><td>צה&quot;ל · צבא ההגנה לישראל · המטכ&quot;ל · אמ&quot;ן · פיקוד הדרום · פיקוד הצפון</td></tr>
+<tr><td>ORG-HFC</td><td>פיקוד העורף</td><td>MILITARY</td><td>פיקוד העורף · פקע&quot;ר · פיקוד העורף</td></tr>
+<tr><td>ORG-NEMA</td><td>רשות החירום הלאומית</td><td>NATIONAL_AGENCY</td><td>רשות החירום הלאומית · רח&quot;ל</td></tr>
+<tr><td>ORG-PASACH</td><td>מערך פס&quot;ח</td><td>NATIONAL_AGENCY</td><td>פס&quot;ח · ועדת פס&quot;ח · מערך פס&quot;ח</td></tr>
+<tr><td>ORG-MOIN</td><td>משרד הפנים</td><td>MINISTRY</td><td>משרד הפנים</td></tr>
+<tr><td>ORG-MOH</td><td>משרד הבריאות</td><td>MINISTRY</td><td>משרד הבריאות</td></tr>
+<tr><td>ORG-MDA</td><td>מגן דוד אדום</td><td>NATIONAL_AGENCY</td><td>מגן דוד אדום · מד&quot;א</td></tr>
+<tr><td>ORG-HMO</td><td>קופות החולים</td><td>CONTRACTOR</td><td>קופות החולים · קופת חולים · קופות חולים · כללית · מכבי שירותי בריאות</td></tr>
+<tr><td>ORG-MOE</td><td>משרד החינוך</td><td>MINISTRY</td><td>משרד החינוך</td></tr>
+<tr><td>ORG-CHE</td><td>המועצה להשכלה גבוהה</td><td>NATIONAL_AGENCY</td><td>המועצה להשכלה גבוהה · מל&quot;ג · ות&quot;ת · הוועדה לתכנון ולתקצוב</td></tr>
+<tr><td>ORG-MOW</td><td>משרד הרווחה והביטחון החברתי</td><td>MINISTRY</td><td>משרד הרווחה · משרד הרווחה והביטחון החברתי</td></tr>
+<tr><td>ORG-NII</td><td>המוסד לביטוח לאומי</td><td>NATIONAL_AGENCY</td><td>המוסד לביטוח לאומי · ביטוח לאומי · בט&quot;ל</td></tr>
+<tr><td>ORG-MOEC</td><td>משרד הכלכלה והתעשייה</td><td>MINISTRY</td><td>משרד הכלכלה · משרד הכלכלה והתעשייה</td></tr>
+<tr><td>ORG-SBA</td><td>הסוכנות לעסקים קטנים ובינוניים</td><td>NATIONAL_AGENCY</td><td>הסוכנות לעסקים קטנים · הסוכנות לעסקים קטנים ובינוניים</td></tr>
+<tr><td>ORG-MOAG</td><td>משרד החקלאות</td><td>MINISTRY</td><td>משרד החקלאות · משרד החקלאות וביטחון המזון</td></tr>
+<tr><td>ORG-MOEN</td><td>משרד האנרגיה והתשתיות</td><td>MINISTRY</td><td>משרד האנרגיה · משרד האנרגיה והתשתיות</td></tr>
+<tr><td>ORG-IEC</td><td>חברת החשמל</td><td>CONTRACTOR</td><td>חברת החשמל · חח&quot;י</td></tr>
+<tr><td>ORG-MOT</td><td>משרד התחבורה</td><td>MINISTRY</td><td>משרד התחבורה · משרד התחבורה והבטיחות בדרכים</td></tr>
+<tr><td>ORG-CAA</td><td>רשות התעופה האזרחית</td><td>NATIONAL_AGENCY</td><td>רשות התעופה האזרחית · רת&quot;א · רשות שדות התעופה · רש&quot;ת</td></tr>
+<tr><td>ORG-MOTOUR</td><td>משרד התיירות</td><td>MINISTRY</td><td>משרד התיירות</td></tr>
+<tr><td>ORG-MONEGEV</td><td>המשרד לפיתוח הפריפריה, הנגב והגליל</td><td>MINISTRY</td><td>המשרד לפיתוח הפריפריה · משרד הנגב והגליל · המשרד לפיתוח הנגב והגליל</td></tr>
+<tr><td>ORG-TKUMA</td><td>מנהלת תקומה</td><td>NATIONAL_AGENCY</td><td>מנהלת תקומה · מינהלת תקומה</td></tr>
+<tr><td>ORG-MOHOUSE</td><td>משרד הבינוי והשיכון</td><td>MINISTRY</td><td>משרד הבינוי והשיכון · משרד השיכון</td></tr>
+<tr><td>ORG-MOJ</td><td>משרד המשפטים</td><td>MINISTRY</td><td>משרד המשפטים</td></tr>
+<tr><td>ORG-POLICE</td><td>משטרת ישראל</td><td>NATIONAL_AGENCY</td><td>משטרת ישראל · המשטרה</td></tr>
+<tr><td>ORG-IPS</td><td>שירות בתי הסוהר</td><td>NATIONAL_AGENCY</td><td>שירות בתי הסוהר · שב&quot;ס</td></tr>
+<tr><td>ORG-FIRE</td><td>הרשות הארצית לכבאות והצלה</td><td>NATIONAL_AGENCY</td><td>כבאות והצלה · הרשות הארצית לכבאות והצלה</td></tr>
+<tr><td>ORG-INCD</td><td>מערך הסייבר הלאומי</td><td>NATIONAL_AGENCY</td><td>מערך הסייבר · מערך הסייבר הלאומי</td></tr>
+<tr><td>ORG-POPAUTH</td><td>רשות האוכלוסין וההגירה</td><td>NATIONAL_AGENCY</td><td>רשות האוכלוסין · רשות האוכלוסין וההגירה · רשות האוכלוסין, ההגירה ומעברי הגבול</td></tr>
+<tr><td>ORG-CBS</td><td>הלשכה המרכזית לסטטיסטיקה</td><td>NATIONAL_AGENCY</td><td>הלשכה המרכזית לסטטיסטיקה · הלמ&quot;ס</td></tr>
+<tr><td>ORG-BOI</td><td>בנק ישראל</td><td>NATIONAL_AGENCY</td><td>בנק ישראל</td></tr>
+<tr><td>ORG-KNESSET</td><td>הכנסת</td><td>GOVERNMENT</td><td>הכנסת · מרכז המחקר והמידע של הכנסת · ועדת החוץ והביטחון · ועדת הכספים</td></tr>
+<tr><td>ORG-SCO</td><td>משרד מבקר המדינה</td><td>NATIONAL_AGENCY</td><td>מבקר המדינה · משרד מבקר המדינה</td></tr>
+<tr><td>ORG-CSC</td><td>נציבות שירות המדינה</td><td>NATIONAL_AGENCY</td><td>נציבות שירות המדינה</td></tr>
+<tr><td>ORG-ULG</td><td>מרכז השלטון המקומי</td><td>NGO</td><td>מרכז השלטון המקומי · מרכז המועצות האזוריות</td></tr>
+<tr><td>ORG-JDC</td><td>מאיירס-ג&#x27;וינט-מכון ברוקדייל</td><td>NGO</td><td>ג&#x27;וינט · ברוקדייל · מאיירס-ג&#x27;וינט-ברוקדייל</td></tr>
+<tr><td>ORG-NGO</td><td>ארגוני חברה אזרחית ומתנדבים</td><td>NGO</td><td>ארגוני החברה האזרחית · החברה האזרחית · ארגוני מתנדבים</td></tr>
+<tr><td>ORG-RESILIENCE</td><td>מרכזי החוסן</td><td>NGO</td><td>מרכזי החוסן · מרכז החוסן · מרכזי חוסן</td></tr>
+<tr><td>ORG-CIVCOM</td><td>ועדת החקירה האזרחית</td><td>NGO</td><td>ועדת החקירה האזרחית</td></tr>
+<tr><td>ORG-COMMUNITY_TEAMS</td><td>צוותי חירום יישוביים וכיתות כוננות</td><td>COMMUNITY_TEAM</td><td>צח&quot;י · צוותי החירום היישוביים · כיתות הכוננות · כיתת הכוננות · כיתות כוננות · רבש&quot;צ · רבש&quot;צים</td></tr></table><h2>תמונת הממצאים</h2>
+<p>חומרה: HIGH: 472 · MEDIUM: 353 · CRITICAL: 104 · LOW: 32.</p><table><tr><th>סוג ממצא</th><th>ממצאים</th></tr>
+<tr><td>GAP_COORDINATION</td><td>71</td></tr>
+<tr><td>GAP_OVERSIGHT</td><td>61</td></tr>
+<tr><td>GAP_INFORMATION_SHARING</td><td>59</td></tr>
+<tr><td>GAP_REGULATION</td><td>55</td></tr>
+<tr><td>GAP_NO_PLAN</td><td>48</td></tr>
+<tr><td>OTHER</td><td>48</td></tr>
+<tr><td>GAP_SERVICE_ACCESS</td><td>46</td></tr>
+<tr><td>MISSING_SINGLE_OWNER</td><td>45</td></tr>
+<tr><td>GAP_WORKFORCE</td><td>42</td></tr>
+<tr><td>GAP_PHYSICAL_PROTECTION</td><td>37</td></tr>
+<tr><td>MISSING_CAPABILITY_OR_REQUIREMENT</td><td>36</td></tr>
+<tr><td>GAP_FUNDING_DELAY</td><td>36</td></tr>
+<tr><td>GAP_DECISION_LATENCY</td><td>36</td></tr>
+<tr><td>GAP_STRATEGY</td><td>35</td></tr>
+<tr><td>GAP_SERVICE_CONTINUITY</td><td>25</td></tr></table><h3>הגופים שהממצאים עוסקים בהם הכי הרבה</h3><table><tr><th>גוף</th><th>ממצאים</th></tr>
+<tr><td>משרד האוצר</td><td>163</td></tr>
+<tr><td>משרד הבריאות</td><td>132</td></tr>
+<tr><td>משרד הביטחון</td><td>126</td></tr>
+<tr><td>צה&quot;ל</td><td>124</td></tr>
+<tr><td>הממשלה</td><td>110</td></tr>
+<tr><td>משרד הפנים</td><td>109</td></tr>
+<tr><td>משרד ראש הממשלה</td><td>103</td></tr>
+<tr><td>רשות החירום הלאומית</td><td>100</td></tr>
+<tr><td>משרד החינוך</td><td>75</td></tr>
+<tr><td>פיקוד העורף</td><td>68</td></tr>
+<tr><td>מנהלת תקומה</td><td>48</td></tr>
+<tr><td>משרד החקלאות</td><td>33</td></tr>
+<tr><td>משטרת ישראל</td><td>32</td></tr>
+<tr><td>המוסד לביטוח לאומי</td><td>31</td></tr>
+<tr><td>משרד הרווחה והביטחון החברתי</td><td>31</td></tr></table><h2>תהליך הבנייה</h2>
+<ol>
+<li><b>קטעים ווקטורים</b> (build/build_index.py): פיצול כל עמוד לחלונות של 140 מילים, סינון עמודים בלי טקסט קריא, וקטורים של multilingual-e5-small ואינדקס BM25. זה גם הבסיס לאתר החיפוש.</li>
+<li><b>חילוץ</b> (graph/EXTRACTION_GUIDE.md): מודל שפה קורא את התקציר העברי של כל דוח (או את המסמך עצמו) ומחלץ JSON לפי סכמה קבועה ומילוני הערכים שלמעלה, עם עמוד וציטוט קצר לכל פריט.</li>
+<li><b>בניית הגרף</b> (graph/build_graph.py): המרת החילוץ לצמתים ולקשרים, נרמול גופים לקודים, עיגון כל פריט לקטע לפי עמוד וציטוט, וזיהוי אזכורים של גופים ויישובים בכל הקטעים.</li>
+<li><b>טעינה ל-Neo4j</b> (graph/load_neo4j.py): סכמה (graph/cypher/00_schema.cypher, כולל אינדקס וקטורי ואינדקס טקסט מלא), צמתים, קטעים עם וקטורים וקשרים. graph/cypher/10_knowledge_graph.cypher הוא אותו גרף בלי הקטעים, כ-Cypher רגיל.</li>
+<li><b>שאילתות</b> (graph/graphrag_query.py, graph/cypher/20_example_queries.cypher): שליפה היברידית של קטעים, הרחבה בגרף לממצאים, להמלצות ולגופים, ותשובה מנומקת עם מקורות.</li>
+</ol>
+<h2>מגבלות ובקרת איכות</h2>
+<ul>
+<li><b>OCR:</b> שערים, טבלאות וגרפים בעברית שובשו. מספרים עלולים להיות שגויים, ויש לבדוק אותם מול ה-PDF (הקישור נמצא ב-Source.locator).</li>
+<li><b>חילוץ אוטומטי:</b> הממצאים נוסחו מחדש בקצרה בידי מודל שפה. הם טיוטה לבדיקה, לא ציטוט. השדה quote מאפשר לאתר את המקור.</li>
+<li><b>יישוב או אזור:</b> הסיווג בין Community ל-Region נעשה לפי מילות מפתח בשם, ויש לבדוק אותו.</li>
+<li><b>גופים:</b> גופים מחוץ לרשימה הקנונית נשמרו כ-ORG-X, ורשויות מקומיות כ-ORG-LA. איחוד כפילויות ביניהם הוא שלב בדיקה הבא.</li>
+<li><b>אזכורים:</b> זוהו לפי שמות חלופיים. "הממשלה" ו"מבקר המדינה" לא נספרו, כי הם מופיעים כמעט בכל עמוד.</li>
+<li><b>הצעד הבא לפי MRFPS:</b> בדיקת אדם של הממצאים (מ-AI_ANALYZED ל-APPROVED), קישור ממצאים חוזרים בין דוחות (REPEATS), וחיבור ל-Mission, CriticalTask ו-ReadinessRequirement של גרף הפיילוט.</li>
+</ul></body></html>

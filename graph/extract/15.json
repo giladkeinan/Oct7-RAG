@@ -1,0 +1,372 @@
+{
+  "unit": "2025-Swords-of-Iron-100",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": "2025",
+    "audit_period": "11.2023–06.2024",
+    "summary_he": "הביקורת בדקה את הטיפול בבריאות הנפש בעקבות 7 באוקטובר והמלחמה: התוכנית הלאומית, ההיערכות לחירום ולפינוי, הטיפול במפונים, בניצולי המסיבות ובמתנדבי זק\"א, רישיונות נשק והתוספת התקציבית. נמצא שרק שיעור קטן מהמפונים וממי שדיווחו על תסמינים קיבלו טיפול, זמני ההמתנה נותרו ארוכים, ומשרד הבריאות לא היה ערוך לפינוי.",
+    "domains": ["MENTAL_HEALTH", "HEALTH", "EMERGENCY_MANAGEMENT", "EVACUATION"],
+    "audited_orgs": ["ORG-MOH", "ORG-HMO", "ORG-NII", "ORG-MOF", "NEW:המשרד לביטחון לאומי"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "לפי סקר מבקר המדינה (אפריל 2024) כ-38% מהאוכלוסייה הבוגרת דיווחו על תסמיני פוסט-טראומה, דיכאון או חרדה ברמה בינונית או חמורה (כ-3 מיליון איש), ובהם כ-580,000 ברמה חמורה.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "HIGH",
+      "layer": 5,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOH"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["MENTAL_HEALTH", "HEALTH"],
+      "figures": [
+        {"value": 38, "unit": "PERCENT", "measure_he": "מהמשתתפים עם תסמין אחד לפחות ברמה בינונית או חמורה", "as_of": "2024-04"},
+        {"value": 580000, "unit": "PERSONS", "measure_he": "אומדן בוגרים עם תסמינים ברמה חמורה", "as_of": "2024-04"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "38% מהמשתתפים דיווחו על תסמין אחד לפחות ברמה בינונית או חמורה."
+    },
+    {
+      "key": "F2",
+      "statement_he": "90% מהמדווחים בסקר לא פנו לטיפול; הסיבות העיקריות הן אורך התור (38%), אי-ידיעה על האפשרות לטיפול (23%) וחוסר אמון (19%).",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOH", "ORG-HMO"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["MENTAL_HEALTH"],
+      "figures": [
+        {"value": 90, "unit": "PERCENT", "measure_he": "מהמשתתפים בסקר שלא פנו לטיפול", "as_of": "2024-04"},
+        {"value": 38, "unit": "PERCENT", "measure_he": "ציינו אורך התור כסיבה לאי-פנייה", "as_of": "2024-04"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "הסיבה השכיחה ביותר לאי-פנייה לטיפול היא אורך התור"
+    },
+    {
+      "key": "F3",
+      "statement_he": "בחצי השנה שאחרי 7 באוקטובר קופות החולים ומרכזי החוסן טיפלו רק בכ-0.6% מאוכלוסיית ישראל, לעומת שיעור גבוה בהרבה של מדווחים על תסמינים.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-HMO", "ORG-RESILIENCE", "ORG-MOH"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["MENTAL_HEALTH"],
+      "figures": [{"value": 0.6, "unit": "PERCENT", "measure_he": "מאוכלוסיית ישראל שקיבלה טיפול נפשי בקופות ובמרכזי חוסן בחצי השנה (OCR לא ודאי)", "as_of": "2024-03"}],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "בחצי השנה שלאחר אירועי שבעה באוקטובר נתנו קופות החולים ומרכזי החוסן טיפול לפחות"
+    },
+    {
+      "key": "F4",
+      "statement_he": "זמן ההמתנה הממוצע לטיפול נפשי בקופות (כולל אבחון ותחילת טיפול) עמד במרץ-אפריל 2024 על כשישה וחצי חודשים ולא התקצר, אף שהדוח משנת 2020 העלה מחסור במטפלים וזמן המתנה של כחמישה חודשים.",
+      "finding_type": "GAP_REPEAT_FINDING",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOH", "ORG-HMO"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["MENTAL_HEALTH", "HEALTH"],
+      "figures": [{"value": 6.5, "unit": "MONTHS", "measure_he": "זמן המתנה ממוצע לטיפול נפשי בקופות (OCR לא ודאי: 8.3)", "as_of": "2024-04"}],
+      "repeat_of": "דוח מבקר המדינה 2020 - היבטים ברפורמה להעברת האחריות הביטוחית בבריאות הנפש",
+      "page": 8,
+      "quote": "משך ההמתנה הממוצע בחודשים מרץ ואפריל 2024 לקבלת טיפולים בקופות, הכולל אבחון ותחילת"
+    },
+    {
+      "key": "F5",
+      "statement_he": "משרד הבריאות לא נערך מראש לשירותי בריאות הנפש לאוכלוסייה מפונה: תרחיש הייחוס הענפי לא עודכן 23 שנה, חוזר המנכ\"ל לא עודכן ולא גובשה תוכנית עבודה, אף שתרחיש רח\"ל כולל פינוי של כ-300,000 איש.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "CRITICAL",
+      "layer": 2,
+      "gap_type": "STALE",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOH", "ORG-NEMA"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["MENTAL_HEALTH", "EVACUATION", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 300000, "unit": "PERSONS", "measure_he": "מפונים ומתפנים עצמאית לפי תרחיש הייחוס של רח\"ל", "as_of": null},
+        {"value": 23, "unit": "YEARS", "measure_he": "שנים ללא עדכון תרחיש הייחוס הענפי (OCR לא ודאי)", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "משרד הבריאות לא נערך מראש למתן שירותי בריאות הנפש לאוכלוסיות מפונות ומתפנות עצמאית"
+    },
+    {
+      "key": "F6",
+      "statement_he": "בשבוע הראשון לפינוי הטיפול הנפשי במפונים בבתי המלון ניתן בידי מתנדבים; למשרד לא היה מידע על זהותם והכשרתם, הוא לא ניהל מאגרי מתנדבים ולא תיעוד הטיפולים.",
+      "finding_type": "MISSING_CAPABILITY_OR_REQUIREMENT",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "MISSING",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOH", "ORG-HMO", "ORG-RESILIENCE"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["MENTAL_HEALTH", "EVACUATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "בפועל נתנו אותם מתנדבים. משרד הבריאות לא ניהל מאגרי מתנדבים"
+    },
+    {
+      "key": "F7",
+      "statement_he": "בין 16.10.23 ל-10.11.23 הוטלה האחריות על בתי החולים הפסיכיאטריים; למטפלים לא הייתה גישה לתיקים הרפואיים בקופות ולא נערך תיעוד לרוב המטופלים, ובכך נפגע הרצף הטיפולי; המשרד לא בקר על רישום הטיפולים.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "HIGH",
+      "layer": 4,
+      "gap_type": "MISSING",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOH", "ORG-HMO"],
+      "places": ["ים המלח", "ירושלים", "אילת"],
+      "population_groups": ["EVACUEES"],
+      "domains": ["MENTAL_HEALTH", "INFORMATION_SYSTEMS"],
+      "figures": [{"value": 330, "unit": "PERSONS", "measure_he": "מטופלים מתועדים מתוך כ-20,000 מפונים בים המלח וירושלים (OCR לא ודאי)", "as_of": "2023-11"}],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "למטפלים שטיפלו במפונים בבתי המלון מטעם בתי החולים הפסיכיאטריים לא הייתה גישה לתיקים"
+    },
+    {
+      "key": "F8",
+      "statement_he": "רק כ-11% מהמפונים (כ-23,000 מתוך כ-210,000) ו-8% מהמפונים מיישובי הדרום קיבלו טיפול נפשי מקופות ומרכזי חוסן בחצי השנה הראשונה; רק כ-440 מתוך כ-10,500 ילדי שדרות המפונים (כ-4%) טופלו, אף ש-39% מההורים דיווחו על חרדה גבוהה.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "CRITICAL",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOH", "ORG-HMO", "ORG-RESILIENCE"],
+      "places": ["שדרות", "עוטף עזה"],
+      "population_groups": ["EVACUEES", "CHILDREN", "RESIDENTS_SOUTH"],
+      "domains": ["MENTAL_HEALTH", "EVACUATION"],
+      "figures": [
+        {"value": 23000, "unit": "PERSONS", "measure_he": "מפונים שקיבלו טיפול נפשי (מתוך כ-210,000)", "as_of": "2024-03"},
+        {"value": 440, "unit": "PERSONS", "measure_he": "ילדי שדרות מפונים שקיבלו טיפול (מתוך כ-10,500)", "as_of": "2024-03"}
+      ],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "רק כ-11% מכלל המפונים, מיישובי הדרום והצפון"
+    },
+    {
+      "key": "F9",
+      "statement_he": "לפחות חמישית מניצולי המסיבות לא נוצר עמם קשר יזום והמצב שלהם אינו ידוע; יותר ממחצית (57%, כ-1,900) לא קיבלו טיפול, רק 24% השלימו טיפול, ו-98% לא מיצו את 36 המפגשים המוקצים.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-MOH", "ORG-HMO", "ORG-NII", "ORG-RESILIENCE"],
+      "places": ["עוטף עזה"],
+      "population_groups": ["VICTIMS_AND_BEREAVED", "YOUTH_AT_RISK"],
+      "domains": ["MENTAL_HEALTH", "VICTIMS_COMPENSATION"],
+      "figures": [
+        {"value": 57, "unit": "PERCENT", "measure_he": "מניצולי המסיבות שלא קיבלו טיפול נפשי בחצי השנה (OCR לא ודאי: 48%)", "as_of": "2024-03"},
+        {"value": 98, "unit": "PERCENT", "measure_he": "מניצולי המסיבות שלא מיצו את מספר הפגישות המרבי", "as_of": "2024-03"}
+      ],
+      "repeat_of": null,
+      "page": 11,
+      "quote": "משרד הבריאות וקופות החולים לא פנו באופן יזום לחמישית מהניצולים לפחות"
+    },
+    {
+      "key": "F10",
+      "statement_he": "רק כ-11% ממתנדבי זק\"א תל אביב ו-13% ממתנדבי זק\"א ישראל קיבלו טיפול נפשי, ומשרד הבריאות לא הסדיר את הטיפול הנפשי במתנדבים.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOH", "ORG-NII"],
+      "places": [],
+      "population_groups": ["VICTIMS_AND_BEREAVED"],
+      "domains": ["MENTAL_HEALTH"],
+      "figures": [{"value": 13, "unit": "PERCENT", "measure_he": "ממתנדבי זק\"א ישראל שקיבלו טיפול נפשי", "as_of": "2024"}],
+      "repeat_of": null,
+      "page": 11,
+      "quote": "משרד הבריאות גם לא הסדיר את הטיפול הנפשי בכלל המתנדבים ובהם מתנדבי זק\"א."
+    },
+    {
+      "key": "F11",
+      "statement_he": "מספר בקשות הרישיון לנשק זינק אחרי 7 באוקטובר (פי שמונה), ושיעור הצהרות הבריאות שהועברו לבחינת הכשירות הנפשית ירד לכ-3%; ההצהרה המעודכנת לא הופעלה יותר משנה, ולא חוזקה הבקרה.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["NEW:המשרד לביטחון לאומי", "ORG-MOH"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["MENTAL_HEALTH", "CIVIL_PROTECTION"],
+      "figures": [
+        {"value": 3, "unit": "PERCENT", "measure_he": "שיעור הצהרות הבריאות שהועברו לבחינה בשנים 2023–2024 (OCR לא ודאי)", "as_of": "2024"}
+      ],
+      "repeat_of": "דוח הוועדה לבדיקת הליך קבלת רישיון לכלי ירייה (2019)",
+      "page": 12,
+      "quote": "עדיין לא החל המשרד לביטחון לאומי להשתמש בהצהרה המעודכנת."
+    },
+    {
+      "key": "F12",
+      "statement_he": "בסיכום התקציבי של כ-1.3 מיליארד ש\"ח (OCR לא ודאי) לבריאות הנפש לא נקבעה חובת דיווח על זמני המתנה או יעדים, משרד הבריאות אינו מודד זמני המתנה, לא היו בידיו נתוני ביצוע התקציב, והסכם שכר לפסיכולוגים לא נחתם.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOH", "ORG-MOF", "ORG-HMO"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["MENTAL_HEALTH", "ECONOMY_BUDGET"],
+      "figures": [{"value": 1300000000, "unit": "NIS", "measure_he": "תוספת תקציבית לבריאות הנפש לשנים 2024–2025 (OCR לא ודאי)", "as_of": "2024-01"}],
+      "repeat_of": null,
+      "page": 12,
+      "quote": "לא כללו במבחנים חובת דיווח של הקופות על זמני ההמתנה בתחום בריאות הנפש"
+    },
+    {
+      "key": "F13",
+      "statement_he": "הרשות העליונה לאשפוז ובריאות לשעת חירום לא וידאה שמערכת הבריאות ערוכה בהתאם לתרחיש רח\"ל ולא דנה בהיערכות לשירותי בריאות הנפש בחירום.",
+      "finding_type": "GAP_PLAN_OUTDATED",
+      "severity": "HIGH",
+      "layer": 1,
+      "gap_type": "STALE",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOH"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EMERGENCY_MANAGEMENT", "MENTAL_HEALTH"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 18,
+      "quote": "לא וידאה שמערכת הבריאות פועלת על פי תרחיש ייחוס מעודכן"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "להתאים את התוכנית הלאומית לבריאות הנפש לעלייה בצרכים: היקפים נרחבים בפרקי זמן ראויים, יעדים מדידים וסדרי עדיפויות לאוכלוסיות בסיכון, גורם מתכלל, תקצוב, בקרה ואישור הממשלה, ושקילת הקמת מינהלת שיקום נפשי.",
+      "directed_to": ["ORG-MOH", "ORG-MOF", "ORG-MOE", "ORG-MOW", "ORG-GOV"],
+      "addresses": ["F1", "F3", "F4"],
+      "intervention_type": ["PREVENT", "RECOVER"],
+      "urgency": "HIGH",
+      "page": 14,
+      "quote": "מומלץ שהתוכנית תובא לאישור הממשלה כתוכנית לאומית"
+    },
+    {
+      "key": "R2",
+      "action_he": "לאתר באמצעות הקופות ומרכזי החוסן את מי שעדיין זקוקים לטיפול, בקדימות לילדים, לנוכחים באירועים ולמפונים מאשכולות נמוכים, ולהקים מוקד פנייה יזומה בחירום.",
+      "directed_to": ["ORG-MOH", "ORG-HMO", "ORG-RESILIENCE"],
+      "addresses": ["F2", "F8", "F9", "F10"],
+      "intervention_type": ["DETECT", "MITIGATE"],
+      "urgency": "HIGH",
+      "page": 14,
+      "quote": "לאתר את מי שעדיין זקוקים לטיפול, תוך קביעת סדרי עדיפויות ומתן קדימות לילדים"
+    },
+    {
+      "key": "R3",
+      "action_he": "הרשות העליונה לאשפוז ומנכ\"ל משרד הבריאות יגבשו מדיניות לשירותי בריאות הנפש בחירום, יעדכנו תרחיש ייחוס ענפי הכולל פינוי אוכלוסייה, ויכינו תוכנית עבודה כולל ניהול מאגרי מתנדבים.",
+      "directed_to": ["ORG-MOH"],
+      "addresses": ["F5", "F6", "F13"],
+      "intervention_type": ["PREVENT", "BACKUP"],
+      "urgency": "HIGH",
+      "page": 13,
+      "quote": "לגבש מדיניות למתן שירותי בריאות הנפש בעיתות חירום, ובפרט לאוכלוסייה מפונה"
+    },
+    {
+      "key": "R4",
+      "action_he": "להפיק לקחים סדורים מניהול שירותי בריאות הנפש למפונים בבתי המלון, לקבוע בנוהל את הגורמים האחראים בחירום ובפינוי, ולחייב את כל המטפלים לתעד את הטיפול לפי חוק זכויות החולה.",
+      "directed_to": ["ORG-MOH", "ORG-HMO"],
+      "addresses": ["F7"],
+      "intervention_type": ["RECOVER", "DETECT"],
+      "urgency": "MEDIUM",
+      "page": 14,
+      "quote": "יערוך תהליך הפקת לקחים סדור בעקבות אופן ניהול שירותי בריאות הנפש למפונים בבתי המלון"
+    },
+    {
+      "key": "R5",
+      "action_he": "לערוך סקרים עיתיים בקרב האוכלוסייה ובקרב אוכלוסיות מיוחדות (משפחות חטופים, מפונים, משפחות משרתי מילואים) לבסיס נתונים לתכנון השירותים.",
+      "directed_to": ["ORG-MOH", "ORG-HMO"],
+      "addresses": ["F1"],
+      "intervention_type": ["DETECT"],
+      "urgency": "MEDIUM",
+      "page": 13,
+      "quote": "ינחה את קופות החולים לערוך סקרים בקרב האוכלוסייה"
+    },
+    {
+      "key": "R6",
+      "action_he": "לקדם את השימוש בהצהרת הבריאות המעודכנת בהליך רישיון נשק, לבדוק את הירידה בשיעור הדיווחים ולחזק את הפיקוח על הכשירות הנפשית של מחזיקי נשק.",
+      "directed_to": ["NEW:המשרד לביטחון לאומי", "ORG-MOH"],
+      "addresses": ["F11"],
+      "intervention_type": ["PREVENT", "DETECT"],
+      "urgency": "HIGH",
+      "page": 15,
+      "quote": "לפעול לקידום השימוש בהצהרת הבריאות המעודכנת בהליך קבלת הרישיון"
+    },
+    {
+      "key": "R7",
+      "action_he": "לגבש בהקדם הסכם שכר לפסיכולוגים בשירות הציבורי, ולהתאים את התוכנית הלאומית לסיכום התקציבי, כולל בקרה על ניצול התקציב ומדידת השפעתו על זמני ההמתנה.",
+      "directed_to": ["ORG-MOF", "ORG-MOH"],
+      "addresses": ["F12"],
+      "intervention_type": ["PREVENT", "DETECT"],
+      "urgency": "HIGH",
+      "page": 15,
+      "quote": "יפעלו בהקדם לגיבוש ההסכם על שכר הפסיכולוגים בשירות הציבורי"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "המבקר מציין לחיוב את התגייסותם המהירה של בתי החולים הפסיכיאטריים וצוותיהם ואת פריסתם בבתי המלון שבהם שהו המפונים.",
+      "orgs": ["ORG-MOH"],
+      "page": 13,
+      "quote": "את התגייסותם המהירה של בתי החולים הפסיכיאטריים וצוותיהם"
+    }
+  ],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "דוח מבקר המדינה 2020 הצביע על מחסור גדול באנשי מקצוע בבריאות הנפש, זמן המתנה של כחמישה חודשים ועל כך שמשרד הבריאות אינו מודד זמני המתנה.",
+      "year": 2020,
+      "by": "ORG-SCO",
+      "acted_upon": "NO",
+      "page": 8,
+      "quote": "משרד הבריאות אינו מבצע מדידה של זמני ההמתנה לטיפולים בתחום בריאות הנפש"
+    },
+    {
+      "key": "W2",
+      "statement_he": "במכתב מבקר המדינה לראש הממשלה מ-13.11.23 צוין שמערך בריאות הנפש כשל בטיפול במפונים והתבסס כמעט לגמרי על מתנדבים וללא תורה סדורה.",
+      "year": 2023,
+      "by": "ORG-SCO",
+      "acted_upon": "PARTIAL",
+      "page": 3,
+      "quote": "המערך הציבורי-ממשלתי בתחום בריאות הנפש כשל בטיפול במפונים"
+    }
+  ],
+  "assumptions": [
+    {"key": "A1", "statement_he": "תרחיש הייחוס של רח\"ל כולל פינוי או התפנות עצמאית של כ-300,000 איש כמצב אפשרי בחירום.", "status": "CONFIRMED", "criticality": "HIGH", "page": 9}
+  ],
+  "legal_bases": [
+    {"ref_he": "חוק ביטוח בריאות ממלכתי, התשנ\"ד-1994", "basis_type": "PRIMARY_LAW", "year": 1994, "page": 3},
+    {"ref_he": "חוק זכויות החולה, התשנ\"ו-1996", "basis_type": "PRIMARY_LAW", "year": 1996, "page": 10},
+    {"ref_he": "החלטת ממשלה 2015 על העברת האחריות הביטוחית בבריאות הנפש לקופות", "basis_type": "GOV_DECISION", "year": 2015, "page": 3},
+    {"ref_he": "נוהל טיפול בנפגעי חרדה (ביטוח לאומי ומשרד הבריאות)", "basis_type": "PROCEDURE", "year": 2015, "page": 11}
+  ],
+  "systems": [
+    {"name_he": "מערכות המידע של קופות החולים (תיקים רפואיים)", "operated_by": "ORG-HMO", "issue_he": "לא היו נגישות למטפלים מבתי החולים הפסיכיאטריים במלונות", "page": 10}
+  ],
+  "programs": [
+    {"name_he": "התוכנית הלאומית למערך בריאות הנפש", "owner": "ORG-MOH", "budget_nis": 1300000000, "page": 14},
+    {"name_he": "מרכזי חוסן אזוריים ומרכז החוסן הארצי", "owner": "ORG-MOH", "budget_nis": null, "page": 3}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "פינוי אוכלוסייה מחייב היערכות מראש של שירותי בריאות הנפש: תרחיש מעודכן, מאגר מטפלים ומתנדבים, תיעוד ורצף טיפולי בין מסגרות.", "from": ["F5", "F6", "F7"]},
+    {"key": "L2", "statement_he": "תקציב נוסף ללא מדידת זמני המתנה ויעדי תפוקה אינו מאפשר להעריך אם הוא משפר את הנגישות לטיפול.", "from": ["F4", "F12"]}
+  ]
+}

@@ -1,0 +1,272 @@
+{
+  "unit": "2025.6-North",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": "2025-06",
+    "audit_period": "05.2024–11.2024",
+    "summary_he": "הדוח בדק את טיפול הממשלה ביישובי הצפון במישור האזרחי-כלכלי במלחמה: עיכוב בגיבוש תוכנית כוללת, יישום חלקי של שתי החלטות הממשלה, מטה יישום שלא תפקד, וחוסר ודאות של התושבים המפונים והמתפנים. נמצא שההחלטה הראשונה התקבלה כשבעה וחצי חודשים אחרי פרוץ המלחמה, שרכיבים מרכזיים בה לא בוצעו ושגם התוכנית הרב-שנתית שנקבעה בהחלטה השנייה לא הוגשה.",
+    "domains": ["EVACUATION", "REHABILITATION", "ECONOMY_BUDGET", "GOVERNANCE", "LOCAL_GOVERNMENT"],
+    "audited_orgs": ["ORG-PMO", "ORG-MOF", "ORG-MOIN", "LA:מועצה אזורית מטה אשר", "LA:מועצה אזורית גליל עליון"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "רק כשבעה חודשים וחצי אחרי פרוץ המלחמה (17.5.24) קיבלה הממשלה החלטה ראשונה על תוכנית כוללת לצפון, אף שהצורך בה התברר בנובמבר 2023; הצעת משרד הפנים מפברואר 2024 לא אומצה והוחלפה בהצעה אחרת.",
+      "finding_type": "GAP_DECISION_LATENCY",
+      "severity": "CRITICAL",
+      "layer": 9,
+      "gap_type": "STALE",
+      "phase": "PHS-4",
+      "orgs": ["ORG-PMO", "ORG-MOF", "ORG-MOIN"],
+      "places": ["יישובי קו העימות בצפון"],
+      "population_groups": ["EVACUEES", "RESIDENTS_NORTH", "SELF_EVACUEES"],
+      "domains": ["EVACUATION", "REHABILITATION", "GOVERNANCE"],
+      "figures": [{"value": 7.5, "unit": "MONTHS", "measure_he": "זמן מפרוץ המלחמה עד החלטת הממשלה הראשונה על תוכנית לצפון", "as_of": "2024-05-17"}],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "רק כשבעה חודשים וחצי לאחר פרוצ המלחמה, ב-77.5.24, קיבלה הממשלה החלטה ראשונה"
+    },
+    {
+      "key": "F2",
+      "statement_he": "שתי הצעות ההחלטה (משרד הפנים ומשרד רה״ם) לא כללו מענה אזרחי להתרחבות המלחמה ליישובים שמעבר ל-9 ק״מ מהגבול (OCR לא ודאי), ומשרד רה״ם טען שלא היו בידו נתונים על התרעות, ירי ופגיעה.",
+      "finding_type": "GAP_SCENARIO_NOT_COVERED",
+      "severity": "HIGH",
+      "layer": 1,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-4",
+      "orgs": ["ORG-PMO", "ORG-MOIN"],
+      "places": ["יישובי קו העימות בצפון"],
+      "population_groups": ["RESIDENTS_NORTH", "STAYERS"],
+      "domains": ["EVACUATION", "GOVERNANCE", "INFORMATION_SYSTEMS"],
+      "figures": [{"value": 20, "unit": "KM", "measure_he": "מרחק מרבי מהגבול של יישובים נוספים שהיו נתונים תחת אש (OCR לא ודאי)", "as_of": "2024-05"}],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "לא כללו מענה בתחום האזרחי לאפשרות של התרחבות המערכה בזירה הצפונית"
+    },
+    {
+      "key": "F3",
+      "statement_he": "הממשלה הקצתה במאי 2024 תקציב לתוכנית ולמתווה רב-שנתי בלי לקבוע את משך התוכנית, ובאוגוסט 2024 הפחיתה את הסכום לטווח המיידי ב-14% (ל-804 מיליון ש״ח); רק כ-608 מיליון ש״ח הוקצו בפועל עד יולי 2024, ו-77% מהם בתקציב תוספתי.",
+      "finding_type": "GAP_BUDGET_SOURCE_MISSING",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOF", "ORG-GOV"],
+      "places": ["יישובי קו העימות בצפון"],
+      "population_groups": ["RESIDENTS_NORTH", "EVACUEES"],
+      "domains": ["ECONOMY_BUDGET", "REHABILITATION"],
+      "figures": [
+        {"value": 608, "unit": "NIS", "measure_he": "מיליוני ש״ח שהוקצו בפועל לטווח המיידי עד יולי 2024", "as_of": "2024-07"},
+        {"value": 804, "unit": "NIS", "measure_he": "מיליוני ש״ח - התקציב לטווח המיידי לאחר ההפחתה באוגוסט 2024", "as_of": "2024-08"},
+        {"value": 14, "unit": "PERCENT", "measure_he": "שיעור ההפחתה בתקציב הטווח המיידי", "as_of": "2024-08"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "החליטה הממשלה להפחית את הסכום שהוקצה למימוש ההחלטה בטווח המיידי ל-804 מיליון ש\"ח"
+    },
+    {
+      "key": "F4",
+      "statement_he": "מינוי ראש מטה היישום נמשך כחודשיים אחרי החלטת הממשלה (אושר ב-21.7.24), הוא סיים תפקידו ב-15.12.24 אחרי צמצום סמכויותיו והעברת האחריות לשר באוצר, ועד ינואר 2025 לא מונה מחליף; המטה לא הצליח להוביל את התוכנית.",
+      "finding_type": "MISSING_SINGLE_OWNER",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "SPOF",
+      "phase": "PHS-4",
+      "orgs": ["ORG-PMO", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["RESIDENTS_NORTH", "EVACUEES"],
+      "domains": ["GOVERNANCE", "REHABILITATION"],
+      "figures": [{"value": 5, "unit": "MONTHS", "measure_he": "משך כהונת ראש מטה היישום (כחמישה חודשים, יולי עד דצמבר 2024)", "as_of": "2024-12-15"}],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "איוש תפקיד ראש מטה היישום במשרד רה\"ם נמשך כחודשיים"
+    },
+    {
+      "key": "F5",
+      "statement_he": "עד סוף ספטמבר 2024 לא יושמו רכיבים מהותיים בהחלטה הראשונה: ועדת השרים בראשות ראש הממשלה וצוות המנכ״לים לא התכנסו, איוש מטה היישום לא הושלם, ופעולות שנקבע להן זמן לא בוצעו.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-4",
+      "orgs": ["ORG-PMO", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["RESIDENTS_NORTH", "EVACUEES"],
+      "domains": ["GOVERNANCE", "REHABILITATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "ועדת השרים לעניין שיקום ופיתוח הצפון בראשות ראש הממשלה, אשר הוקמה במסגרת התוכנית, לא התכנסה"
+    },
+    {
+      "key": "F6",
+      "statement_he": "תוכנית לפתרונות דיור קהילתי לקהילות מהיישובים המאוימים, שנקבע לגבשה בתוך 45 יום, לא נעשתה: ראש מטה היישום לא ראה בה צורך אף שמשרד הבינוי והשיכון גיבש תוכנית.",
+      "finding_type": "NOT_EXECUTABLE_PAPER_PLAN",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "MISSING",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOHOUSE", "ORG-PMO"],
+      "places": ["יישובי קו העימות בצפון"],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "REHABILITATION"],
+      "figures": [{"value": 45, "unit": "DAYS", "measure_he": "מועד שנקבע לגיבוש תוכנית דיור קהילתי", "as_of": "2024-05"}],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "ראש מטה היישום במשרד רה\"ם מסר בסוף אוקטובר 7024 כי לא בוצעה עבודת מטה בנושא"
+    },
+    {
+      "key": "F7",
+      "statement_he": "משרד רה״ם לא ביצע סקר תושבים ליישובים המפונים לזיהוי מגמות אכלוס וצרכים בתוך 30 יום, כפי שנקבע, ומרכז אנליטיקת הנתונים של מערך הדיגיטל לא השלים מענה ראשוני בתוך 60 יום.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "MEDIUM",
+      "layer": 4,
+      "gap_type": "MISSING",
+      "phase": "PHS-4",
+      "orgs": ["ORG-PMO", "NEW:מערך הדיגיטל הלאומי"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["INFORMATION_SYSTEMS", "EVACUATION"],
+      "figures": [{"value": 30, "unit": "DAYS", "measure_he": "מועד שנקבע לפרסום סקר תושבים מפונים", "as_of": "2024-05"}],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "משרד רה\"ם לא ביצע סקר תושבים ליישובים המפונים לזיהוי מגמות אכלוס וצרכים"
+    },
+    {
+      "key": "F8",
+      "statement_he": "שר האוצר לא הביא לממשלה בתוך 90 יום הצעת החלטה להקצאת 3 מיליארד ש״ח למתווה רב-שנתי, ואגף התקציבים לא גיבש מקורות מימון; רמת הבשלות המקצועית של התוכנית הייתה נמוכה לדבריו.",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "STALE",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOF"],
+      "places": [],
+      "population_groups": ["RESIDENTS_NORTH"],
+      "domains": ["ECONOMY_BUDGET", "REHABILITATION"],
+      "figures": [{"value": 3, "unit": "NIS", "measure_he": "מיליארדי ש״ח - הקצאה למתווה רב-שנתי שלא הובאה לאישור (OCR לא ודאי)", "as_of": "2024-08"}],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "שר האוצר לא הביא לאישור הממשלה הצעת החלטה בדבר הקצאה של 3 מיליארד ש\"ח"
+    },
+    {
+      "key": "F9",
+      "statement_he": "ההחלטה השנייה (אוקטובר 2024) הקצתה 15 מיליארד ש״ח תוספתיים אך לא פירטה תחולה גיאוגרפית וחלוקה בין יישובים, ודחתה את הצגת התוכנית הרב-שנתית בכחמישה וחצי חודשים ואת הצגת התקציב בכארבעה חודשים; עד ינואר 2025 לא הוצגו.",
+      "finding_type": "GAP_DECISION_LATENCY",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "STALE",
+      "phase": "PHS-4",
+      "orgs": ["ORG-PMO", "ORG-MOF"],
+      "places": ["יישובי קו העימות בצפון"],
+      "population_groups": ["RESIDENTS_NORTH", "EVACUEES"],
+      "domains": ["REHABILITATION", "ECONOMY_BUDGET", "GOVERNANCE"],
+      "figures": [{"value": 15, "unit": "NIS", "measure_he": "מיליארדי ש״ח תוספתיים בהחלטה השנייה (OCR לא ודאי)", "as_of": "2024-10"}],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "גם החלטת הממשלה השנייה, מאוקטובר 2024, לא בוצעה, למעט מרכיבים מסוימים"
+    },
+    {
+      "key": "F10",
+      "statement_he": "יישובי קו העימות נותרו בחוסר ודאות: לא הוסדר פיצוי על נזקים עקיפים למבנים (הזנחה, ביוב, הצפות), חלק משיקום היישובים נעשה על ידי מתנדבים ותרומות, ולא ניתן מענה למניעת עזיבת צעירים ובעלי השכלה.",
+      "finding_type": "GAP_SERVICE_CONTINUITY",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "MISSING",
+      "phase": "PHS-5",
+      "orgs": ["ORG-PMO", "ORG-MOF", "ORG-TKUMA"],
+      "places": ["מטולה", "מעלה יוסף", "חורפיש"],
+      "population_groups": ["RESIDENTS_NORTH", "EVACUEES"],
+      "domains": ["REHABILITATION", "VICTIMS_COMPENSATION", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "עד סוף שנת 2024 לא הוסדר מענה לפיצוי על נזקים עקיפים למבנים"
+    },
+    {
+      "key": "F11",
+      "statement_he": "פיזור הקהילות והיעדר מתווה לשיקום פוגעים בחוסן הקהילתי: 54% מהמפונים הצפוניים דיווחו על סיכוי גבוה שלא יחזרו ליישובם, והחשש גבוה יותר בקרב אקדמאים וצעירים עד גיל 35.",
+      "finding_type": "GAP_SERVICE_CONTINUITY",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "MISSING",
+      "phase": "PHS-5",
+      "orgs": ["ORG-PMO", "ORG-MOF"],
+      "places": ["יישובי קו העימות בצפון"],
+      "population_groups": ["EVACUEES", "RESIDENTS_NORTH", "YOUTH_AT_RISK"],
+      "domains": ["REHABILITATION", "EVACUATION"],
+      "figures": [
+        {"value": 54, "unit": "PERCENT", "measure_he": "מפונים מהצפון שדיווחו על סיכוי גבוה שלא יחזרו ליישוב (OCR לא ודאי)", "as_of": "2024-09"},
+        {"value": 60000, "unit": "PERSONS", "measure_he": "תושבי הצפון הזכאים לפינוי לפי החלטות הממשלה (OCR לא ודאי)", "as_of": "2024-07"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "דיווחו 54% מתושבי הצפון המפונים כי יש סיכוי גבוה שלא יחזרו ליישוב שבו התגוררו לפני המלחמה"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "השר באוצר האחראי על שיקום הצפון יבטיח ביצוע מהיר של הרכיבים שנותרו בהחלטת מאי 2024 ויסיים מתווה רב-שנתי מפורט עם תקציב ומקורותיו, לפי מרחק מהגבול וצורכי יישובי קו העימות, וינהל מנגנון מעקב ודיווח.",
+      "directed_to": ["ORG-MOF", "ORG-PMO"],
+      "addresses": ["F3", "F5", "F8", "F9"],
+      "intervention_type": ["RECOVER", "DETECT"],
+      "urgency": "CRITICAL",
+      "page": 11,
+      "quote": "לפעול בנחישות כדי להבטיח ביצוע מהיר ואפקטיבי של החלקים שנותרו לביצוע בהחלטת הממשלה ממאי 2024"
+    },
+    {
+      "key": "R2",
+      "action_he": "ראש הממשלה יבטיח פעולה רצופה של ועדת השרים לשיקום ופיתוח הצפון, לקידום מדיניות כלל-ממשלתית ולהסרת חסמים ומחלוקות בין-משרדיות.",
+      "directed_to": ["ORG-PMO"],
+      "addresses": ["F4", "F5"],
+      "intervention_type": ["ESCALATE"],
+      "urgency": "HIGH",
+      "page": 11,
+      "quote": "על ראש הממשלה להבטיח פעולה רצופה וסדירה של ועדת השרים שבראשותו"
+    },
+    {
+      "key": "R3",
+      "action_he": "במענה הממשלתי הכולל להביא בחשבון עידוד חזרת מפונים, בעיקר צעירים ומשכילים, ולהשלים מימון שיקום מבנים ותשתיות שניזוקו מחוסר תחזוקה (לא רק נזקי ירי) ואת צורכי היישובים.",
+      "directed_to": ["ORG-PMO", "ORG-MOF", "ORG-TKUMA"],
+      "addresses": ["F10", "F11"],
+      "intervention_type": ["RECOVER", "PREVENT"],
+      "urgency": "HIGH",
+      "page": 11,
+      "quote": "יובא בחשבון הצורך החיוני בעידוד חזרת תושבי הצפון המפונים לבתיהם, ובייחוד תושבים צעירים ומשכילים"
+    }
+  ],
+  "positive_aspects": [],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "כבר באוקטובר 2023 ציין מבקר המדינה את הצורך במענה ממשלתי כולל ואחוד שירכז את המידע והקשר עם התושבים; לא יושם בזמן.",
+      "year": 2023,
+      "by": "ORG-SCO",
+      "acted_upon": "NO",
+      "page": 10,
+      "quote": "כבר באוקטובר 2073 ציין מבקר המדינה את הצורך במענה ממשלתי כולל ואחוד המרכז את המידע הרלוונטי"
+    }
+  ],
+  "assumptions": [],
+  "legal_bases": [
+    {"ref_he": "החלטת ממשלה (אוקטובר 2023) - תוכנית פעולה לאומית לפינוי אוכלוסייה בגזרת הצפון (0-5 ק״מ מהגבול) וקליטתה", "basis_type": "GOV_DECISION", "year": 2023, "page": 2},
+    {"ref_he": "החלטת ממשלה (17.5.24) - תוכנית למענים בטווח המיידי והקרוב ומתווה רב-שנתי לשיקום ופיתוח הצפון", "basis_type": "GOV_DECISION", "year": 2024, "page": 6},
+    {"ref_he": "החלטת ממשלה (אוגוסט 2024) - הפחתת התקציב לטווח המיידי ל-804 מיליון ש״ח", "basis_type": "GOV_DECISION", "year": 2024, "page": 7},
+    {"ref_he": "החלטת ממשלה (אוקטובר 2024) - תוכנית רב-שנתית לשיקום ולפיתוח הצפון ותקציב תוספתי", "basis_type": "GOV_DECISION", "year": 2024, "page": 9}
+  ],
+  "systems": [
+    {"name_he": "מרכז אנליטיקת נתונים של מערך הדיגיטל הלאומי", "operated_by": "NEW:מערך הדיגיטל הלאומי", "issue_he": "לא השלים מענה ראשוני בתוך 60 יום כפי שנקבע בהחלטת הממשלה", "page": 8}
+  ],
+  "programs": [
+    {"name_he": "התוכנית למענים בטווח המיידי והקרוב ומתווה רב-שנתי לשיקום ופיתוח הצפון", "owner": "ORG-PMO", "budget_nis": 3800000000, "page": 7},
+    {"name_he": "מטה יישום לשיקום ארוך טווח וניהול אירועי חירום (משרד רה״ם)", "owner": "ORG-PMO", "budget_nis": null, "page": 7},
+    {"name_he": "מינהלת ״אופק צפוני״ (משרד הביטחון)", "owner": "ORG-MOD", "budget_nis": null, "page": 3}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "החלטת ממשלה על מענה כולל חייבת להתקבל תוך שבועות, עם גורם אחד מוסמך, ולא לעבור בין משרדים בהצעות מתחרות.", "from": ["F1", "F4"]},
+    {"key": "L2", "statement_he": "החלטות ממשלה על שיקום דורשות מנגנון בקרה ואכיפה של לוחות זמנים (ועדת שרים, צוות מנכ״לים, מטה מאויש) ותקציב מגובה במקורות.", "from": ["F3", "F5", "F8", "F9"]},
+    {"key": "L3", "statement_he": "יש לתכנן מענה גם ליישובים שאינם באזור הפינוי הרשמי כשהלחימה מתרחבת, ולמנוע עזיבה קבועה של אוכלוסייה.", "from": ["F2", "F10", "F11"]}
+  ]
+}

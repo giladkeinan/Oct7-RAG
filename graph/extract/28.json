@@ -1,0 +1,452 @@
+{
+  "unit": "2026-Emergency-101-Tax",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": null,
+    "audit_period": "02.2024–12.2024",
+    "summary_he": "הביקורת בחנה את היערכות רשות המסים ופעילותה לטיפול בתביעות פיצוי בגין נזקים ישירים ועקיפים במלחמה ולתשלומן, ואת ניהול קרן הפיצויים במשרד האוצר. נמצא שאין הסדר חקיקה קבוע לנזק עקיף, מה שהאריך את המתנת העסקים, שיתרת הקרן לא הוכנה לתרחיש מלחמה, שמערכת השו״ב לצוותי השטח לא הושלמה, שנוצרו תשלומי יתר ושוועדות הערר איטיות ובניגוד עניינים מבני.",
+    "domains": ["ECONOMY_BUDGET", "COMPENSATION", "BUSINESS_EMPLOYMENT", "INFORMATION_SYSTEMS", "REHABILITATION"],
+    "audited_orgs": ["ORG-TAX", "ORG-MOF", "NEW:קרן הפיצויים", "ORG-MOJ", "ORG-MOAG", "ORG-MOCON", "ORG-TKUMA"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "משרד האוצר ורשות המסים לא הסדירו בחקיקה קבועה את תנאי הזכאות ואת אופן חישוב הפיצויים בגין נזק עקיף, והסתפקו בהוראות שעה: מאז 2006 נקבעו הוראות שעה רבות לסבבי לחימה, ובמלחמה עצמה עוד חיקוקים נוספים.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "CRITICAL",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOF", "ORG-TAX"],
+      "places": [],
+      "population_groups": ["SMALL_BUSINESSES"],
+      "domains": ["COMPENSATION", "ECONOMY_BUDGET"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "לא יזמו הסדרה של תנאי הזכאות לפיצויים בגין נזקים עקיפים ושל אופן חישובם בחקיקה בעלת תוקף קבוע"
+    },
+    {
+      "key": "F2",
+      "statement_he": "בשל ההסדרה בהוראות שעה שנחקקו רק אחרי תחילת הלחימה, הזמן הממוצע בין הנזק העקיף לבין כניסת הוראות החוק לתוקף היה כחודשיים ואף עד כ-190 ימים, והעסקים נאלצו לממן את פעילותם עד קבלת הפיצוי.",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOF", "ORG-TAX"],
+      "places": [],
+      "population_groups": ["SMALL_BUSINESSES", "EVACUEES"],
+      "domains": ["COMPENSATION", "BUSINESS_EMPLOYMENT"],
+      "figures": [
+        {"value": 57, "unit": "DAYS", "measure_he": "ממוצע ימים בין הנזק העקיף לכניסת הוראות החוק לתוקף (OCR לא ודאי)", "as_of": "2024-12"},
+        {"value": 92, "unit": "DAYS", "measure_he": "ימים במסלול מחזורים לתקופת מרץ-אפריל 2024", "as_of": "2024-12"}
+      ],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "הזמן הממוצע שחלף בין המועד שבו נגרם הנזק העקיף לבין המועד שבו נכנסו הוראות החוק לתוקפן"
+    },
+    {
+      "key": "F3",
+      "statement_he": "יתרת קרן הפיצויים ערב המלחמה (17.7 מיליארד ש״ח) הייתה נמוכה מהוצאות הקרן עד סוף 2024 (18.8 מיליארד) ומהערכת הנזק הישיר לבדו (36.2 מיליארד); משרד האוצר לא קבע ולא הציג לוועדת הכספים לאיזה תרחיש הקרן נדרשת להיערך ומהי היתרה הנדרשת.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOF"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["COMPENSATION", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 17700000000, "unit": "NIS", "measure_he": "יתרת קרן הפיצויים ערב המלחמה", "as_of": "2023-09"},
+        {"value": 18800000000, "unit": "NIS", "measure_he": "פיצויים ששולמו מאוקטובר 2023 עד סוף 2024", "as_of": "2024-12"},
+        {"value": 36200000000, "unit": "NIS", "measure_he": "הערכת הנזק הישיר", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "משרד האוצר לא קבע ולא הציג לוועדת הכספים של הכנסת, במהלך השנים, לאיזה תרחיש הקרן נדרשת להיערך"
+    },
+    {
+      "key": "F4",
+      "statement_he": "ההכנסות מריבית על יתרת הקרן בפיקדון החשכ״ל נמוכות מהריבית שהחשכ״ל מקבל על פיקדונותיו בבנק ישראל; בהתאם לחוק הייתה היתרה לתום 2023 יכולה להיות גבוהה ב-7.8 מיליארד ש״ח.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": null,
+      "orgs": ["ORG-MOF"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["ECONOMY_BUDGET", "COMPENSATION"],
+      "figures": [
+        {"value": 7800000000, "unit": "NIS", "measure_he": "פער מצטבר בהכנסות ריבית של הקרן עד סוף 2023", "as_of": "2023-12"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "ההכנסות על יתרת הקרן בפיקדון החשכ\"ל נמוכות מההכנסות שמקבל החשכ\"ל על פיקדונותיו בבנק ישראל"
+    },
+    {
+      "key": "F5",
+      "statement_he": "פיתוח מערכת שליטה ובקרה לצוותי השטח של קרן הפיצויים, שהומלצה ב-2017 ואושרה ב-2018, לא הושלם עד סיום הביקורת; תביעות נזק ישיר מוגשות בטופס ידני, והמוקדים מתעדפים משימות ברשימות ידניות על סמך פרסומי מדיה.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "HIGH",
+      "layer": 4,
+      "gap_type": "MISSING",
+      "phase": "PHS-5",
+      "orgs": ["ORG-TAX"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["COMPENSATION", "INFORMATION_SYSTEMS"],
+      "figures": [
+        {"value": 1900000, "unit": "NIS", "measure_he": "עלות הפיתוח של המערכת המצומצמת שהוזמנה לאחר פרוץ המלחמה", "as_of": "2024"},
+        {"value": 30, "unit": "COUNT", "measure_he": "מסופונים שנרכשו לפיילוט במוקד טבריה", "as_of": "2024-11"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "לא הוציאה רשות המיסים הזמנת עבודה ולא נחתם הסכם התקשרות עם הספק החיצוני"
+    },
+    {
+      "key": "F6",
+      "statement_he": "רשות המסים ומשרד השיכון לא קבעו נוהל עבודה משותף לשיקום נכסים שניזוקו במלחמה, אף שוועדה המליצה על כך; רשויות מקומיות בצפון ובדרום מתקשות לנהל שיקום בשל מחסור בכוח אדם ובמומחים, ואין מנגנון לאיגום תקציבי שיקום.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": "PHS-5",
+      "orgs": ["ORG-TAX", "ORG-MOCON", "ORG-MOIN", "ORG-MOF", "ORG-MOE"],
+      "places": ["קריית שמונה", "מטולה", "מבואות חרמון"],
+      "population_groups": ["RESIDENTS_NORTH", "RESIDENTS_SOUTH", "EVACUEES"],
+      "domains": ["REHABILITATION", "LOCAL_GOVERNMENT", "COMPENSATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "לא קיים מנגנון לאיגום תקציבים המיועדים לשיקום נזקי המלחמה"
+    },
+    {
+      "key": "F7",
+      "statement_he": "קרן הפיצויים לא פרסמה מכרז לשירותי מלונאות לדיור חלופי לדיירים שפונו ממבנים שניזוקו, אף שוועדה המליצה על כך כבר ב-2017.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": "PHS-4",
+      "orgs": ["ORG-TAX"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["COMPENSATION", "EVACUATION", "HOUSING"],
+      "figures": [],
+      "repeat_of": "המלצת ועדה ברשות המסים 2017",
+      "page": 7,
+      "quote": "על אף המלצת ועדה של רשות המיסים לפרסם מכרז שירותי מלונאות כבר בשנת 2017"
+    },
+    {
+      "key": "F8",
+      "statement_he": "רק בין עשרות בודדות של בתי אב בשנה רכשו ביטוח חפצים ביתיים להרחבת הפיצוי; רשות המסים פרסמה רק פעמיים בשנים 2019-2023 ורק בעמודיה ברשתות, ובעקבות קמפיין במרץ 2024 עלה מספר המבוטחים לכ-3,090 בלבד, כך שהמנגנון הביטוחי אינו מספק.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": null,
+      "orgs": ["ORG-TAX"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["COMPENSATION", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 3090, "unit": "COUNT", "measure_he": "מבוטחים בביטוח חפצים ביתיים אחרי הקמפיין במרץ 2024 (OCR לא ודאי)", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "מדובר במספר זניח של מבוטחים מתוך כלל תושבי ישראל"
+    },
+    {
+      "key": "F9",
+      "statement_he": "התקנות מאפשרות לרכוש ביטוח חפצים ביתיים רק אחרי תחילת השנה ולא מראש, ולכן בתחילת 2024 לתושבים שעליהם נורו טילים לא הייתה אפשרות לביטוח לשנה זו.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "LOW",
+      "layer": 2,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": null,
+      "orgs": ["ORG-TAX"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["COMPENSATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "לא ניתן לרכוש ביטוח מראש בגין השנה הבאה"
+    },
+    {
+      "key": "F10",
+      "statement_he": "רשות המסים לא גבתה כ-47% מהתשלומים העודפים ששולמו בקורונה ובשומר החומות (כ-655 מיליון ש״ח), אף שחלפו עד ארבע שנים.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "MEDIUM",
+      "layer": 9,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-TAX"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["ECONOMY_BUDGET", "COMPENSATION"],
+      "figures": [
+        {"value": 655000000, "unit": "NIS", "measure_he": "תשלומים עודפים שלא נגבו מתקופת הקורונה ושומר החומות (כ-47%)", "as_of": "2024-12"}
+      ],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "רשות המיסים טרם גבתה כ-47% מהתשלומים העודפים ששולמו לעסקים שאינם זכאים להם"
+    },
+    {
+      "key": "F11",
+      "statement_he": "רשימת יישובי הספר, שנקבעה ב-1959, לא עודכנה ולא נגרעו ממנה יישובים, ואין בתקנות קריטריונים אחידים ואובייקטיביים להגדרת יישוב ספר.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "STALE",
+      "phase": null,
+      "orgs": ["ORG-TAX", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["COMPENSATION", "LOCAL_GOVERNMENT"],
+      "figures": [
+        {"value": 1959, "unit": "YEAR", "measure_he": "שנת פרסום רשימת יישובי הספר הראשונה", "as_of": "1959"}
+      ],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "לא נקבעו בתקנות קרן הפיצויים קריטריונים אחידים ואובייקטיביים אשר בהתקיימם יישוב מסוים ייחשב כיישוב ספר"
+    },
+    {
+      "key": "F12",
+      "statement_he": "משרד האוצר ניהל את הקרן כקרן רישומית בלבד, ללא השקעה בנכסים מזוהים, ואף השתמש בכספיה באופן שוטף ללא עמדה משפטית תומכת ובלי בדיקה כלכלית מקיפה.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["ORG-MOF"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["ECONOMY_BUDGET", "COMPENSATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "משרד האוצר ניהל את קרן הפיצויים כקרן רישומית בלבד אשר הכספים הנצברים בה אינם מושקעים"
+    },
+    {
+      "key": "F13",
+      "statement_he": "במסמכי התקציב מוצג רק הגירעון התקציבי ולא הגירעון מחוץ לתקציב בגין פיצויי מלחמה, ולכן אין תמונה מלאה של הצורך במימון בעת מלחמה.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "MEDIUM",
+      "layer": 4,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOF"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["ECONOMY_BUDGET"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "הגירעון בגין הוצאות חול-תקציביות כגון פיצויים בגין נזקי מלחמה"
+    },
+    {
+      "key": "F14",
+      "statement_he": "כל עובדי מוקדי הנזק הישיר הקבועים, למעט אחד, כפופים מנהלית ליחידות אחרות ברשות המסים ומקצועית לקרן, אף שוועדה המליצה ב-2017 על כפיפות מלאה, ויש סיכון להנחיות סותרות.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "MEDIUM",
+      "layer": 1,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["ORG-TAX"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["COMPENSATION", "GOVERNANCE"],
+      "figures": [
+        {"value": 5, "unit": "COUNT", "measure_he": "מוקדים מחוזיים של נזק ישיר (ועוד 13 מקומיים)", "as_of": "2024-12"}
+      ],
+      "repeat_of": "המלצת ועדת נזק ישיר 2017",
+      "page": 10,
+      "quote": "עובדי מוקדי הנזק הישיר למעט עובד אחד עדיין כפופים מהבחינה המקצועית לקרן הפיצויים"
+    },
+    {
+      "key": "F15",
+      "statement_he": "קרן הפיצויים שילמה תשלומי יתר של יותר מ-3 מיליארד ש״ח לעסקים שלא היו זכאים, מתוכם כ-1.5 מיליארד במקדמות במלחמה זו; כ-83% מהן טרם נגבו בסיום הביקורת.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-TAX", "NEW:קרן הפיצויים"],
+      "places": [],
+      "population_groups": ["SMALL_BUSINESSES"],
+      "domains": ["ECONOMY_BUDGET", "COMPENSATION"],
+      "figures": [
+        {"value": 3000000000, "unit": "NIS", "measure_he": "תשלומי יתר מצטברים לעסקים שלא היו זכאים (מלחמה, סבבים קודמים וקורונה)", "as_of": "2024-12"},
+        {"value": 83, "unit": "PERCENT", "measure_he": "מקדמות ששולמו ביתר במלחמה שטרם נגבו (1.25 מיליארד ש״ח)", "as_of": "2024-12"}
+      ],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "תשלומים עודפים בגין נזקים עקיפים בהיקף של יותר מ-3 מיליארד ש\"ח בלי שמגישי התביעות היו זכאים להם"
+    },
+    {
+      "key": "F16",
+      "statement_he": "במערכת הסימנים המחשידים (סמ״חים) לא הוגדר אף סימן כחוסם תשלום מקדמה, אף שניתן להגדיר חסימה אוטומטית; בכשליש מהתביעות שבהן נמצאו סמ״חים שולמו תשלומי יתר.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "MEDIUM",
+      "layer": 9,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-TAX"],
+      "places": [],
+      "population_groups": ["SMALL_BUSINESSES"],
+      "domains": ["COMPENSATION", "INFORMATION_SYSTEMS"],
+      "figures": [
+        {"value": 33, "unit": "PERCENT", "measure_he": "תביעות עם סמ״חים ששולמו בהן תשלומי יתר (OCR לא ודאי)", "as_of": "2024-12"}
+      ],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "קרן הפיצויים לא בחנה את היישום של אפשרות זו, וממילא שום סימן"
+    },
+    {
+      "key": "F17",
+      "statement_he": "ועדות הערר של קרן הפיצויים מופעלות על ידי עובדי הקרן, שהיא צד להליך, ובכך נוצר ניגוד עניינים מבני; הטיפול בהן נמשך בממוצע כ-2.3 שנים, פי שמונה מבוועדות משרד המשפטים (103 ימים), ובחלק מהמקרים יותר מ-10 שנים.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-TAX", "ORG-MOJ"],
+      "places": [],
+      "population_groups": ["SMALL_BUSINESSES", "GENERAL"],
+      "domains": ["COMPENSATION", "GOVERNANCE"],
+      "figures": [
+        {"value": 851, "unit": "DAYS", "measure_he": "משך ממוצע לטיפול בערר בוועדות הערר של קרן הפיצויים (כ-2.3 שנים; OCR לא ודאי)", "as_of": "2024-12"},
+        {"value": 103, "unit": "DAYS", "measure_he": "משך ממוצע בוועדות הערר של משרד המשפטים", "as_of": "2024-12"}
+      ],
+      "repeat_of": null,
+      "page": 11,
+      "quote": "התפעול המינהלי של ועדות הערר של הקרן מבוצע עלידי עובדיה"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "רשות המסים ומשרד האוצר ייזמו הצעת חקיקה קבועה להסדרת מסלולי הפיצוי בגין נזק עקיף, עם סמכות בחקיקת משנה לקבוע לכל סבב את שיעור הפיצוי ורשימת היישובים.",
+      "directed_to": ["ORG-TAX", "ORG-MOF"],
+      "addresses": ["F1", "F2"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 12,
+      "quote": "ייזמו הצעת חקיקה בעלת תוקף קבוע שתסדיר מסלולי פיצויים בגין נזק עקיף"
+    },
+    {
+      "key": "R2",
+      "action_he": "רשות המסים תנקוט הליכי גבייה בכלל התשלומים העודפים, תבצע עבודת מטה לאפיון נסיבות תשלום יתר, ותגדיר סמ״חים מדורגים שיגבילו או יחסמו אוטומטית מקדמות.",
+      "directed_to": ["ORG-TAX", "NEW:קרן הפיצויים"],
+      "addresses": ["F10", "F15", "F16"],
+      "intervention_type": ["DETECT", "PREVENT"],
+      "urgency": "HIGH",
+      "page": 12,
+      "quote": "על רשות המיסים לנקוט הליכים לגביית כלל התשלומים העודפים שנוצרו בגין תשלומי קרן"
+    },
+    {
+      "key": "R3",
+      "action_he": "רשות המסים ומשרד המשפטים ייזמו תיקון חקיקה שיסמיך את ועדות הערר של משרד המשפטים לדון בכל העררים על החלטות הקרן, ועד אז ועדות הערר יקצרו את לוחות הזמנים.",
+      "directed_to": ["ORG-TAX", "ORG-MOJ"],
+      "addresses": ["F17"],
+      "intervention_type": ["PREVENT", "MITIGATE"],
+      "urgency": "MEDIUM",
+      "page": 12,
+      "quote": "יסמיך את ועדות הערר במשרד המשפטים לדון בכל העררים המוגשים על החלטות קרן הפיצויים"
+    },
+    {
+      "key": "R4",
+      "action_he": "רשות המסים ומשרד השיכון יאשרו נוהל עבודה לשיקום נכסים וחלוקת סמכויות; משרד הפנים יקבע מנגנון סיוע לרשויות בניהול פרויקטי שיקום; משרד האוצר יקבע נוהל לאיגום תקציבים לרשויות.",
+      "directed_to": ["ORG-TAX", "ORG-MOCON", "ORG-MOIN", "ORG-MOF"],
+      "addresses": ["F6", "F7"],
+      "intervention_type": ["RECOVER", "PREVENT"],
+      "urgency": "HIGH",
+      "page": 12,
+      "quote": "לאשר נוהל עבודה אשר יסדיר את עקרונות השיקום, תהליכי העבודה וחלוקת האחריות והסמכויות"
+    },
+    {
+      "key": "R5",
+      "action_he": "רשות המסים תשלים את פיתוח מערכת השו״ב לצוותי השטח ותטמיע אותה בכל המוקדים.",
+      "directed_to": ["ORG-TAX"],
+      "addresses": ["F5", "F14"],
+      "intervention_type": ["DETECT", "RECOVER"],
+      "urgency": "HIGH",
+      "page": 12,
+      "quote": "על רשות המיסים לפעול בהקדם להשלמת פיתוח מערכת השו\"ב בהתאם לצורכי קרן הפיצויים"
+    },
+    {
+      "key": "R6",
+      "action_he": "משרד האוצר יבחן משפטית את ניהול הקרן כקרן רישומית ואת השימוש בכספיה, ויבצע עבודת מטה על כדאיות השימוש בכספי הקרן למימון הוצאות הממשלה.",
+      "directed_to": ["ORG-MOF"],
+      "addresses": ["F4", "F12"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 13,
+      "quote": "לבחון משפטית אם ניהול הקרן כקרן רישומית, אשר הכספים הנצברים בה אינם מושקעים בנכסים מזוהים"
+    },
+    {
+      "key": "R7",
+      "action_he": "משרד האוצר יציג לכנסת במסמכי התקציב גם את הגירעון האפשרי בחירום והתחייבויות הקרן, ויחד עם רשות המסים יבחן תרחישי מלחמה להערכת היתרה הנדרשת ומבנה ההון האופטימלי.",
+      "directed_to": ["ORG-MOF", "ORG-TAX"],
+      "addresses": ["F3", "F13"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 13,
+      "quote": "יציג לכנסת, במסגרת מסמכי התקציב, גם את הגירעון אשר ייתכן שיידרש לממנו בעת מצבי חירום"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "צוותי השטח של קרן הפיצויים הגיעו לאתרי נזק עוד לפני פניית הבעלים, סייעו בהגשת תביעות, וקיימו כנסים לבעלי עסקים בעיצומה של לחימה להנגשת מידע על מסלולי הפיצוי.",
+      "orgs": ["ORG-TAX", "NEW:קרן הפיצויים"],
+      "page": 11,
+      "quote": "משרד מבקר המדינה מציין לחיוב את פעילותם של עובדי קרן הפיצויים ואת תודעת השירות"
+    }
+  ],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "ועדת נזק ישיר ברשות המסים המליצה ב-2017 לרכוש מערכת שו״ב לצוותי שטח, להעביר את עובדי מוקדי הנזק לכפיפות מלאה לקרן ולפרסם מכרז מלונאות לדיור חלופי; ההמלצות לא יושמו עד המלחמה.",
+      "year": 2017,
+      "by": "ORG-TAX",
+      "acted_upon": "NO",
+      "page": 6,
+      "quote": "ועדת נזק ישיר המליצה לפרסם מכרז לאפיון ולרכישה של מערכת שליטה ובקרה"
+    },
+    {
+      "key": "W2",
+      "statement_he": "המשנה למנהל רשות המסים כתבה כבר ב-2020 שתפעול ועדות הערר של הקרן על ידי עובדיה עלול ליצור מראית עין של ניגוד עניינים, ויש להעביר את הניהול למשרד המשפטים; לא בוצע (OCR לא ודאי בשנה).",
+      "year": 2020,
+      "by": "ORG-TAX",
+      "acted_upon": "NO",
+      "page": 11,
+      "quote": "עלול ליצור מראית עין של ניגוד עניינים"
+    }
+  ],
+  "assumptions": [],
+  "legal_bases": [
+    {"ref_he": "חוק מס רכוש וקרן פיצויים, התשכ״א-1961", "basis_type": "PRIMARY_LAW", "year": 1961, "page": 2},
+    {"ref_he": "תקנות מס רכוש וקרן פיצויים (נזק מלחמה ונזק עקיף)", "basis_type": "REGULATION", "year": null, "page": 2},
+    {"ref_he": "הוראות שעה למסלולי פיצוי בגין נזק עקיף במלחמת חרבות ברזל", "basis_type": "TEMPORARY_ORDER", "year": 2023, "page": 5},
+    {"ref_he": "חוק מיסוי מקרקעין - מס רכישה המופרש לקרן הפיצויים", "basis_type": "PRIMARY_LAW", "year": null, "page": 2}
+  ],
+  "systems": [
+    {"name_he": "מערכת שליטה ובקרה (שו״ב) לצוותי השטח של קרן הפיצויים", "operated_by": "ORG-TAX", "issue_he": "אושרה ב-2018 ולא פותחה; פיילוט מצומצם בטבריה רק בנובמבר 2024", "page": 6},
+    {"name_he": "מערכת התביעות של קרן הפיצויים, כולל סימנים מחשידים", "operated_by": "ORG-TAX", "issue_he": "לא הוגדר סימן חוסם מקדמה; חסימה אוטומטית לא נבחנה", "page": 10}
+  ],
+  "programs": [
+    {"name_he": "קרן הפיצויים - מס רכוש וקרן פיצויים", "owner": "ORG-TAX", "budget_nis": 17700000000, "page": 2},
+    {"name_he": "מסלולי פיצוי עקיף: מחזורים, שכר, חקלאות וכלל-ארצי", "owner": "ORG-TAX", "budget_nis": null, "page": 15},
+    {"name_he": "ביטוח חפצים ביתיים בקרן הפיצויים", "owner": "ORG-TAX", "budget_nis": null, "page": 8}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "פיצוי בגין נזק מלחמה צריך הסדר חקיקה קבוע ומוכן מראש, כדי שעסקים לא יחכו חודשים להוראות שעה.", "from": ["F1", "F2"]},
+    {"key": "L2", "statement_he": "קרן פיצויים חייבת להיבנות מול תרחיש מלחמה ייחוס מוגדר ולהיות מנוהלת ככספים מוגנים ומושקעים.", "from": ["F3", "F4", "F12", "F13"]},
+    {"key": "L3", "statement_he": "בקרות ממוחשבות מונעות תשלומי יתר מראש וחוסכות גבייה כבדה אחר כך.", "from": ["F10", "F15", "F16"]}
+  ]
+}

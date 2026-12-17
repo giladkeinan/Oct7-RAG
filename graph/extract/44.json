@@ -1,0 +1,404 @@
+{
+  "unit": "2026-Evacuation-301",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": "2026",
+    "audit_period": "01.2024–05.2024",
+    "summary_he": "הדוח בדק את ההיערכות לניהול מידע על מפונים ומתפנים לפני המלחמה ובמהלכה: מערכות תיבת נח, יחד ואמו״ן, איסוף המידע, העברתו למשרדי ממשלה ולרשויות מקומיות והבקרה על תשלומים לבתי מלון. נמצא שלא הייתה תשתית תקשובית מוכנה, תיבת נח לא הופעלה, ושבחודשים הראשונים נאסף מידע על מיעוט מהמפונים בלבד, באיחור ובהיעדר סמכויות לדרוש מידע.",
+    "domains": ["EVACUATION", "INFORMATION_SYSTEMS", "EMERGENCY_MANAGEMENT", "GOVERNANCE"],
+    "audited_orgs": ["ORG-MOIN", "ORG-PASACH", "NEW:מערך הדיגיטל הלאומי", "ORG-NEMA", "ORG-PMO", "ORG-HFC", "ORG-MOE", "ORG-MOH", "ORG-MOTOUR", "ORG-NII", "ORG-TAX"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "עם פרוץ המלחמה לא היו לרח״ל ולגופי החירום מנגנונים ומערכת תקשובית לאיסוף, ריכוז וניהול מידע על כרבע מיליון המפונים והמתפנים.",
+      "finding_type": "MISSING_POPULATION_REGISTRY",
+      "severity": "CRITICAL",
+      "layer": 4,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-NEMA", "ORG-MOIN", "ORG-HFC"],
+      "places": [],
+      "population_groups": ["EVACUEES", "SELF_EVACUEES"],
+      "domains": ["EVACUATION", "INFORMATION_SYSTEMS"],
+      "figures": [{"value": 250000, "unit": "PERSONS", "measure_he": "תושבים שפונו או התפנו מבתיהם במלחמה", "as_of": "2024-07"}],
+      "repeat_of": "דוח מבקר המדינה על מלחמת לבנון השנייה (2007)",
+      "page": 5,
+      "quote": "לא היו עם פרוץ המלחמה מנגנונים לאיסוף מידע הכולל פרטים דמוגרפיים ומידע אישי אחר על כלל המפונים והמתפנים"
+    },
+    {
+      "key": "F2",
+      "statement_he": "מערכת תיבת נח הוקמה רק כעשור אחרי החלטת הממשלה ״מלון אורחים״, ללא ערוץ אחר שיועד להפעילה.",
+      "finding_type": "GAP_DECISION_LATENCY",
+      "severity": "HIGH",
+      "layer": 4,
+      "gap_type": "STALE",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOIN", "ORG-HFC", "ORG-PASACH"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "INFORMATION_SYSTEMS"],
+      "figures": [{"value": 10, "unit": "YEARS", "measure_he": "זמן בין החלטת ״מלון אורחים״ להקמת תיבת נח (כעשור)", "as_of": "2022"}],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "רק בשנת 2097, כעשור לאחר קבלת החלטת הממשלה מלון אורחים, הקים משרד הפנים"
+    },
+    {
+      "key": "F3",
+      "statement_he": "משרד הפנים לא הפעיל את תיבת נח עם פרוץ המלחמה ולא הזין אליה את פרטי המפונים בבתי המלון; עשרות אלפי מפונים נקלטו בלי שנרשמו במערכת מידע ממשלתית.",
+      "finding_type": "MISSING_SINGLE_OWNER",
+      "severity": "CRITICAL",
+      "layer": 4,
+      "gap_type": "MISSING",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOIN", "ORG-PASACH"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "INFORMATION_SYSTEMS"],
+      "figures": [{"value": 70000, "unit": "PERSONS", "measure_he": "מפונים בבתי מלון בשבועות הראשונים (על פי הערכה)", "as_of": "2023-11"}],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "משרד הפנים לא הפעיל את מערכת תיבת נח ולא הזין אליה את פרטי המפונים שהגיעו לשהות במתקנים"
+    },
+    {
+      "key": "F4",
+      "statement_he": "בהיעדר מידע מרכזי כל משרד ממשלה שלח נציגים לתשאל את המפונים בבתי המלון, מה שיצר כפילויות, עומס ביורוקרטי על המפונים ופעילות בלתי מתואמת.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "MEDIUM",
+      "layer": 9,
+      "gap_type": "MISSING",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOE", "ORG-MOH", "ORG-MOW", "ORG-MOTOUR", "ORG-NEMA"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "כל משרד ממשלתי שנדרש למידע, שלח נציגים מטעמו לבתי המלון לשם תשאול תושבים מפונים"
+    },
+    {
+      "key": "F5",
+      "statement_he": "משרד הפנים לא רשם מאגר מידע על המערכת, ולכן פקע״ר יכול היה להתחיל להזין מידע רק ב-16.10.23 אחרי שמשרד הביטחון רשם מאגר על שמו, כשכבר נקלטו עשרות אלפי מפונים.",
+      "finding_type": "GAP_LEGAL_BASIS_WEAK",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOIN", "ORG-MOD", "ORG-MOJ", "ORG-HFC"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "INFORMATION_SYSTEMS", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "משרד הפנים, שהיה אמור להפעילה בעצמו על פי התכנון המקורי, לא רשם מאגר מידע"
+    },
+    {
+      "key": "F6",
+      "statement_he": "פקע״ר הפעיל את תיבת נח עשרה ימים בלבד ואסף מידע על כ-9,000 (כ-13%) מתוך כ-70,000 מפונים בבתי מלון, בהיעדר סמכויות או כלים לדרוש מידע; גם המידע שנאסף לא הגיע למשרדי הממשלה באותו חודש.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "HIGH",
+      "layer": 4,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-3",
+      "orgs": ["ORG-HFC", "ORG-NEMA"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "INFORMATION_SYSTEMS"],
+      "figures": [
+        {"value": 9000, "unit": "PERSONS", "measure_he": "מפונים שפרטיהם הוזנו לתיבת נח", "as_of": "2023-10-26"},
+        {"value": 13, "unit": "PERCENT", "measure_he": "שיעור המפונים שפרטיהם הוזנו מכלל המפונים בבתי המלון", "as_of": "2023-10-26"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "רק על כ-9,000 (כ-13%] תושבים מפונים מתוך כ-70,000 ששהו בפועל באותה העת בבתי מלון"
+    },
+    {
+      "key": "F7",
+      "statement_he": "ההחלטה לפתח מערכת חדשה (יחד) במקום להמשיך לפתח את תיבת נח התקבלה בלי השוואת חלופות ועלויות.",
+      "finding_type": "GAP_DECISION_LATENCY",
+      "severity": "MEDIUM",
+      "layer": 9,
+      "gap_type": "MISSING",
+      "phase": "PHS-3",
+      "orgs": ["ORG-PMO", "ORG-MOIN", "NEW:מערך הדיגיטל הלאומי"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["INFORMATION_SYSTEMS", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "הבחירה במענה של הקמת מערכת חדשה (יחד), לא נבחנה בהשוואה לחלופה אחרת"
+    },
+    {
+      "key": "F8",
+      "statement_he": "מערכת יחד, שהופעלה בסוף אוקטובר 2023, נסמכה על מילוי שאלונים מרצון בלי סמכות לדרוש מידע; עד אמצע נובמבר דווחו רק כ-15,000 מתוך כ-70,000 המפונים בבתי המלון.",
+      "finding_type": "EXTRATERRITORIAL_AUTHORITY_GAP",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": "PHS-3",
+      "orgs": ["NEW:מערך הדיגיטל הלאומי", "ORG-NEMA"],
+      "places": [],
+      "population_groups": ["EVACUEES", "SELF_EVACUEES"],
+      "domains": ["EVACUATION", "INFORMATION_SYSTEMS"],
+      "figures": [
+        {"value": 15000, "unit": "PERSONS", "measure_he": "מפונים שדווחו במערכת יחד באמצע נובמבר 2023", "as_of": "2023-11-15"},
+        {"value": 70000, "unit": "PERSONS", "measure_he": "מפונים ששהו בבתי המלון באותה עת", "as_of": "2023-11-15"}
+      ],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "התקבלו בה דיווחים רק של כ-15,000 תושבים מבין כ-70,000 ששהו בבתי המלון באותה עת"
+    },
+    {
+      "key": "F9",
+      "statement_he": "פער של כ-300% בין נתוני אמו״ן (87,000 מפונים בבתי מלון) לבין יחד (15,000) באמצע נובמבר 2023; הממשלה נשענה בשבועות הראשונים על אומדנים כלליים.",
+      "finding_type": "GAP_REGISTRY_FRAGMENTED",
+      "severity": "HIGH",
+      "layer": 4,
+      "gap_type": "CONTRADICTORY",
+      "phase": "PHS-3",
+      "orgs": ["NEW:מערך הדיגיטל הלאומי", "ORG-HFC"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "INFORMATION_SYSTEMS"],
+      "figures": [
+        {"value": 87000, "unit": "PERSONS", "measure_he": "מפונים בבתי מלון לפי מערכת אמו״ן (OCR לא ודאי)", "as_of": "2023-11-15"},
+        {"value": 15000, "unit": "PERSONS", "measure_he": "מפונים בבתי מלון לפי מערכת יחד", "as_of": "2023-11-15"}
+      ],
+      "repeat_of": null,
+      "page": 4,
+      "quote": "87,000 איש על פי מערכת אמו\"ן לעומת 15,000 איש בלבד על פי מערכת יחד"
+    },
+    {
+      "key": "F10",
+      "statement_he": "הנתונים מבתי המלון הועברו ליחד יותר מחודש אחרי תחילת המלחמה, והעברת המידע למשרדי הממשלה התעכבה שבועות עד חודשים בגלל הצורך להסדיר כללי פרטיות מול מערך הדיגיטל; משרד הבריאות קיבל נתונים רק בינואר 2024, ומשרד החינוך כמעט לא קיבל מידע גם אחרי שנה.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "HIGH",
+      "layer": 4,
+      "gap_type": "STALE",
+      "phase": "PHS-4",
+      "orgs": ["NEW:מערך הדיגיטל הלאומי", "ORG-MOH", "ORG-MOE", "ORG-MOTOUR", "ORG-NII"],
+      "places": [],
+      "population_groups": ["EVACUEES", "CHILDREN", "STUDENTS"],
+      "domains": ["EVACUATION", "INFORMATION_SYSTEMS", "EDUCATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "רק בינואר 7024 החל לקבל נתונים ממערכת יחד שהיה יכול לעשות בהם שימוש"
+    },
+    {
+      "key": "F11",
+      "statement_he": "אי-העברת מידע על המפונים מגוף ממשלתי מנעה בקרה אפקטיבית בזמן אמת על תשלומי המדינה לבתי המלון, שהגיעו לכ-5.26 מיליארד ש״ח עד יולי 2024.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOTOUR", "ORG-NEMA", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "ECONOMY_BUDGET", "TOURISM"],
+      "figures": [{"value": 5.26, "unit": "NIS", "measure_he": "מיליארדי ש״ח - הוצאות המדינה על שהיית מפונים במלונות ובבתי הארחה", "as_of": "2024-07-31"}],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "בכך נמנעה היכולת לבצע בקרה אפקטיבית ואף בזמן אמת על תשלומי הממשלה לבתי המלון"
+    },
+    {
+      "key": "F12",
+      "statement_he": "טופס בקשת מענק האכלוס של הביטוח הלאומי לא כלל שאלה על יישוב השהייה, והמידע על ילדים לא הועבר ליחד, ולכן המידע על מפונים בקהילה היה חסר.",
+      "finding_type": "GAP_REGISTRY_FRAGMENTED",
+      "severity": "MEDIUM",
+      "layer": 4,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-4",
+      "orgs": ["ORG-NII", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["EVACUEES", "SELF_EVACUEES", "CHILDREN"],
+      "domains": ["EVACUATION", "INFORMATION_SYSTEMS", "WELFARE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "המוסד לביטוח לאומי לא כלל בטופס הבקשה של קבלת מענק אכלוס סעיף שבו נדרש התושב המפונה לציין באיזה יישוב"
+    },
+    {
+      "key": "F13",
+      "statement_he": "העברת המידע הפרטני על מפונים לרשויות המקומיות החלה רק אחרי יותר משלושה חודשים (ינואר 2024), לאחר הסדרת הליך פרטיות, ופגעה ביכולת הרשויות לתת שירותי חינוך ורווחה.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "HIGH",
+      "layer": 4,
+      "gap_type": "STALE",
+      "phase": "PHS-4",
+      "orgs": ["NEW:מערך הדיגיטל הלאומי", "ORG-MOJ"],
+      "places": [],
+      "population_groups": ["EVACUEES", "CHILDREN"],
+      "domains": ["EVACUATION", "LOCAL_GOVERNMENT", "INFORMATION_SYSTEMS"],
+      "figures": [{"value": 3, "unit": "MONTHS", "measure_he": "זמן עד תחילת העברת מידע פרטני לרשויות מקומיות (יותר מ-3 חודשים)", "as_of": "2024-01"}],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "העברת המידע הפרטני על המפונים ממערכת יחד לרשויות המקומיות על ידי מערך הדיגיטל החלה לאחר יותר משלושה חודשים"
+    },
+    {
+      "key": "F14",
+      "statement_he": "בחלוף כחצי שנה מתחילת המלחמה נאסף מידע עדכני במערכת יחד רק על כמחצית מהמפונים והמתפנים.",
+      "finding_type": "GAP_REGISTRY_FRAGMENTED",
+      "severity": "HIGH",
+      "layer": 4,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-4",
+      "orgs": ["NEW:מערך הדיגיטל הלאומי"],
+      "places": [],
+      "population_groups": ["EVACUEES", "SELF_EVACUEES"],
+      "domains": ["EVACUATION", "INFORMATION_SYSTEMS"],
+      "figures": [{"value": 50, "unit": "PERCENT", "measure_he": "שיעור המפונים והמתפנים שעבורם היה מידע עדכני ביחד לאחר 6 חודשים", "as_of": "2024-04"}],
+      "repeat_of": null,
+      "page": 15,
+      "quote": "בחלוף כחצי שנה מאז פרוצ המלחמה נאסף מידע עדכני (במערכת יחד) רק על כמחצית מהמפונים והמתפנים"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "לבחון באופן שוטף את הפתרונות התקשוביים הקיימים לקליטת מפונים ולפתחם לפי תרחישי הייחוס המתעדכנים.",
+      "directed_to": ["ORG-NEMA", "ORG-MOIN"],
+      "addresses": ["F1", "F2"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 10,
+      "quote": "לבחון באופן שוטף את הפתרונות התקשוביים הקיימים, כדי שיהיה ניתן להמשיך לפתחם"
+    },
+    {
+      "key": "R2",
+      "action_he": "כל גוף ממשל המתכנן מערכת תקשובית עם מידע אישי, במיוחד לחירום, ירשום מאגר מידע על שמו מיד עם השקתה.",
+      "directed_to": ["ORG-MOIN", "ORG-GOV"],
+      "addresses": ["F5"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 10,
+      "quote": "לרשום על שמו מיד עם השקת המערכת מאגר מידע שיאפשר לו להחזיק ולעשות שימוש במידע"
+    },
+    {
+      "key": "R3",
+      "action_he": "להסדיר חובת דיווח של מפונים על פרטיהם לגוף מוסמך, וכן חובת דיווח של גופי ממשל המעניקים מענקים ושירותים ושל בתי מלון הנותנים שירותים במימון המדינה.",
+      "directed_to": ["ORG-PMO", "ORG-NEMA"],
+      "addresses": ["F6", "F8", "F11"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 10,
+      "quote": "להסדיר את חובת הדיווח של התושבים המפונים, על פרטיהם הדמוגרפיים, לגוף שיוסמך מטעם המדינה"
+    },
+    {
+      "key": "R4",
+      "action_he": "לקדם בנמרצות הליכים מקוצרים להעברת מידע בין גופי ציבור, כולל רשויות מקומיות, בשעת חירום, בהתאם לחוק הגנת הפרטיות.",
+      "directed_to": ["ORG-MOJ", "ORG-PMO", "ORG-MOF", "ORG-INCD", "NEW:הרשות להגנת הפרטיות", "NEW:מערך הדיגיטל הלאומי"],
+      "addresses": ["F10", "F13"],
+      "intervention_type": ["PREVENT", "MITIGATE"],
+      "urgency": "HIGH",
+      "page": 11,
+      "quote": "להמשיך לפעול ובנמרצות כדי לקדם ולבסס הליכים מקוצרים להעברת מידע בשעת חירום בין גופי ציבור"
+    },
+    {
+      "key": "R5",
+      "action_he": "לפני החלטה על מערכת מידע חדשה לניהול מידע על מפונים לבצע השוואת חלופות (הקמה חדשה מול פיתוח המערכת הקיימת), ולפתח מערכות כאלה בתקופות הפוגה.",
+      "directed_to": ["ORG-PMO", "ORG-MOIN", "NEW:מערך הדיגיטל הלאומי"],
+      "addresses": ["F7"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 11,
+      "quote": "יש לבצע הליך השוואה בין חלופות: חלופת ההקמה של המערכת החדשה למול החלופה של המשך שימוש"
+    },
+    {
+      "key": "R6",
+      "action_he": "לעדכן את טופס בקשת מענק האכלוס כך שיכלול את יישוב השהייה, להעביר ליחד גם מידע על ילדים, ולעגן את הדרישה בהסכם משרד האוצר עם הביטוח הלאומי.",
+      "directed_to": ["ORG-NII", "ORG-NEMA", "ORG-MOF"],
+      "addresses": ["F12"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 11,
+      "quote": "על המוסד לביטוח לאומי לעדכן את הטופס לבקשת מענק אכלוס, כך שיכלול שאלה על היישוב שבו שוהה האדם הפונה"
+    },
+    {
+      "key": "R7",
+      "action_he": "להפיק לקחים כך שבחירום עתידי תפעל מיד מערכת מידע ממשלתית רציפה לאיסוף וניהול מידע על מפונים ומתפנים, בלי תלות במתווה הקליטה.",
+      "directed_to": ["ORG-PMO", "ORG-NEMA"],
+      "addresses": ["F1", "F3", "F14"],
+      "intervention_type": ["PREVENT", "BACKUP"],
+      "urgency": "HIGH",
+      "page": 12,
+      "quote": "תפעל מערכת מידע ממשלתית, באופן מיידי, בצורה עקבית, רציפה ויעילה כדי לאסוף, לאגם, לנהל ולהציג את המידע"
+    },
+    {
+      "key": "R8",
+      "action_he": "לבחון הקמת מערכת אחודה שתקלוט פרטי מפונים ותשמש גם למיצוי זכויות, ובינתיים לדייק את המצג לציבור על יכולות יחד ולהבהיר שדיווח בה אינו מחליף מילוי טפסים לגופים אחרים.",
+      "directed_to": ["NEW:מערך הדיגיטל הלאומי"],
+      "addresses": ["F8", "F14"],
+      "intervention_type": ["MITIGATE"],
+      "urgency": "MEDIUM",
+      "page": 12,
+      "quote": "לעדכן את הניסוח המציג את מערכת יחד לציבור כך שישקף נאמנה את מה שיש באפשרותה לספק וגם את מה שלא"
+    },
+    {
+      "key": "R9",
+      "action_he": "לפרסם בפומבי נתונים כלליים ממערכות יחד ואמו״ן על היקף המפונים והמתפנים ומאפייניהם, כדי לחזק אמון הציבור.",
+      "directed_to": ["NEW:מערך הדיגיטל הלאומי"],
+      "addresses": ["F9"],
+      "intervention_type": ["DETECT"],
+      "urgency": "LOW",
+      "page": 12,
+      "quote": "מן הראוי לפרסם בפומבי מידע המבוסס על נתונים שבמערכת יחד או במערכת אמו\"ן"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "מערך הדיגיטל הלאומי יזם והקים את מערכת יחד מיד עם תחילת המלחמה כדי לרכז מידע על מפונים ומתפנים.",
+      "orgs": ["NEW:מערך הדיגיטל הלאומי"],
+      "page": 10,
+      "quote": "יש לראות בחיוב את היוזמה וההירתמות של מערך הדיגיטל עם תחילת המלחמה"
+    },
+    {
+      "statement_he": "מערך הדיגיטל השלים פרטים חסרים (מספרי זהות וגילי ילדים) שלא הועברו מהביטוח הלאומי על מפונים בקהילה.",
+      "orgs": ["NEW:מערך הדיגיטל הלאומי"],
+      "page": 10,
+      "quote": "עוד יש לראות בחיוב, את פעולותיו של מערך הדיגיטל להשלמת פרטי המידע שלא נכללו"
+    }
+  ],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "בדוח על מלחמת לבנון השנייה (2007) התריע המבקר על הצורך במערך ממוחשב לניהול מעקב וקשר עם מפונים בחירום.",
+      "year": 2007,
+      "by": "ORG-SCO",
+      "acted_upon": "PARTIAL",
+      "page": 3,
+      "quote": "התריע מבקר המדינה דאז על הצורך בהקמת מערך ממוחשב לניהול מעקב וקשר עם מפונים בשעת חירום"
+    }
+  ],
+  "assumptions": [
+    {
+      "key": "A1",
+      "statement_he": "ההיערכות התקשובית הניחה שמפונים יגיעו בעיקר למתקני קליטה מקומיים לפי ״מלון אורחים״, ולא לבתי מלון ולא כמתפנים עצמאיים בהיקף כרבע מיליון.",
+      "page": 5,
+      "quote": "עם עדיפות ראשונה לקליטה במתקנים מקומיים"
+    }
+  ],
+  "legal_bases": [
+    {"ref_he": "החלטת ממשלה ״מלון אורחים״ (קליטה של עד 300,000 תושבים במתקני קליטה)", "basis_type": "GOV_DECISION", "year": 2012, "page": 5},
+    {"ref_he": "החלטת ממשלה 950 (12.10.23) - רח״ל אחראית לניהול קליטת המפונים בבתי המלון (OCR לא ודאי)", "basis_type": "GOV_DECISION", "year": 2023, "page": 6},
+    {"ref_he": "חוק הגנת הפרטיות - רישום מאגר מידע והעברת מידע בין גופים ציבוריים", "basis_type": "PRIMARY_LAW", "year": null, "page": 7}
+  ],
+  "systems": [
+    {"name_he": "תיבת נח", "operated_by": "ORG-MOIN", "issue_he": "לא הופעלה עם פרוץ המלחמה, לא נרשם מאגר מידע, הופעלה על ידי פקע״ר עשרה ימים וכיסתה כ-13% מהמפונים בבתי המלון", "page": 6},
+    {"name_he": "יחד (מערך הדיגיטל הלאומי)", "operated_by": "NEW:מערך הדיגיטל הלאומי", "issue_he": "הושקה כשלושה שבועות אחרי פרוץ המלחמה; מידע חלקי, מבוסס שאלונים, והעברה מאוחרת למשרדים ולרשויות", "page": 8},
+    {"name_he": "אמו״ן (מערך הדיגיטל הלאומי)", "operated_by": "NEW:מערך הדיגיטל הלאומי", "issue_he": "נתונים כמותיים רב-תחומיים שנבדלו בכ-300% מנתוני יחד על מפונים במלונות", "page": 4}
+  ],
+  "programs": [
+    {"name_he": "מלון אורחים", "owner": "ORG-NEMA", "budget_nis": null, "page": 5}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "מערכת מידע על מפונים חייבת להיות מוכנה, עם מאגר מידע רשום וסמכות חוקית לחייב דיווח, לפני האירוע ולא להיבנות תוך כדי פינוי.", "from": ["F1", "F3", "F5", "F8"]},
+    {"key": "L2", "statement_he": "יש להסדיר מראש מנגנון מקוצר להעברת מידע אישי בין משרדים ורשויות בחירום, כדי שהשירות לתושב לא יתעכב.", "from": ["F10", "F13"]},
+    {"key": "L3", "statement_he": "בכל ערוצי השהייה (מלונות וקהילה) צריך לאסוף נתוני מיקום מהמקור, גם לצורך בקרה כספית בזמן אמת.", "from": ["F11", "F12"]}
+  ]
+}

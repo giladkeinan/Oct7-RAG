@@ -1,0 +1,268 @@
+{
+  "unit": "ברוקדייל - סקר לאומי מתמשך על בריאות הנפש במלחמה",
+  "review": {
+    "review_type": "RESEARCH",
+    "issuer": "ORG-JDC",
+    "published_at": "2025",
+    "audit_period": "01.2024–10.2024",
+    "summary_he": "סקר אינטרנטי מייצג של כ-2,700 משיבים בשלוש נקודות זמן (ינואר, מאי ואוקטובר 2024) שבדק שיעורי תסמיני דיכאון, חרדה ופוסט-טראומה, גורמי סיכון ודפוסי פנייה לטיפול. נמצא שאחרי ירידה בחצי השנה הראשונה חלה עלייה בשיעור חוצי הסף הקליני, ושחלק ניכר מהנזקקים אינם מקבלים טיפול.",
+    "domains": ["MENTAL_HEALTH", "HEALTH"],
+    "audited_orgs": ["ORG-HMO", "ORG-MOH"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "41% מהמשיבים חצו סף קליני בתסמין אחד או יותר (דיכאון, חרדה, פוסט-טראומה) בינואר 2024, 32% במאי 2024 ו-35% באוקטובר 2024, שיעורים גבוהים מהמוכר בספרות הבין-לאומית ובמצב שלפני המלחמה.",
+      "finding_type": "OTHER",
+      "severity": "HIGH",
+      "layer": 5,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["ORG-MOH"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["MENTAL_HEALTH"],
+      "figures": [
+        {"value": 41, "unit": "PERCENT", "measure_he": "חוצי סף קליני בתסמין כלשהו, מדידה ראשונה", "as_of": "2024-01"},
+        {"value": 32, "unit": "PERCENT", "measure_he": "חוצי סף קליני בתסמין כלשהו, מדידה שנייה", "as_of": "2024-05"},
+        {"value": 35, "unit": "PERCENT", "measure_he": "חוצי סף קליני בתסמין כלשהו, מדידה שלישית", "as_of": "2024-10"}
+      ],
+      "repeat_of": null,
+      "page": 22,
+      "quote": "בסך הכול 41% מכלל המשיבים חצו סף קליני לתסמין כלשהו"
+    },
+    {
+      "key": "F2",
+      "statement_he": "בין המדידה השנייה לשלישית חלה עלייה מובהקת בשיעור חוצי הסף בפוסט-טראומה ובדיכאון, אחרי ירידה בין המדידה הראשונה לשנייה.",
+      "finding_type": "OTHER",
+      "severity": "MEDIUM",
+      "layer": 5,
+      "gap_type": null,
+      "phase": null,
+      "orgs": [],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["MENTAL_HEALTH"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 21,
+      "quote": "נרשמה עלייה מובהקת בשיעור חוצי הסף בשאלון פוסט-טראומה ובשאלון הדיכאון"
+    },
+    {
+      "key": "F3",
+      "statement_he": "כחמישית מהמשיבים דיווחו על פגיעה חמורה בתפקוד היום-יומי בשל מצבם הנפשי; בקרב חוצי סף גבוה בתסמין כלשהו 59% דיווחו כך.",
+      "finding_type": "OTHER",
+      "severity": "HIGH",
+      "layer": 5,
+      "gap_type": null,
+      "phase": null,
+      "orgs": [],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["MENTAL_HEALTH"],
+      "figures": [
+        {"value": 59, "unit": "PERCENT", "measure_he": "פגיעה חמורה בתפקוד בקרב חוצי סף גבוה", "as_of": "2024-10"},
+        {"value": 4, "unit": "PERCENT", "measure_he": "פגיעה חמורה בתפקוד בקרב מי שלא חצו סף", "as_of": "2024-10"}
+      ],
+      "repeat_of": null,
+      "page": 24,
+      "quote": "דיווחו על פגיעה חמורה בתפקוד היום-יומי בשל המצב הנפשי"
+    },
+    {
+      "key": "F4",
+      "statement_he": "נשים, צעירים, ערבים, בעלי הכנסה נמוכה מאוד, מי שנחשפו בעצימות גבוהה ומי שדיווחו על יכולת נמוכה להתמודד חצו סף קליני ודיווחו על פגיעה בתפקוד בשיעורים גבוהים יותר; חשיפה אישית בעצימות גבוהה מעלה את הסיכוי פי 1.9.",
+      "finding_type": "OTHER",
+      "severity": "MEDIUM",
+      "layer": 5,
+      "gap_type": null,
+      "phase": null,
+      "orgs": [],
+      "places": ["יישובי קו העימות בדרום"],
+      "population_groups": ["VICTIMS_AND_BEREAVED", "RESIDENTS_SOUTH", "BEDOUIN"],
+      "domains": ["MENTAL_HEALTH"],
+      "figures": [
+        {"value": 1.9, "unit": "COUNT", "measure_he": "פי כמה עולה הסיכוי לחצות סף בחשיפה אישית בעצימות גבוהה", "as_of": "2024-10"},
+        {"value": 2.2, "unit": "COUNT", "measure_he": "פי כמה עולה הסיכוי בקרב נשים", "as_of": "2024-10"}
+      ],
+      "repeat_of": null,
+      "page": 28,
+      "quote": "נשים, צעירים, ערבים, מי שאינם בזוגיות ומי"
+    },
+    {
+      "key": "F5",
+      "statement_he": "יכולת נמוכה להתמודד עם המצב היא המנבא החזק ביותר לחציית סף קליני (פי 5.5), להחמרה ולאי-החלמה; שיעור הערכת יכולת גבוהה ירד במדידה השלישית.",
+      "finding_type": "OTHER",
+      "severity": "MEDIUM",
+      "layer": 6,
+      "gap_type": null,
+      "phase": null,
+      "orgs": [],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["MENTAL_HEALTH"],
+      "figures": [
+        {"value": 5.5, "unit": "COUNT", "measure_he": "פי כמה עולה הסיכוי לחצות סף בקרב מי שדיווחו על יכולת נמוכה להתמודד", "as_of": "2024-10"}
+      ],
+      "repeat_of": null,
+      "page": 33,
+      "quote": "יכולת נמובה להתמודד עם המצב (פי 5.5)"
+    },
+    {
+      "key": "F6",
+      "statement_he": "יותר משיבים ערבים מיהודים חצו סף קליני בכל נקודות הזמן, וחלק מהפער נותר גם במדגם מתואם בפוסט-טראומה.",
+      "finding_type": "GAP_INEQUITY",
+      "severity": "MEDIUM",
+      "layer": 5,
+      "gap_type": null,
+      "phase": null,
+      "orgs": [],
+      "places": [],
+      "population_groups": ["BEDOUIN"],
+      "domains": ["MENTAL_HEALTH"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 31,
+      "quote": "יותר משיבים ערבים ממשיבים יהודים חצו סף"
+    },
+    {
+      "key": "F7",
+      "statement_he": "רוב חוצי הסף במדידה הראשונה לא חזרו לנורמה במדידה השלישית; 75% מחוצי הסף במדידה השלישית חצו גם במדידה הראשונה.",
+      "finding_type": "OTHER",
+      "severity": "MEDIUM",
+      "layer": 5,
+      "gap_type": null,
+      "phase": null,
+      "orgs": [],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["MENTAL_HEALTH"],
+      "figures": [
+        {"value": 75, "unit": "PERCENT", "measure_he": "חוצי סף במדידה השלישית שחצו גם במדידה הראשונה", "as_of": "2024-10"}
+      ],
+      "repeat_of": null,
+      "page": 26,
+      "quote": "מבין סך חוצי הסף הקליני ב13ז, 75% חצו גם ב1ז"
+    },
+    {
+      "key": "F8",
+      "statement_he": "26% מהמשיבים קיבלו מענה טיפולי כלשהו במהלך השנה הראשונה למלחמה, ו-44% מחוצי הסף; רק 45% ממי שדיווחו על דיכאון חמור קיבלו טיפול.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-HMO", "ORG-MOH"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["MENTAL_HEALTH", "HEALTH"],
+      "figures": [
+        {"value": 26, "unit": "PERCENT", "measure_he": "משיבים שקיבלו מענה טיפולי באחת או יותר מנקודות הזמן", "as_of": "2024-10"},
+        {"value": 44, "unit": "PERCENT", "measure_he": "חוצי סף שקיבלו מענה טיפולי (OCR לא ודאי)", "as_of": "2024-10"},
+        {"value": 45, "unit": "PERCENT", "measure_he": "מדווחים על דיכאון חמור שקיבלו טיפול", "as_of": "2024-10"}
+      ],
+      "repeat_of": null,
+      "page": 43,
+      "quote": "רק 45% ו-36% מבין מי שדיווחו על תסמינים בדרגה חמורה"
+    },
+    {
+      "key": "F9",
+      "statement_he": "61% ממי שדיווחו על פגיעה חמורה בתפקוד ו-72% ממי שדיווחו על פגיעה בינונית לא קיבלו טיפול; כמחצית מהם חשו צורך אך לא פנו.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-HMO"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["MENTAL_HEALTH"],
+      "figures": [
+        {"value": 61, "unit": "PERCENT", "measure_he": "פגיעה חמורה בתפקוד שלא קיבלו טיפול", "as_of": "2024-10"},
+        {"value": 72, "unit": "PERCENT", "measure_he": "פגיעה בינונית בתפקוד שלא קיבלו טיפול", "as_of": "2024-10"}
+      ],
+      "repeat_of": null,
+      "page": 45,
+      "quote": "לא קיבלו טיפול"
+    },
+    {
+      "key": "F10",
+      "statement_he": "שיעור המדווחים על צורך בטיפול נותר כ-33% בכל נקודות הזמן; חלק ניכר ממי שחשו צורך ולא פנו ציינו חסמי נגישות: זמני המתנה, מחיר או מרחק; רק 13% ציינו שאיש צוות רפואי יזם שיחה על מצבם הנפשי.",
+      "finding_type": "GAP_RECEPTION_CAPACITY",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-HMO", "ORG-MOH"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["MENTAL_HEALTH", "HEALTH"],
+      "figures": [
+        {"value": 33, "unit": "PERCENT", "measure_he": "מדווחים על צורך בטיפול נפשי בכל נקודות הזמן", "as_of": "2024"},
+        {"value": 13, "unit": "PERCENT", "measure_he": "מדווחים שאיש צוות רפואי יזם שיחה על מצבם הנפשי (סקר אחר)", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 52,
+      "quote": "שיעור המדווחים על צורך בטיפול הוא כ-33% בכל נקודות הזמן"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "להיערך להתגברות הביקוש לטיפול בקרב חוצי סף קליני, ולהגביר את ההשקעה בגיוס מטפלים למערכת הבריאות הציבורית, משום שעלות וזמני המתנה הם חסמי פנייה.",
+      "directed_to": ["ORG-MOH", "ORG-HMO"],
+      "addresses": ["F8", "F10"],
+      "intervention_type": ["MITIGATE", "BACKUP"],
+      "urgency": "HIGH",
+      "page": 59,
+      "quote": "יש להיערך להתגברות צורכי האוכלוסייה בטיפול"
+    },
+    {
+      "key": "R2",
+      "action_he": "להמשיך במגמת ריבוד המענים במרפאות הקהילה, על ידי רופא משפחה ומאמן חוסן, ולהציע אפשרויות מענה באופן יזום לאוכלוסיות שנמנעות מלפנות.",
+      "directed_to": ["ORG-HMO", "ORG-MOH", "ORG-RESILIENCE"],
+      "addresses": ["F9", "F10"],
+      "intervention_type": ["DETECT", "MITIGATE"],
+      "urgency": "MEDIUM",
+      "page": 59,
+      "quote": "מומלץ להמשיך במגמת ריבוד המענים, בפרט במרפאות הקהילה"
+    },
+    {
+      "key": "R3",
+      "action_he": "לכוון התערבויות יזומות לאוכלוסיות בסיכון שאינן נוטות להחלים, ובפרט למי שנחשפו אישית בעצימות גבוהה.",
+      "directed_to": ["ORG-HMO", "ORG-MOH"],
+      "addresses": ["F4", "F7"],
+      "intervention_type": ["DETECT", "MITIGATE"],
+      "urgency": "HIGH",
+      "page": 59,
+      "quote": "פנייה יזומה לאוכלוסיות בסיכון"
+    },
+    {
+      "key": "R4",
+      "action_he": "לעודד צוות רפואי ליזום שיחה על מצב נפשי, להמשיך בתשאול על דיווח עצמי של יכולת התמודדות, ולבחון מאמץ חוסן ארוך-טווח לאוכלוסיות עם מעגלי תמיכה מוחלשים, כגון ערבים ונשים צעירות.",
+      "directed_to": ["ORG-HMO", "ORG-MOH"],
+      "addresses": ["F5", "F6", "F10"],
+      "intervention_type": ["DETECT", "PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 60,
+      "quote": "מומלץ לעודד צוות רפואי ליזום שיחה על מצב נפשי"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "בעקבות ממצאי המחקר החלה כללית בפנייה יזומה לאלפי מטופלים בשבוע ובהפניה להתערבות במקרי חציית סף קליני.",
+      "orgs": ["ORG-HMO"],
+      "page": 54,
+      "quote": "החלו בשירותי בריאות כללית במהלך של פנייה יזומה לאלפי"
+    }
+  ],
+  "prior_warnings": [],
+  "assumptions": [],
+  "legal_bases": [],
+  "systems": [],
+  "programs": [
+    {"name_he": "הפרויקט הדיגיטלי של כללית לפנייה יזומה לאוכלוסיות בסיכון", "owner": "ORG-HMO", "budget_nis": null, "page": 59}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "מצוקה נפשית אחרי טראומה לאומית מתמשכת ולא נעלמת בחלוף חצי שנה, ולכן נדרשת היערכות ארוכת טווח למענה, כולל פנייה יזומה לקבוצות בסיכון.", "from": ["F1", "F2", "F7", "F8"]}
+  ]
+}

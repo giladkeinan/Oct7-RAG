@@ -1,0 +1,586 @@
+{
+  "unit": "2026-Swords-of-Iron-102",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": "2026",
+    "audit_period": "12.2024–08.2025",
+    "summary_he": "מבקר המדינה בדק את המענה השיקומי של משרד הבריאות ושל אגף השיקום במשרד הביטחון לפצועי מלחמת חרבות ברזל. נמצאו מחסור בכוח אדם ובתקנים, היעדר מידע ממוחשב ותפיסת הפעלה לחירום במשרד הבריאות, וליקויים באגף השיקום בעיכוב ועדות רפואיות, בהכרה, בתשלומים ובמערכות המידע.",
+    "domains": ["HEALTH", "REHABILITATION", "VICTIMS_COMPENSATION", "INFORMATION_SYSTEMS", "EMERGENCY_MANAGEMENT"],
+    "audited_orgs": ["ORG-MOH", "ORG-MOD", "ORG-IDF", "ORG-NII"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "ערב 7 באוקטובר היה מחסור של אלפי עובדים בפיזיותרפיה, בקלינאות תקשורת ובריפוי בעיסוק בשירות הציבורי, ותקני בתי החולים לא סיפקו את צורכי האוכלוסייה גם בשגרה.",
+      "finding_type": "GAP_WORKFORCE",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOH"],
+      "places": [],
+      "population_groups": ["WOUNDED"],
+      "domains": ["HEALTH", "REHABILITATION"],
+      "figures": [
+        {"value": 1947, "unit": "PERSONS", "measure_he": "מחסור בפיזיותרפיסטים בשנת 2020 לפי הערכת צוות בין-משרדי (OCR לא ודאי)", "as_of": "2020"},
+        {"value": 200, "unit": "PERSONS", "measure_he": "מחסור מינימלי ברופאי שיקום לפי יו\"ר איגוד רופאי השיקום", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "ערב שבעה באוקטובר היה מחסור של אלפי עובדים במקצועות - פיזיותרפיה, קלינאות"
+    },
+    {
+      "key": "F2",
+      "statement_he": "תקן כוח האדם במחלקות השיקום נקבע בחוזר משרד הבריאות משנת 2004, אינו הולם את הצרכים העדכניים, ולא עודכן עד דצמבר 2025 והמשרד לא הקצה משאבים לתקן חדש.",
+      "finding_type": "GAP_PLAN_OUTDATED",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "STALE",
+      "phase": null,
+      "orgs": ["ORG-MOH"],
+      "places": [],
+      "population_groups": ["WOUNDED"],
+      "domains": ["HEALTH", "REHABILITATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "תקן כוח האדם שנקבע בחוזר משרד הבריאות משנת 2004 אינו הולם את הצרכים העדכניים"
+    },
+    {
+      "key": "F3",
+      "statement_he": "ריכוז הפצועים בשיבא (כ-47% מהמאושפזים בשיקום) הוביל לקשר הפוך בין מספר הפצועים לבין מספר הטיפולים היומי הממוצע לפצוע, ובינואר 2024 ירד מספר הטיפולים מתחת לסטנדרט.",
+      "finding_type": "GAP_RECEPTION_CAPACITY",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOH"],
+      "places": ["שיבא"],
+      "population_groups": ["WOUNDED"],
+      "domains": ["HEALTH", "REHABILITATION"],
+      "figures": [
+        {"value": 1660, "unit": "PERSONS", "measure_he": "פצועים שאושפזו במחלקות שיקום באוקטובר 2023 - יולי 2025", "as_of": "2025-07"},
+        {"value": 47, "unit": "PERCENT", "measure_he": "משיעור המאושפזים בשיקום שאושפזו בשיבא", "as_of": "2025-07"},
+        {"value": 72, "unit": "PERCENT", "measure_he": "פצועים שאושפזו בשלושה בתי חולים במרכז הארץ", "as_of": "2025-07"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "קשר סטטיסטי הפוך בין מספר פצועי המלחמה שאושפזו בשיבא ובין מספר הטיפולים היומי"
+    },
+    {
+      "key": "F4",
+      "statement_he": "פצועים שגרו רחוק מבית החולים (מעל שעת נסיעה) אושפזו בשיבא בשיעור גבוה בהרבה מאלה שגרו קרוב, אף שיש יתרון בשיקום בסמוך למקום המגורים.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": null,
+      "orgs": ["ORG-MOH", "ORG-IDF", "ORG-MOD"],
+      "places": ["שיבא"],
+      "population_groups": ["WOUNDED"],
+      "domains": ["HEALTH", "REHABILITATION"],
+      "figures": [
+        {"value": 64, "unit": "PERCENT", "measure_he": "שיעור המאושפזים בשיבא בשיקום באשפוז בקרב הגרים מעל שעת נסיעה", "as_of": null},
+        {"value": 49, "unit": "PERCENT", "measure_he": "שיעור המאושפזים בשיבא בשיקום באשפוז בקרב הגרים עד חצי שעת נסיעה", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "שיעור המאושפזים בשיבא בקרב פצועי המלחמה הגרים רחוק מבית החולים (מעל שעת"
+    },
+    {
+      "key": "F5",
+      "statement_he": "לבתי החולים, לצה\"ל ולמשרד הביטחון אין הוראות למסירת מידע לפצועים על כל אפשרויות השיקום, וגם לא היה מידע כתוב; חלק מהפצועים בחרו מחלקה לפי המלצות חברים.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOH", "ORG-IDF", "ORG-MOD"],
+      "places": [],
+      "population_groups": ["WOUNDED"],
+      "domains": ["HEALTH", "REHABILITATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "המסדירות את פעולותיהם למסירת מידע לפצועים על כל אפשרויות השיקום העומדות בפניהם,"
+    },
+    {
+      "key": "F6",
+      "statement_he": "שיבא המיר שתי מחלקות פנימיות-גריאטריות למחלקות שיקום ללא אישור חטיבת הרפואה ובלי ידיעת אגף גריאטריה; הדבר פגע באוכלוסייה המבוגרת ובבקרת המשרד.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOH"],
+      "places": ["שיבא"],
+      "population_groups": ["ELDERLY", "WOUNDED"],
+      "domains": ["HEALTH"],
+      "figures": [
+        {"value": 72, "unit": "BEDS", "measure_he": "מיטות פנימיות-גריאטריות בשיבא שהוסבו למחלקות שיקום (OCR לא ודאי)", "as_of": "2023-10"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "להסיט כוח אדם, ללא אישור חטיבת הרפואה. שיבא המיר שתי מחלקות פנימיות-גריאטריות"
+    },
+    {
+      "key": "F7",
+      "statement_he": "במשך חודשים רבים לאחר פרוץ המלחמה לא הייתה לאגף שיקום במשרד הבריאות תשתית ממוחשבת למידע על תפוסה; הנתונים נאספו בטלפון ובקובצי אקסל שנדרסו ולא נשמרו.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "HIGH",
+      "layer": 4,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOH"],
+      "places": [],
+      "population_groups": ["WOUNDED"],
+      "domains": ["HEALTH", "INFORMATION_SYSTEMS"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "לאחר פרוצ המלחמה לא הייתה לאגף שיקום במשרד הבריאות תשתית"
+    },
+    {
+      "key": "F8",
+      "statement_he": "לאגף שיקום במשרד הבריאות אין מידע על זמני המתנה למחלקות ולמסגרות שיקום יום ועל מספר הטיפולים שניתנים בפועל (התיעוד ידני), ולכן אי אפשר לנהל ולווסת עומסים.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "HIGH",
+      "layer": 4,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOH"],
+      "places": [],
+      "population_groups": ["WOUNDED"],
+      "domains": ["HEALTH", "INFORMATION_SYSTEMS"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "אודות זמני ההמתנה למחלקות השיקום ומסגרות שיקום היום. הדבר מונע ניהול מיטבי"
+    },
+    {
+      "key": "F9",
+      "statement_he": "למשרד הבריאות אין תפיסת הפעלה כתובה ולא תוכנית אופרטיבית לניהול מערך השיקום בחירום עם נפגעים רבים.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "CRITICAL",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOH"],
+      "places": [],
+      "population_groups": ["WOUNDED"],
+      "domains": ["HEALTH", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "בעלי משמעות לאומית, למשרד הבריאות אין תפיסת הפעלה כתובה לניהול מערך השיקום"
+    },
+    {
+      "key": "F10",
+      "statement_he": "מדיניות 'שיקום תחילה' דחתה את הוועדות הרפואיות, ועד אוגוסט 2025 לא החל האגף לזמן את כלל הפצועים; הדבר מעכב הטבות, יוצר אי ודאות לגבי החזר מקדמות ומעמיס על מחוזות האגף.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-MOD"],
+      "places": [],
+      "population_groups": ["WOUNDED", "RESERVISTS"],
+      "domains": ["REHABILITATION", "VICTIMS_COMPENSATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "עדיין לא התחיל האגף לקבוע ועדות רפואיות לכלל אוכלוסיית פצועי מלחמת חרבות"
+    },
+    {
+      "key": "F11",
+      "statement_he": "אגף השיקום לא קבע יעדים ומדדים מדידים לאפקטיביות של חטיבת קשרי הלקוחות (תקן 48 עובדים), ולכן לא ניתן למדוד עלות מול תועלת.",
+      "finding_type": "UNMEASURABLE_CRITERION",
+      "severity": "MEDIUM",
+      "layer": 9,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOD"],
+      "places": [],
+      "population_groups": ["WOUNDED"],
+      "domains": ["REHABILITATION"],
+      "figures": [
+        {"value": 48, "unit": "COUNT", "measure_he": "תקן עובדים בחטיבת קשרי לקוחות", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "אגף השיקום במשרד הביטחון לא קבע יעדים ומדדים כמותיים ואיכותיים מדידים לבחינת"
+    },
+    {
+      "key": "F12",
+      "statement_he": "פצועים רבים אינם מכירים את זכויותיהם במלואן ונסמכים על מידע מפה לאוזן; בסקר יוני 2024 כ-80% מכירים את זכויותיהם במידה בינונית ומטה, ו-167 נכים זכאים להחזר שכר דירה אינם מקבלים אותו.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-MOD"],
+      "places": [],
+      "population_groups": ["WOUNDED", "RESERVISTS"],
+      "domains": ["REHABILITATION", "VICTIMS_COMPENSATION"],
+      "figures": [
+        {"value": 80, "unit": "PERCENT", "measure_he": "פצועים המכירים את זכויותיהם במידה בינונית ומטה (סקר יוני 2024)", "as_of": "2024-06"},
+        {"value": 167, "unit": "PERSONS", "measure_he": "נכי צה\"ל זכאים להחזר הוצאות שכר דירה שאינם מקבלים אותו (OCR לא ודאי)", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "פצועים רבים ממלחמת חרבות ברזל היא שהם אינם מכירים את זכויותיהם באופן מלא, והם"
+    },
+    {
+      "key": "F13",
+      "statement_he": "במאי 2025 כ-7,000 מתוך כ-26,000 בקשות להכרה כנכי צה\"ל (27%) טרם נקבע סטטוס, וכ-2,200 מהן בטיפול יותר משנה, פי שלושה מהמועד המרבי שקבע האגף.",
+      "finding_type": "GAP_DECISION_LATENCY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOD"],
+      "places": [],
+      "population_groups": ["WOUNDED", "RESERVISTS"],
+      "domains": ["REHABILITATION", "VICTIMS_COMPENSATION"],
+      "figures": [
+        {"value": 26000, "unit": "COUNT", "measure_he": "בקשות להכרה כנכי צה\"ל שהוגשו על ידי פצועי המלחמה", "as_of": "2025-05"},
+        {"value": 7000, "unit": "COUNT", "measure_he": "בקשות שטרם נקבע סטטוס ההכרה שלהן (27%)", "as_of": "2025-05"},
+        {"value": 2200, "unit": "COUNT", "measure_he": "בקשות בטיפול יותר משנה (כ-8%) (OCR לא ודאי)", "as_of": "2025-05"}
+      ],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "שטרם נקבע סטטוס ההכרה שלהן, כ-7,200 מהן נמצאות בטיפול של יחידת ההכרה יותר משנה"
+    },
+    {
+      "key": "F14",
+      "statement_he": "ההחלטה לדחות בשנה את הטיפול בבקשות הכרה של פצועי נפש אינה מופיעה בנוהל השירות ובאתר האגף.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOD"],
+      "places": [],
+      "population_groups": ["WOUNDED", "RESERVISTS"],
+      "domains": ["MENTAL_HEALTH", "REHABILITATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "עוד עלה כי החלטת אגף השיקום במשרד הביטחון לדחות בשנה את הטיפול בבקשות של"
+    },
+    {
+      "key": "F15",
+      "statement_he": "פרויקט המחשוב 'שער הכניסה' לאוטומציה של הכרה, ועדות רפואיות ותגמולים עוכב יותר משנה ולא הסתיים באוקטובר 2025, חרף הנחיות חוזרות של מנכ\"ל משרד הביטחון.",
+      "finding_type": "GAP_PLAN_OUTDATED",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOD"],
+      "places": [],
+      "population_groups": ["WOUNDED"],
+      "domains": ["INFORMATION_SYSTEMS", "REHABILITATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "כמה פעמים ובסך הכול סיום הפרויקט עוכב יותר משנה, והוא טרם הסתיים נכון לאוקטובר"
+    },
+    {
+      "key": "F16",
+      "statement_he": "ניהול ועדות רפואיות נעשה במערכת שאינה עונה על הצרכים, ואין מערכת לוועדות רפואיות עליונות; תהליך קביעת הנכות הסופית לאלפי נכים עלול להימשך זמן רב.",
+      "finding_type": "MISSING_CAPABILITY_OR_REQUIREMENT",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOD"],
+      "places": [],
+      "population_groups": ["WOUNDED"],
+      "domains": ["INFORMATION_SYSTEMS", "REHABILITATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "של ועדות רפואיות ביחידת הוועדות הרפואיות נעשה במערכת מחשובית שאינה עונה על"
+    },
+    {
+      "key": "F17",
+      "statement_he": "האגף אינו מיידע נכים ובני משפחות על כך שבחירה בתשלום ישיר לחשבון שוללת הפרשות סוציאליות (כ-30% מהשכר, עד כ-62 מיליון ש\"ח ב-2024).",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOD"],
+      "places": [],
+      "population_groups": ["WOUNDED"],
+      "domains": ["VICTIMS_COMPENSATION", "REHABILITATION"],
+      "figures": [
+        {"value": 62000000, "unit": "NIS", "measure_he": "הערכת הסכום המרבי של זכויות סוציאליות שלא שולמו בשנת 2024", "as_of": "2024"},
+        {"value": 30, "unit": "PERCENT", "measure_he": "שיעור הזכויות הסוציאליות מהשכר", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 11,
+      "quote": "אגף השיקום במשרד הביטחון אינו מיידע את נכי צה\"ל או את בני משפחותיהם בדבר המשמעויות"
+    },
+    {
+      "key": "F18",
+      "statement_he": "כ-74% מהחשבוניות לספקי אגף השיקום שולמו אחרי יותר מ-45 יום, בניגוד לחוק מוסר תשלומים לספקים; גם החזרי הוצאות לנכים מתעכבים.",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOD"],
+      "places": [],
+      "population_groups": ["WOUNDED"],
+      "domains": ["ECONOMY_BUDGET", "REHABILITATION"],
+      "figures": [
+        {"value": 74, "unit": "PERCENT", "measure_he": "חשבוניות ששולמו אחרי יותר מ-45 יום (כ-54,000 חשבוניות בממוצע שנתי) (OCR לא ודאי)", "as_of": "2025"},
+        {"value": 550000000, "unit": "NIS", "measure_he": "סכום החשבוניות שאוחרו בממוצע שנתי (OCR לא ודאי)", "as_of": "2025"}
+      ],
+      "repeat_of": null,
+      "page": 11,
+      "quote": "היה מספר החשבוניות ששולמו לאחר יותר מ-45 יום"
+    },
+    {
+      "key": "F19",
+      "statement_he": "אגף שיקום נכים אינו מקיים בקרה על קיום ואיכות הליווי בתגמול ואינו דורש הכשרה למלווה; בשנת 2024 עלות הליווי בתגמול הגיעה לכ-309 מיליון ש\"ח.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "MEDIUM",
+      "layer": 9,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOD"],
+      "places": [],
+      "population_groups": ["WOUNDED", "DISABILITY"],
+      "domains": ["REHABILITATION", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 309000000, "unit": "NIS", "measure_he": "עלות ליווי בתגמול בשנת 2024", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 12,
+      "quote": "כאשר נכה צה\"ל בוחר בליווי בתגמול אגף שיקום נכים אינו מקיים בקרה על הליווי בפועלועל"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "לעדכן בהקדם את תקן כוח האדם במחלקות השיקום, כולל המשאבים הנדרשים, ולפרסם חוזר 'אמות מידה לשיקום רפואי בישראל'.",
+      "directed_to": ["ORG-MOH"],
+      "addresses": ["F1", "F2"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 13,
+      "quote": "כי משרד הבריאות יעדכן בהקדם את התקן הנדרש לכוח האדם המטפל במחלקות"
+    },
+    {
+      "key": "R2",
+      "action_he": "לקבוע הוראות למסירת מידע לפצועים על אפשרויות השיקום, כולל מחלקות סמוכות למגורים, ולידע אותם בכתב.",
+      "directed_to": ["ORG-MOH", "ORG-IDF", "ORG-MOD"],
+      "addresses": ["F4", "F5"],
+      "intervention_type": ["PREVENT", "MITIGATE"],
+      "urgency": "HIGH",
+      "page": 13,
+      "quote": "כי משרד הבריאות, בתי החולים, צה\"ל ומשרד הביטחון יקבעו הוראות להסדרת"
+    },
+    {
+      "key": "R3",
+      "action_he": "לוודא שהנחיות משרד הבריאות מיושמות, כך שמחלקות לא ייסגרו ללא אישור חטיבת הרפואה, ושיבא יפעל לפי הפקודה והתקנות.",
+      "directed_to": ["ORG-MOH"],
+      "addresses": ["F6"],
+      "intervention_type": ["DETECT", "PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 13,
+      "quote": "שמשרד הבריאות יוודא שהנחיותיו מיושמות כדי שלא יישנו מקרים שבהם מחלקות"
+    },
+    {
+      "key": "R4",
+      "action_he": "להשלים את הקמת המערכת הממוחשבת המקושרת למערכות בתי החולים בכלל מחלקות השיקום ומסגרות שיקום היום, כדי להעביר מידע על תפוסה.",
+      "directed_to": ["ORG-MOH"],
+      "addresses": ["F7"],
+      "intervention_type": ["DETECT"],
+      "urgency": "HIGH",
+      "page": 13,
+      "quote": "כי משרד הבריאות ישלים את ההקמה של המערכת הממוחשבת המקושרת למערכות"
+    },
+    {
+      "key": "R5",
+      "action_he": "לאסוף מבתי החולים מידע על ממתינים ועל צפי לשחרור כדי להעריך זמני המתנה, לשגרה ולחירום.",
+      "directed_to": ["ORG-MOH"],
+      "addresses": ["F8"],
+      "intervention_type": ["DETECT"],
+      "urgency": "MEDIUM",
+      "page": 13,
+      "quote": "מומלץ כי משרד הבריאות יאסוף מבתי החולים את המידע הרלוונטי בין היתר מרשומת המטופל,"
+    },
+    {
+      "key": "R6",
+      "action_he": "בתי החולים יפתחו תשתית להפקת דוחות ניהוליים על הטיפולים הניתנים למטופלים לשם בקרה וניצול מיטבי של משאבים.",
+      "directed_to": ["ORG-MOH"],
+      "addresses": ["F8"],
+      "intervention_type": ["DETECT"],
+      "urgency": "MEDIUM",
+      "page": 13,
+      "quote": "מומלץ כי בתי החולים יפתחו תשתית להפקת דוחות ניהוליים על הטיפולים הניתנים למטופלים"
+    },
+    {
+      "key": "R7",
+      "action_he": "אגף שיקום במשרד הבריאות יבנה תשתית לקבלת נתונים על מספר הטיפולים לכל מטופל, לוויסות עומס בחירום עם נפגעים רבים.",
+      "directed_to": ["ORG-MOH"],
+      "addresses": ["F3", "F8"],
+      "intervention_type": ["DETECT", "MITIGATE"],
+      "urgency": "MEDIUM",
+      "page": 13,
+      "quote": "מומלץ כי אגף שיקום במשרד הבריאות יבנה תשתית שתאפשר קבלת נתונים על מספר"
+    },
+    {
+      "key": "R8",
+      "action_he": "לגבש תפיסת הפעלה כתובה ותוכנית אופרטיבית לניהול מערך השיקום הלאומי בחירום עם נפגעים רבים, כולל תמריצים או הגבלות לבתי חולים עמוסים.",
+      "directed_to": ["ORG-MOH"],
+      "addresses": ["F3", "F9"],
+      "intervention_type": ["PREVENT", "MITIGATE"],
+      "urgency": "HIGH",
+      "page": 13,
+      "quote": "ומסגרות שיקום היום בעת חירום עם נפגעים רבים, מומלל כי הוא יגבש תפיסת הפעלה כתובה"
+    },
+    {
+      "key": "R9",
+      "action_he": "להתחיל בהקדם בזימון כלל פצועי המלחמה לוועדות רפואיות, גם בקצב איטי בתחילה, תוך הפקת לקחים.",
+      "directed_to": ["ORG-MOD"],
+      "addresses": ["F10", "F16"],
+      "intervention_type": ["RECOVER"],
+      "urgency": "HIGH",
+      "page": 14,
+      "quote": "נוכח המשמעויות של דחיית הוועדות הרפואיות מומלל כי אגף השיקום במשרד הביטחון"
+    },
+    {
+      "key": "R10",
+      "action_he": "לקבוע יעדים כמותיים ואיכותיים מדידים לחטיבת קשרי הלקוחות, כמו זמני טיפול בפנייה ושביעות רצון, ולבחון את אפקטיביותה.",
+      "directed_to": ["ORG-MOD"],
+      "addresses": ["F11"],
+      "intervention_type": ["DETECT"],
+      "urgency": "MEDIUM",
+      "page": 14,
+      "quote": "כי אגף השיקום במשרד הביטחון יקבע יעדים כמותיים ואיכותיים מדידים לבחינת"
+    },
+    {
+      "key": "R11",
+      "action_he": "לבחון את חוויית המשתמש באתר האגף ואת הסיבות לתחושת חוסר המידע, ולהאיץ פיתוח כלים פרואקטיביים מותאמים אישית כמו בינה מלאכותית או צ'טבוט.",
+      "directed_to": ["ORG-MOD"],
+      "addresses": ["F12"],
+      "intervention_type": ["MITIGATE"],
+      "urgency": "MEDIUM",
+      "page": 14,
+      "quote": "יבחן את חוויית המשתמש באתר שלו במרשתת,"
+    },
+    {
+      "key": "R12",
+      "action_he": "לפעול באופן אקטיבי ובסמוך להערכת דרגת הנכות לוודא מיצוי זכויות הפצועים, ולבקר את פעילות חטיבת קשרי הלקוחות בעדכון הנכים.",
+      "directed_to": ["ORG-MOD"],
+      "addresses": ["F12", "F17"],
+      "intervention_type": ["DETECT", "MITIGATE"],
+      "urgency": "HIGH",
+      "page": 14,
+      "quote": "יפעל באופן אקטיבי לווידוא מיצוי זכויותיהם של"
+    },
+    {
+      "key": "R13",
+      "action_he": "לקבוע מנגנון תיעדוף לטיפול בבקשות הכרה, לבנות תוכנית עבודה לבקשות הממתינות ולפרסם באתר מידע על דחיית בקשות פצועי נפש.",
+      "directed_to": ["ORG-MOD"],
+      "addresses": ["F13", "F14"],
+      "intervention_type": ["RECOVER", "MITIGATE"],
+      "urgency": "HIGH",
+      "page": 14,
+      "quote": "יקבע מנגנון תיעדוף לטיפול בבקשות להכרה כנכה"
+    },
+    {
+      "key": "R14",
+      "action_he": "מנכ\"ל משרד הביטחון, בשיתוף אגף השיקום, אגף דיגיטל ואגף התכנון, יקבע מתווה עבודה למענה לצורכי המחשוב של האגף בלוחות זמנים מיטביים.",
+      "directed_to": ["ORG-MOD"],
+      "addresses": ["F15", "F16"],
+      "intervention_type": ["PREVENT", "RECOVER"],
+      "urgency": "HIGH",
+      "page": 15,
+      "quote": "מנכ\"ל משרד הביטחון, בשיתוף אגף השיקום, אגף דיגיטל ואגף התכנון, יקבע מתווה"
+    },
+    {
+      "key": "R15",
+      "action_he": "אגף הכספים ישלם לספקים במועד לפי החוק והוראת משרד הביטחון, יבחן את סיבות האיחור, ויחיל נורמות דומות גם על תשלומים לנכים.",
+      "directed_to": ["ORG-MOD"],
+      "addresses": ["F18"],
+      "intervention_type": ["PREVENT", "RECOVER"],
+      "urgency": "MEDIUM",
+      "page": 15,
+      "quote": "על אגף הכספים במשרד הביטחון לוודא כי התשלומים לספקים מועברים במועד הנדרש על"
+    },
+    {
+      "key": "R16",
+      "action_he": "לקיים פיקוח ובקרה על שירות הליווי בתגמול, לחייב הכשרת מלווים ולקדם שינוי תקנות הנכים לצורך הגבלת היקף שעות הליווי.",
+      "directed_to": ["ORG-MOD"],
+      "addresses": ["F19"],
+      "intervention_type": ["DETECT", "PREVENT"],
+      "urgency": "HIGH",
+      "page": 15,
+      "quote": "כי אגף השיקום במשרד הביטחון יקיים פיקוח ובקרה על קיומו ואיכותו של שירות"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "משרד מבקר המדינה מציין לחיוב את מסירות צוותי השיקום בבתי החולים בטיפול בפצועים בתקופת המלחמה.",
+      "orgs": ["ORG-MOH"],
+      "page": 12,
+      "quote": "המדינה מציין לחיוב את פועלם של צוותי השיקום בבתי החולים בתקופת המלחמה, שבה"
+    },
+    {
+      "statement_he": "אגף השיקום במשרד הביטחון התאים במהירות את תהליכי ההכרה בחודשי המלחמה הראשונים, שילם מקדמות והטבות ודחה זמנית את הוועדות הרפואיות כדי לתת מענה מהיר לפצועים.",
+      "orgs": ["ORG-MOD"],
+      "page": 12,
+      "quote": "משרד מבקר המדינה מציין לחיוב את פעילות אגף השיקום במשרד הביטחון ואת מאמציו"
+    },
+    {
+      "statement_he": "מערכת הבריאות נרתמה לשיקום פצועי המלחמה ובמהלך המלחמה נוספו כ-320 מיטות שיקום.",
+      "orgs": ["ORG-MOH"],
+      "page": 19,
+      "quote": "עם פרוצ המלחמה נרתמה מערכת הבריאות לשיקום פצועי המלחמה, ובמהלכה נוספו למערך"
+    }
+  ],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "צוות בין-משרדי העריך בשנת 2020 מחסור של אלפי אנשי מקצוע בפיזיותרפיה, קלינאות תקשורת וריפוי בעיסוק.",
+      "year": 2020,
+      "by": "צוות בין-משרדי לבחינת פערי כוח האדם במקצועות הבריאות",
+      "acted_upon": "UNKNOWN",
+      "page": 5,
+      "quote": "הערכת צוות בין-משרדי לבחינת פערי כוח האדם במקצועות הבריאות, בשנת 2020 היה"
+    }
+  ],
+  "assumptions": [
+    {"key": "A1", "statement_he": "תקן כוח האדם שנקבע בחוזר משרד הבריאות משנת 2004 מספק את צורכי השיקום.", "status": "REFUTED", "criticality": "HIGH", "page": 5}
+  ],
+  "legal_bases": [
+    {"ref_he": "חוק ביטוח בריאות ממלכתי", "basis_type": "PRIMARY_LAW", "year": 1994, "page": 2},
+    {"ref_he": "חוק זכויות החולה", "basis_type": "PRIMARY_LAW", "year": 1996, "page": 2},
+    {"ref_he": "חוזר משרד הבריאות על תקן כוח אדם במחלקות שיקום", "basis_type": "DIRECTIVE", "year": 2004, "page": 5},
+    {"ref_he": "פקודת בריאות העם", "basis_type": "PRIMARY_LAW", "year": null, "page": 7},
+    {"ref_he": "תקנות בריאות העם (רישום בתי חולים)", "basis_type": "REGULATION", "year": 1966, "page": 7},
+    {"ref_he": "חוק מוסר תשלומים לספקים", "basis_type": "PRIMARY_LAW", "year": 2017, "page": 11},
+    {"ref_he": "תקנות הנכים (טיפול רפואי)", "basis_type": "REGULATION", "year": null, "page": 15}
+  ],
+  "systems": [
+    {"name_he": "שער הכניסה (אוטומציה ודיגיטציה של הכרה, ועדות רפואיות ותגמולים)", "operated_by": "ORG-MOD", "issue_he": "הפרויקט עוכב יותר משנה ולא הסתיים באוקטובר 2025", "page": 10},
+    {"name_he": "מערכת ניהול ועדות רפואיות באגף השיקום", "operated_by": "ORG-MOD", "issue_he": "אינה עונה על כל הצרכים; אין מערכת לוועדות רפואיות עליונות", "page": 10},
+    {"name_he": "מערכת ממוחשבת לתפוסה במחלקות השיקום, מקושרת לבתי החולים", "operated_by": "ORG-MOH", "issue_he": "לא הושלמה; הנתונים נאספו ידנית בקובצי אקסל שנדרסו", "page": 7}
+  ],
+  "programs": [
+    {"name_he": "שיקום תחילה", "owner": "ORG-MOD", "budget_nis": null, "page": 2},
+    {"name_he": "חוזרים לחיים (מחלקות שיקום נוספות בשיבא)", "owner": "ORG-MOH", "budget_nis": null, "page": 4},
+    {"name_he": "חטיבת קשרי לקוחות באגף השיקום", "owner": "ORG-MOD", "budget_nis": null, "page": 9}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "מערך שיקום בחירום דורש תפיסת הפעלה כתובה ומערכת מידע ממוחשבת על תפוסה וזמני המתנה, כדי לוסת עומסים בין בתי חולים.", "from": ["F3", "F7", "F8", "F9"]},
+    {"key": "L2", "statement_he": "דחיית ועדות רפואיות לטובת טיפול מהיר דורשת תוכנית לסגירת הפער, אחרת נוצרת אי ודאות ועיכוב בזכויות.", "from": ["F10", "F13", "F16"]},
+    {"key": "L3", "statement_he": "בלי מידע יזום ומותאם לנכה, רבים אינם ממצים את זכויותיהם.", "from": ["F5", "F12", "F17"]}
+  ]
+}

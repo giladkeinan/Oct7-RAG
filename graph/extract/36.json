@@ -1,0 +1,381 @@
+{
+  "unit": "2026-Evacuation-204",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": null,
+    "audit_period": "12.2023–07.2024",
+    "summary_he": "פרק על היערכות 14 רשויות מקומיות קולטות לקליטת אוכלוסייה מפונה: תוכניות מענה לתרחישי ייחוס, תוכניות מענה לפרט, ביקורת והדרכה של אגף פס\"ח, הכשרת מנהלי מכלולים ומערך מתנדבים. נמצא שהתוכניות עסקו בפינוי קצר למתקנים מקומיים, ושמשרד הפנים ואגף פס\"ח לא מילאו את מלוא תפקידם.",
+    "domains": ["EVACUATION", "LOCAL_GOVERNMENT", "EMERGENCY_MANAGEMENT"],
+    "audited_orgs": ["ORG-MOIN", "ORG-PASACH", "ORG-NEMA", "ORG-HFC", "LA:אילת", "LA:הרצליה", "LA:חיפה", "LA:טבריה", "LA:ירושלים", "LA:נוף הגליל", "LA:נתניה", "LA:רמת גן", "LA:תל אביב-יפו", "LA:זיכרון יעקב", "LA:מועצה אזורית חוף הכרמל", "LA:מועצה אזורית מטה יהודה", "LA:מועצה אזורית עמק הירדן", "LA:מועצה אזורית תמר"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "תוכניות המענה של הרשויות הקולטות עסקו ככלל בפינוי קצר למתקני קליטה מקומיים ולא במתקנים ארציים (מלונות), ולכן לא היו רלוונטיות למימוש במלחמה.",
+      "finding_type": "NOT_EXECUTABLE_PAPER_PLAN",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": "PHS-0",
+      "orgs": ["LA:אילת", "LA:הרצליה", "LA:חיפה", "LA:טבריה", "LA:ירושלים", "LA:נתניה", "LA:רמת גן", "LA:תל אביב-יפו", "ORG-MOIN"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 4,
+      "quote": "התייחסו לפינוי אוכלוסייה למתקני קליטה מקומיים ולא למתקני קליטה ארציים"
+    },
+    {
+      "key": "F2",
+      "statement_he": "לעיריית נוף הגליל ולמועצה האזורית עמק הירדן לא הייתה תוכנית מענה לתרחיש הייחוס הרשותי, ותוכנית זיכרון יעקב לא כללה קליטת אוכלוסייה.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["LA:נוף הגליל", "LA:מועצה אזורית עמק הירדן", "LA:זיכרון יעקב"],
+      "places": ["נוף הגליל", "עמק הירדן", "זיכרון יעקב"],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 4,
+      "quote": "לא הייתה תוכנית מענה לתרחיש הייחוס הרשותי בשעת חירום"
+    },
+    {
+      "key": "F3",
+      "statement_he": "רשות פס\"ח ערכה ביקורות ל-37 מתוך 41 מתקני הקליטה הארציים שאותרו ברשויות שנבדקו, ולא עמדה בחובת ביקורת אחת לשנתיים; לארבעה מתקנים בירושלים ובמטה יהודה הביקורת האחרונה נעשתה שנים קודם.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-0",
+      "orgs": ["ORG-PASACH", "ORG-MOIN"],
+      "places": ["ירושלים", "מטה יהודה"],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 37, "unit": "COUNT", "measure_he": "מתקני קליטה ארציים שנערכה להם ביקורת מתוך 41 (OCR לא ודאי)", "as_of": "2024-01"},
+        {"value": 4, "unit": "COUNT", "measure_he": "מתקנים שהביקורת בהם נעשתה לאחרונה לפני שנים", "as_of": "2024-01"}
+      ],
+      "repeat_of": null,
+      "page": 4,
+      "quote": "לא היו כפופים מבעוד מועד לביקורת מוכנות לשעת חירום על ידי פס\"ח"
+    },
+    {
+      "key": "F4",
+      "statement_he": "אגף פס\"ח לא יזם הדרכות לסגלי מתקני הקליטה הארציים ולא הפיק לומדה ייעודית כנדרש בנהליו, ולא תרגל את המתקנים, למעט כפרי נוער.",
+      "finding_type": "GAP_TRAINING_EXERCISES",
+      "severity": "HIGH",
+      "layer": 6,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-PASACH", "ORG-MOIN"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "אגף פס\"ח לא יזם הדרכות לחברי סגל המתקנים הארציים ולא הפיק לומדה ייעודית"
+    },
+    {
+      "key": "F5",
+      "statement_he": "עיריית נתניה והמועצה האזורית עמק הירדן לא הכינו תוכנית מענה לפרט לאוכלוסייה הנקלטת, ורוב שאר הרשויות הכינו תוכנית חלקית בלבד; אילת ותמר ערכו תוכנית עם פערים.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-0",
+      "orgs": ["LA:נתניה", "LA:מועצה אזורית עמק הירדן", "LA:הרצליה", "LA:חיפה", "LA:טבריה", "LA:ירושלים", "LA:נוף הגליל", "LA:רמת גן", "LA:תל אביב-יפו", "LA:זיכרון יעקב", "LA:אילת", "LA:מועצה אזורית תמר"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "LOCAL_GOVERNMENT"],
+      "figures": [
+        {"value": 11, "unit": "COUNT", "measure_he": "רשויות שלא הכינו תוכנית מענה לפרט או הכינו חלקית (OCR לא ודאי)", "as_of": "2024-07"}
+      ],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "עיריית נתניה והמועצה האזורית עמק הירדן לא הכינו תוכנית מענה לפרט כנדרש"
+    },
+    {
+      "key": "F6",
+      "statement_he": "בתיקי התכנון של הרשויות אין התייחסות להתקשרות עם ספק מזון לאוכלוסיות מיוחדות, ואגף פס\"ח אינו מוודא שהרשויות נערכו לשירותים מוניציפליים כנדרש בנוהל 24.",
+      "finding_type": "GAP_SPECIAL_POPULATIONS",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-PASACH", "ORG-MOIN"],
+      "places": [],
+      "population_groups": ["EVACUEES", "INFANTS", "ELDERLY"],
+      "domains": ["EVACUATION", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "אגף פס\"ח אינו מוודא כי הרשויות המקומיות נערכו למתן שירותים מוניציפליים"
+    },
+    {
+      "key": "F7",
+      "statement_he": "רשימת כוח האדם לשעת חירום של תל אביב-יפו כוללת תפקידים בלי שמות, ורשימות השיבוץ של נוף הגליל, חוף הכרמל, עמק הירדן ותמר אינן נושאות תאריך, כך שלא ידוע מתי עודכנו.",
+      "finding_type": "GAP_REGISTRY_FRAGMENTED",
+      "severity": "LOW",
+      "layer": 4,
+      "gap_type": "STALE",
+      "phase": "PHS-0",
+      "orgs": ["LA:תל אביב-יפו", "LA:נוף הגליל", "LA:מועצה אזורית חוף הכרמל", "LA:מועצה אזורית עמק הירדן", "LA:מועצה אזורית תמר", "LA:אילת", "LA:זיכרון יעקב"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["LOCAL_GOVERNMENT", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "אינן נושאות תאריך, כך שלא ניתן לדעת מתי עודכנו לאחרונה"
+    },
+    {
+      "key": "F8",
+      "statement_he": "מנהלי המכלולים בירושלים, נוף הגליל, נתניה, תל אביב-יפו ומטה יהודה לא הוכשרו כנדרש, ובשאר הרשויות (פרט לאילת, חיפה ורמת גן) הוכשרו חלק מבעלי התפקיד בלבד.",
+      "finding_type": "GAP_TRAINING_EXERCISES",
+      "severity": "HIGH",
+      "layer": 6,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-0",
+      "orgs": ["LA:ירושלים", "LA:נוף הגליל", "LA:נתניה", "LA:תל אביב-יפו", "LA:מועצה אזורית מטה יהודה", "LA:הרצליה", "LA:טבריה", "LA:זיכרון יעקב", "LA:מועצה אזורית חוף הכרמל", "LA:מועצה אזורית עמק הירדן", "LA:מועצה אזורית תמר", "ORG-HFC"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["LOCAL_GOVERNMENT", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "לא שלחו את מנהלי המכלולים להכשרות כנדרש"
+    },
+    {
+      "key": "F9",
+      "statement_he": "במועצה האזורית תמר לא הוקמה בשגרה יחידת התנדבות רשותית וללא תוכנית לחמ\"ל מתנדבים, ובטבריה פעלה רכזת מתנדבים רק עד פברואר 2023; במלחמה גדל מספר המתנדבים ורובם לא היו מוכרים לרשות.",
+      "finding_type": "GAP_VOLUNTEERS",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["LA:מועצה אזורית תמר", "LA:טבריה"],
+      "places": ["תמר", "טבריה"],
+      "population_groups": ["VOLUNTEERS"],
+      "domains": ["LOCAL_GOVERNMENT", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 3, "unit": "COUNT", "measure_he": "רשויות מתוך 11 (OCR לא ודאי) שלא הייתה בהן יחידת התנדבות רשותית לפני המלחמה", "as_of": "2023-10"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "במועצה האזורית תמר לא הוקמה יחידה התנדבותית רשותית בעת שגרה"
+    },
+    {
+      "key": "F10",
+      "statement_he": "תמר לא הכשירה מתנדבים בשגרה, וטבריה וזיכרון יעקב לא ידעו על הכשרות שנערכו למתנדבים; ההכשרות לא עסקו בהכרח בקליטת מפונים.",
+      "finding_type": "GAP_TRAINING_EXERCISES",
+      "severity": "MEDIUM",
+      "layer": 6,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-0",
+      "orgs": ["LA:מועצה אזורית תמר", "LA:טבריה", "LA:זיכרון יעקב"],
+      "places": [],
+      "population_groups": ["VOLUNTEERS"],
+      "domains": ["LOCAL_GOVERNMENT", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "המועצה האזורית תמר לא הכשירה בעת שגרה מתנדבים לצורך התמודדות"
+    },
+    {
+      "key": "F11",
+      "statement_he": "נוף הגליל וזיכרון יעקב קלטו מאות מפונים במלונות בתחומן אף שפס\"ח לא הגדיר בהן מתקני קליטה ארציים, ולכן לא היו מוכנות לכך.",
+      "finding_type": "GAP_SCENARIO_NOT_COVERED",
+      "severity": "MEDIUM",
+      "layer": 7,
+      "gap_type": "MISSING",
+      "phase": "PHS-3",
+      "orgs": ["LA:נוף הגליל", "LA:זיכרון יעקב", "ORG-PASACH"],
+      "places": ["נוף הגליל", "זיכרון יעקב"],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "אף על פי שאגף פס\"ח לא הגדיר בתחומן מתקני קליטה ארציים"
+    },
+    {
+      "key": "F12",
+      "statement_he": "תוכנית המענה של אילת צפתה קליטת 57,000 מפונים, כ-100% ויותר ממספר תושבי העיר (53,151), כלומר היקף שאינו הגיוני לעומת המסגרת של 4% שנקבעה בהחלטת מלון אורחים (OCR לא ודאי).",
+      "finding_type": "GAP_RECEPTION_CAPACITY",
+      "severity": "LOW",
+      "layer": 2,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": "PHS-0",
+      "orgs": ["LA:אילת"],
+      "places": ["אילת"],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "LOCAL_GOVERNMENT"],
+      "figures": [
+        {"value": 57000, "unit": "PERSONS", "measure_he": "מפונים צפויים לפי תוכנית המענה של עיריית אילת (OCR לא ודאי)", "as_of": null},
+        {"value": 53151, "unit": "PERSONS", "measure_he": "תושבי אילת (OCR לא ודאי)", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 3,
+      "quote": "היחס בין האוכלוסייה הצפויה להיקלט בעיר"
+    },
+    {
+      "key": "F13",
+      "statement_he": "אגף פס\"ח לא ביצע את כל המוטל עליו: איתור מתקנים ארציים ועדכון הרשויות, בקרה, תרגילים והדרכות, ומעקב אחר הכנת תוכניות מענה לפרט.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-0",
+      "orgs": ["ORG-PASACH", "ORG-MOIN"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "אגף פס\"ח לא ביצע את כל המוטל עליו על פי נהליו כדי להכינן באופן ראוי"
+    },
+    {
+      "key": "F14",
+      "statement_he": "חוסר ההיערכות של גופי החירום, משרדי הממשלה והרשויות המקומיות לקליטת מפונים ומתפנים עצמאית תרם לכאוס ולחוסר הוודאות שאפיינו את הפינוי והקליטה מראשיתם.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "CRITICAL",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOIN", "ORG-NEMA", "ORG-GOV"],
+      "places": [],
+      "population_groups": ["EVACUEES", "SELF_EVACUEES"],
+      "domains": ["EVACUATION", "EMERGENCY_MANAGEMENT", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "תרם לכאוס ולחוסר הוודאות שאפיינו את הפינוי והקליטה מראשיתם"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "עיריית נוף הגליל והמועצה האזורית עמק הירדן יכינו תוכניות מענה לתרחישי הייחוס; פקע\"ר ינחה את הרשויות לעדכן את תוכניות הקליטה לפי לקחי המלחמה.",
+      "directed_to": ["LA:נוף הגליל", "LA:מועצה אזורית עמק הירדן", "ORG-HFC"],
+      "addresses": ["F1", "F2"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 7,
+      "quote": "על עיריית נוף הגליל והמועצה האזורית עמק הירדן להכין תוכניות מענה לתרחישי הייחוס"
+    },
+    {
+      "key": "R2",
+      "action_he": "אגף פס\"ח יבצע ביקורות במתקני הקליטה הארציים מדי שנתיים כנדרש בנוהל.",
+      "directed_to": ["ORG-PASACH"],
+      "addresses": ["F3"],
+      "intervention_type": ["DETECT"],
+      "urgency": "MEDIUM",
+      "page": 7,
+      "quote": "על אגף פס\"ח להקפיד לבצע ביקורות במתקני הקליטה הארציים מדי שנתיים"
+    },
+    {
+      "key": "R3",
+      "action_he": "אגף פס\"ח יקיים הדרכות לסגלי מתקני הקליטה הארציים, יפיק לומדה לקליטת מפונים במלונות וייערוך תרגילים במתקנים.",
+      "directed_to": ["ORG-PASACH"],
+      "addresses": ["F4"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 7,
+      "quote": "ולקיים הדרכות לסגלי מתקני הקליטה הארציים בהיבטים הייחודיים לקליטת מפונים"
+    },
+    {
+      "key": "R4",
+      "action_he": "הרשויות הקולטות יכינו תוכנית כוללת לקליטת אוכלוסייה הכוללת מענה לפרט ומיפוי פערים, ואגף פס\"ח יוודא זאת בתיאום עם משרדי הממשלה.",
+      "directed_to": ["LA:הרצליה", "LA:חיפה", "LA:טבריה", "LA:ירושלים", "LA:נוף הגליל", "LA:נתניה", "LA:רמת גן", "LA:תל אביב-יפו", "LA:זיכרון יעקב", "LA:מועצה אזורית חוף הכרמל", "LA:מועצה אזורית מטה יהודה", "LA:מועצה אזורית עמק הירדן", "ORG-PASACH"],
+      "addresses": ["F5", "F6"],
+      "intervention_type": ["PREVENT", "DETECT"],
+      "urgency": "HIGH",
+      "page": 7,
+      "quote": "להכין תוכנית כוללת לקליטת אוכלוסייה, שתקיף גם מענה לפרט, כנדרש בנוהל 24"
+    },
+    {
+      "key": "R5",
+      "action_he": "משרד הפנים ינחה את הרשויות להיערך לשירותים בסיסיים למפונים ויפקח עליהן, יתאם עם משרד האוצר תקציב לקליטה וגיבוי תקציבי בחירום, ויתווה עקרונות לתוכנית מענה לפרט.",
+      "directed_to": ["ORG-MOIN", "ORG-MOF"],
+      "addresses": ["F5", "F13"],
+      "intervention_type": ["PREVENT", "BACKUP"],
+      "urgency": "HIGH",
+      "page": 7,
+      "quote": "עליו לתאם מול משרד האוצר את התקציב שיש להקצות לרשויות המקומיות לצורך קליטה"
+    },
+    {
+      "key": "R6",
+      "action_he": "הרשויות הקולטות יכשירו את מנהלי המכלולים ואת סגלי מתקני הקליטה המקומיים כנדרש, וימפו את צורכיהן ויעדכנו הכשרות לפי לקחי המלחמה.",
+      "directed_to": ["LA:הרצליה", "LA:טבריה", "LA:ירושלים", "LA:נוף הגליל", "LA:נתניה", "LA:רמת גן", "LA:תל אביב-יפו", "LA:זיכרון יעקב", "LA:מועצה אזורית מטה יהודה", "LA:מועצה אזורית חוף הכרמל", "LA:מועצה אזורית עמק הירדן", "LA:מועצה אזורית תמר", "LA:אילת"],
+      "addresses": ["F7", "F8"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 7,
+      "quote": "להכשיר את מנהלי המכלולים שלהן ואת סגל מתקני הקליטה המקומיים כנדרש"
+    },
+    {
+      "key": "R7",
+      "action_he": "תמר תכשיר מתנדבים בשגרה, וטבריה וזיכרון יעקב יקבלו מידע על הכשרת מתנדבים; הרשויות יוודאו שההכשרות כוללות משימות קליטת מפונים.",
+      "directed_to": ["LA:מועצה אזורית תמר", "LA:טבריה", "LA:זיכרון יעקב"],
+      "addresses": ["F9", "F10"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 8,
+      "quote": "על המועצה האזורית תמר לפעול בעת שגרה להכשרת מתנדבים לצורך התמודדות"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "לרוב הרשויות הקולטות (אילת, הרצליה, חיפה, טבריה, ירושלים, נתניה, רמת גן, תל אביב-יפו, חוף הכרמל, מטה יהודה ותמר) הייתה לפני המלחמה תוכנית מענה לתרחיש ייחוס רשותי.",
+      "orgs": ["LA:אילת", "LA:הרצליה", "LA:חיפה", "LA:טבריה", "LA:ירושלים", "LA:נתניה", "LA:רמת גן", "LA:תל אביב-יפו"],
+      "page": 4,
+      "quote": "הייתה לפני פרוצ המלחמה תוכנית מענה לתרחיש"
+    },
+    {
+      "statement_he": "מנהלי המכלולים באילת, חיפה ורמת גן עברו את ההכשרות במכללה הלאומית לאיתנות ישראלית של פקע\"ר.",
+      "orgs": ["LA:אילת", "LA:חיפה", "LA:רמת גן", "ORG-HFC"],
+      "page": 6,
+      "quote": "מנהלי המכלולים של עיריות אילת, חיפה ורמת גן עברו את ההכשרות"
+    }
+  ],
+  "prior_warnings": [],
+  "assumptions": [
+    {
+      "key": "A1",
+      "statement_he": "רשות מקומית נדרשת להיערך לקליטת מפונים בהיקף של לפחות 4% ממספר תושביה לפי החלטת מלון אורחים.",
+      "status": "REFUTED",
+      "criticality": "HIGH",
+      "page": 2
+    },
+    {
+      "key": "A2",
+      "statement_he": "קליטת מפונים תתבצע בעיקר במתקנים מקומיים (בתי ספר ומוסדות ציבור) ולזמן קצר.",
+      "status": "REFUTED",
+      "criticality": "CRITICAL",
+      "page": 4
+    }
+  ],
+  "legal_bases": [
+    {"ref_he": "החלטת ממשלה \"מלון אורחים\" - קליטת כ-300,000 נפש ומתקני קליטה מקומיים וארציים", "basis_type": "GOV_DECISION", "year": 2017, "page": 2},
+    {"ref_he": "תיק האב להיערכות העירייה והמועצה המקומית לשעת חירום", "basis_type": "PROCEDURE", "year": 2011, "page": 2},
+    {"ref_he": "נוהל פס\"ח 23 - ביצוע ביקורות למתקני קליטה ארציים", "basis_type": "PROCEDURE", "year": null, "page": 4},
+    {"ref_he": "נוהל פס\"ח 24 - בניית מערך הקליטה ברשות המקומית", "basis_type": "PROCEDURE", "year": null, "page": 4},
+    {"ref_he": "תפיסת יסוד המענה לאירועי חירום במרחב האזרחי (רח\"ל)", "basis_type": "DOCTRINE", "year": null, "page": 2}
+  ],
+  "systems": [],
+  "programs": [
+    {"name_he": "מלון אורחים", "owner": "ORG-MOIN", "budget_nis": null, "page": 2}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "תוכניות קליטה צריכות להתבסס על תרחיש מציאותי של לינה ממושכת במלונות ולא רק על פינוי קצר למתקנים מקומיים.", "from": ["F1", "F11", "F14"]},
+    {"key": "L2", "statement_he": "גוף מנחה (פס\"ח) חייב לפקח, להדריך ולתרגל בפועל את הרשויות ואת מתקני הקליטה, ולא להסתפק בנהלים.", "from": ["F3", "F4", "F13"]},
+    {"key": "L3", "statement_he": "הכשרת מנהלי מכלולים ומערך מתנדבים רשותי בשגרה היא תנאי למענה יעיל כשמצטרפים מתנדבים רבים שאינם מוכרים לרשות.", "from": ["F8", "F9", "F10"]}
+  ]
+}

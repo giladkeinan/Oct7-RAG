@@ -1,0 +1,239 @@
+{
+  "unit": "2026-Swords-of-Iron-104",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": null,
+    "audit_period": "09.2025",
+    "summary_he": "ביקורת פתע בת יומיים ב-16 מבנים של חמישה מוסדות ציבור (ביטוח לאומי, שירות התעסוקה, כללית, מכבי, טיפות חלב) לבדיקת תקינות ותחזוקת המרחבים המוגנים. נמצאו פערי מיגון במבנים ואצל כמעט כל המרחבים שנבדקו ליקוי אחד לפחות.",
+    "domains": ["CIVIL_PROTECTION", "HEALTH", "WELFARE", "EMERGENCY_MANAGEMENT"],
+    "audited_orgs": ["NEW:המוסד לביטוח לאומי", "NEW:שירות התעסוקה", "NEW:שירותי בריאות כללית", "NEW:מכבי שירותי בריאות", "ORG-MOH"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "בין 8% ל-23% ממבני חמשת המוסדות שנבדקו אין מרחב מוגן כלל, נכון לספטמבר 2025.",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["NEW:המוסד לביטוח לאומי", "NEW:שירות התעסוקה", "NEW:שירותי בריאות כללית", "NEW:מכבי שירותי בריאות", "ORG-MOH"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["CIVIL_PROTECTION", "HEALTH", "WELFARE"],
+      "figures": [
+        {"value": 23, "unit": "PERCENT", "measure_he": "מבני הכללית ללא מרחב מוגן (382 מתוך 1,640; OCR לא ודאי)", "as_of": "2025-09"},
+        {"value": 22, "unit": "PERCENT", "measure_he": "מבני טיפות חלב ללא מרחב מוגן (78 מתוך 357; OCR לא ודאי)", "as_of": "2025-09"},
+        {"value": 12, "unit": "PERCENT", "measure_he": "מבני מכבי ללא מרחב מוגן (37 מתוך 313)", "as_of": "2025-09"},
+        {"value": 8, "unit": "PERCENT", "measure_he": "מבני ביטוח לאומי ללא מרחב מוגן (7 מתוך 90)", "as_of": "2025-09"}
+      ],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "פערי מיגון שנעים בין כ-8% מהמבנים ועד כ-23%"
+    },
+    {
+      "key": "F2",
+      "statement_he": "בתשעה מבנים השילוט למרחב המוגן לא היה בולט דיו ולא בצבע פולט אור, ובארבעה מבנים הגישה לא נשמרה פנויה מחפצים ומכשולים.",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["NEW:שירות התעסוקה", "NEW:המוסד לביטוח לאומי", "NEW:מכבי שירותי בריאות", "NEW:שירותי בריאות כללית", "ORG-MOH"],
+      "places": ["שפרעם", "ירושלים", "קריית חיים", "אור יהודה", "רהט", "אלעד", "קריית יערים"],
+      "population_groups": ["GENERAL"],
+      "domains": ["CIVIL_PROTECTION"],
+      "figures": [
+        {"value": 9, "unit": "COUNT", "measure_he": "מבנים עם שילוט לא בולט ולא פולט אור", "as_of": "2025-09"},
+        {"value": 4, "unit": "COUNT", "measure_he": "מבנים עם גישה חסומה בחפצים", "as_of": "2025-09"}
+      ],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "השילוט לא היה בולט דיו ולא היה בצבע פולט אור"
+    },
+    {
+      "key": "F3",
+      "statement_he": "ב-15 מתוך 16 המרחבים המוגנים נמצא לפחות ליקוי אחד בפנים המרחב: היעדר שילוט פולט אור, אי-סדר, אביזרי קיר, סדקים וקידוחים להעברת תשתיות.",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["NEW:שירות התעסוקה", "NEW:המוסד לביטוח לאומי", "NEW:שירותי בריאות כללית", "NEW:מכבי שירותי בריאות", "ORG-MOH"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["CIVIL_PROTECTION"],
+      "figures": [
+        {"value": 15, "unit": "COUNT", "measure_he": "מרחבים מוגנים עם ליקוי בפנים המרחב מתוך 16", "as_of": "2025-09"}
+      ],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "ב-15 מתוך 16 המרחבים המוגנים שנבדקו נמצא ליקוי אחד לפחות הנוגע להיעדר שילוט פולט אור"
+    },
+    {
+      "key": "F4",
+      "statement_he": "בדלתות המרחבים המוגנים נמצאו ליקויים בגומיות האיטום ב-11 מבנים, ובחמישה מרחבים קושי לסגור את דלת ההדף ולהפעיל את מנגנון הנעילה.",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["NEW:שירות התעסוקה", "NEW:המוסד לביטוח לאומי", "NEW:מכבי שירותי בריאות", "NEW:שירותי בריאות כללית", "ORG-MOH"],
+      "places": ["שפרעם", "אשדוד", "רהט", "אור יהודה", "אלעד"],
+      "population_groups": ["GENERAL"],
+      "domains": ["CIVIL_PROTECTION"],
+      "figures": [
+        {"value": 11, "unit": "COUNT", "measure_he": "מבנים עם ליקוי בגומיות איטום הדלת (OCR לא ודאי)", "as_of": "2025-09"},
+        {"value": 5, "unit": "COUNT", "measure_he": "מרחבים עם קושי בסגירת דלת ההדף ובנעילה", "as_of": "2025-09"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "עלה קושי לסגור את דלת ההדף ולהפעיל את מנגנון הנעילה"
+    },
+    {
+      "key": "F5",
+      "statement_he": "בחלונות ההדף נמצאו ליקויים בגומיות איטום בארבעה מבנים, במנגנון נעילה בשני מבנים, והיעדר מדבקות אישור פקע\"ר או מכון התקנים בארבעה מבנים.",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["NEW:המוסד לביטוח לאומי", "NEW:שירותי בריאות כללית", "NEW:מכבי שירותי בריאות", "ORG-MOH"],
+      "places": ["רהט", "אור יהודה", "קריית חיים", "קריית יערים", "אשדוד", "ירושלים"],
+      "population_groups": ["GENERAL"],
+      "domains": ["CIVIL_PROTECTION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "בהיעדר מדבקות אישור של פקע\"ר או של מכון התקנים על"
+    },
+    {
+      "key": "F6",
+      "statement_he": "בצינורות האוורור נמצאו ליקויים (חסימה, הסרת מכסה לצורך מאוורר, העברת צנרת מיזוג ללא מעבר תקני, היעדר ברגים) ב-11 מבנים, ובעשרה מבנים ליקויים בברגי מכסי האוורור.",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["NEW:שירות התעסוקה", "NEW:המוסד לביטוח לאומי", "NEW:שירותי בריאות כללית", "NEW:מכבי שירותי בריאות", "ORG-MOH"],
+      "places": ["שפרעם", "ירושלים", "קריית חיים", "רהט", "יהוד", "אור יהודה", "קריית מוצקין", "קריית יערים"],
+      "population_groups": ["GENERAL"],
+      "domains": ["CIVIL_PROTECTION"],
+      "figures": [
+        {"value": 10, "unit": "COUNT", "measure_he": "מבנים עם ליקוי בברגי מכסי אוורור או היעדרם", "as_of": "2025-09"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "ולא יהיו חסומים, בפועל בביקורת נמצאו ליקויים שעיקרם היו בנוגע לתקינותם"
+    },
+    {
+      "key": "F7",
+      "statement_he": "בשבעה מרחבים הותקנו כיורים ומשטחי שיש מחומרים אסורים, וברוב המרחבים (13 מתוך 16) לא הותקן בית כיסא כימי או מתקן שירותים מאושר.",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["NEW:שירות התעסוקה", "NEW:המוסד לביטוח לאומי", "NEW:שירותי בריאות כללית", "NEW:מכבי שירותי בריאות", "ORG-MOH"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["CIVIL_PROTECTION"],
+      "figures": [
+        {"value": 7, "unit": "COUNT", "measure_he": "מרחבים עם כיור ומשטחים מחומרים אסורים", "as_of": "2025-09"},
+        {"value": 13, "unit": "COUNT", "measure_he": "מרחבים ללא בית כיסא כימי או מתקן מאושר מתוך 16 (OCR לא ודאי)", "as_of": "2025-09"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "לא הותקן בית כיסא כימי או מתקן שירותים אחר שאושר"
+    },
+    {
+      "key": "F8",
+      "statement_he": "במבנים רבים חסרו כיסויי מגן לשקעים ולגופי תאורה, ובארבעה מבנים לא הייתה רשת אלחוטית ולא הייתה קליטה סלולרית במרחב המוגן.",
+      "finding_type": "GAP_COMMUNICATION",
+      "severity": "MEDIUM",
+      "layer": 5,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["NEW:שירות התעסוקה", "NEW:המוסד לביטוח לאומי", "ORG-MOH"],
+      "places": ["ירושלים", "רהט", "אלעד"],
+      "population_groups": ["GENERAL"],
+      "domains": ["CIVIL_PROTECTION", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 4, "unit": "COUNT", "measure_he": "מבנים ללא רשת אלחוטית וללא קליטה סלולרית מתוך 16", "as_of": "2025-09"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "לא הייתה רשת אלחוטית (ו6-ואש) או חיבור"
+    },
+    {
+      "key": "F9",
+      "statement_he": "חרף דיווחי המוסדות על בקרות פנימיות, נמצאו ליקויים במרחבים המוגנים שנבדקו, ולפיכך הבקרה העצמית אינה אפקטיבית.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["NEW:שירות התעסוקה", "NEW:המוסד לביטוח לאומי", "NEW:שירותי בריאות כללית", "NEW:מכבי שירותי בריאות", "ORG-MOH"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["CIVIL_PROTECTION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "חרף הדיווחים של מוסדות הציבור בדבר הבקרות שהם עצמם"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "הביטוח הלאומי, שירות התעסוקה, מכבי, הכללית ומשרד הבריאות ישלימו את תיקון הליקויים, ייבחנו את כלל המרחבים המוגנים בשאר מבניהם וייתקנו את הליקויים שיימצאו.",
+      "directed_to": ["NEW:המוסד לביטוח לאומי", "NEW:שירות התעסוקה", "NEW:שירותי בריאות כללית", "NEW:מכבי שירותי בריאות", "ORG-MOH"],
+      "addresses": ["F2", "F3", "F4", "F5", "F6", "F7", "F8"],
+      "intervention_type": ["DETECT", "RECOVER"],
+      "urgency": "HIGH",
+      "page": 9,
+      "quote": "להשלים את הטיפול בתיקון הליקויים וכן לבחון את כלל המרחבים המוגנים"
+    },
+    {
+      "key": "R2",
+      "action_he": "כל מוסד יגבש תוכנית רב-שנתית לבקרה עיתית ומקיפה על תחזוקת המרחבים המוגנים ויוודא שהבקרה מתקיימת והליקויים מתוקנים.",
+      "directed_to": ["NEW:המוסד לביטוח לאומי", "NEW:שירות התעסוקה", "NEW:שירותי בריאות כללית", "NEW:מכבי שירותי בריאות", "ORG-MOH"],
+      "addresses": ["F9"],
+      "intervention_type": ["DETECT", "PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 9,
+      "quote": "מומלל שכל מוסד יגבש תוכנית רב-שנתית לביצוע בקרה עיתית ומקיפה על מצב התחזוקה"
+    },
+    {
+      "key": "R3",
+      "action_he": "המוסדות יתקינו תשתית לרשת אלחוטית זמינה לשוהים במרחב המוגן, ופקע\"ר יבחן גיבוש המלצות לשילוב רשת אלחוטית במרחבים מוגנים.",
+      "directed_to": ["NEW:המוסד לביטוח לאומי", "NEW:שירות התעסוקה", "NEW:שירותי בריאות כללית", "NEW:מכבי שירותי בריאות", "ORG-HFC"],
+      "addresses": ["F8"],
+      "intervention_type": ["BACKUP"],
+      "urgency": "LOW",
+      "page": 8,
+      "quote": "שתהיה זמינה לשוהים במרחב המוגן, ודזאת כדי לספק תשתיות תקשורת מגוונות בהיעדר"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "בכל 16 המבנים שנבדקו הייתה ערכת עזרה ראשונה.",
+      "orgs": ["NEW:המוסד לביטוח לאומי", "NEW:שירות התעסוקה", "NEW:שירותי בריאות כללית", "NEW:מכבי שירותי בריאות", "ORG-MOH"],
+      "page": 7,
+      "quote": "הייתה ערכת עזרה ראשונה"
+    }
+  ],
+  "prior_warnings": [],
+  "assumptions": [],
+  "legal_bases": [
+    {"ref_he": "חוק ההתגוננות האזרחית, התשי\"א-1951 והתקנות מכוחו (דיני ההתגוננות האזרחית)", "basis_type": "PRIMARY_LAW", "year": 1951, "page": 2},
+    {"ref_he": "הנחיות פקע\"ר לתחזוקת מרחבים מוגנים", "basis_type": "DIRECTIVE", "year": null, "page": 2}
+  ],
+  "systems": [],
+  "programs": [],
+  "lessons": [
+    {"key": "L1", "statement_he": "מוסדות ציבור נותני שירותים חיוניים חייבים לתחזק ולבדוק בקביעות את המרחבים המוגנים שלהם, כי דיווח עצמי על בקרה אינו מבטיח תקינות.", "from": ["F3", "F4", "F6", "F9"]},
+    {"key": "L2", "statement_he": "ביקורת פתע חושפת פערים שאינם נראים בבקרה שגרתית ומחייבת בדיקה מערכתית של כלל המבנים.", "from": ["F1", "F9"]}
+  ]
+}

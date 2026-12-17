@@ -1,0 +1,256 @@
+{
+  "unit": "2025-Shilton-104-Response",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": "2025",
+    "audit_period": "08.2024–01.2025",
+    "summary_he": "הדוח בדק את המענה לפניות ולתלונות הציבור ברשויות מקומיות בשגרה ובמלחמה, בביקורת עומק בהרצליה, רהט, רכסים וחוף אשקלון. נמצאו רשויות ללא ממונה על תלונות הציבור או ללא מוקד, כולל ללא מוקד חירום, ומשרד הפנים לא פעל כגורם מנחה ומאכף.",
+    "domains": ["LOCAL_GOVERNMENT", "GOVERNANCE", "EMERGENCY_MANAGEMENT"],
+    "audited_orgs": ["ORG-MOIN", "ORG-ULG", "LA:הרצליה", "LA:רהט", "LA:רכסים", "LA:מועצה אזורית חוף אשקלון"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "אחרי פרוץ המלחמה (אוקטובר–נובמבר 2023) ב-59 מתוך 256 רשויות (23%) לא היה מוקד חירום, וב-12 רשויות היה רק אפשרות פנייה מקוונת.",
+      "finding_type": "MISSING_CAPABILITY_OR_REQUIREMENT",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOIN", "ORG-ULG"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["LOCAL_GOVERNMENT", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 59, "unit": "COUNT", "measure_he": "רשויות מתוך 256 ללא מוקד חירום", "as_of": "2023-11"},
+        {"value": 12, "unit": "COUNT", "measure_he": "רשויות עם פנייה מקוונת בלבד בחירום", "as_of": "2023-11"}
+      ],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "לא היה מוקד חירום, וב-12 רשויות מקומיות (5%) הייתה"
+    },
+    {
+      "key": "F2",
+      "statement_he": "ברהט וברכסים אין נוהל עבודה למוקד בשעת חירום, ורכסים לא יזמה תרגילי חירום הכוללים את המוקד לפני המלחמה.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["LA:רהט", "LA:רכסים"],
+      "places": ["רהט", "רכסים"],
+      "population_groups": ["BEDOUIN"],
+      "domains": ["LOCAL_GOVERNMENT", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "אין נוהל עבודה לפעילות המוקד בשעת חירום"
+    },
+    {
+      "key": "F3",
+      "statement_he": "כ-3.5% מהרשויות (9 רשויות) לא מינו ממונה על תלונות הציבור כנדרש בחוק, ומשרד הפנים לא דרש מהן למנות; כ-10.8% מהרשויות שמינו לא פרסמו את פרטיו.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "MEDIUM",
+      "layer": 9,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-MOIN"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["LOCAL_GOVERNMENT", "GOVERNANCE"],
+      "figures": [
+        {"value": 9, "unit": "COUNT", "measure_he": "רשויות שלא מינו ממונה על תלונות הציבור", "as_of": "2024-12"},
+        {"value": 27, "unit": "COUNT", "measure_he": "רשויות שמינו ממונה אך לא פרסמו את פרטיו (כ-10.8%)", "as_of": "2024-12"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "לא קיבלה מועצת הרשות החלטה מפורשת כנדרש בחוק על מינוי ממונה על תלונות הציבור"
+    },
+    {
+      "key": "F4",
+      "statement_he": "משרד הפנים לא פרסם תיאור תפקיד לממונה על תלונות הציבור, לא קבע הגדרה ברורה להבחנה בין פנייה לתלונה, אינו משמש גורם מנחה מקצועי, ולא נקבעו הנחיות למבנה הדוחות השנתיים.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "MEDIUM",
+      "layer": 1,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOIN", "ORG-ULG"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["LOCAL_GOVERNMENT", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "משרד הפנים אינו משמש גורם מנחה מקצועי אשר מלווה את הממונים"
+    },
+    {
+      "key": "F5",
+      "statement_he": "ברשויות שנבדקו חסרים מערכות מידע לניהול תלונות, אבני דרך וזמני טיפול, בקרת איכות ומנגנון לזיהוי בעיות מערכתיות; בעיריית הרצליה דוח הממונה לא נדון במועצה, וברכסים לא הוכן דוח.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["LA:הרצליה", "LA:רהט", "LA:רכסים", "LA:מועצה אזורית חוף אשקלון"],
+      "places": ["הרצליה", "רהט", "רכסים", "חוף אשקלון"],
+      "population_groups": [],
+      "domains": ["LOCAL_GOVERNMENT", "INFORMATION_SYSTEMS"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "אין מערכת מידע התומכת בתיעוד ובניהול של הטיפול"
+    },
+    {
+      "key": "F6",
+      "statement_he": "ב-57 מתוך 246 רשויות (23.2%) לא הוקם מוקד רשותי, ובחברה הערבית ב-48 מתוך 87 רשויות (כ-58.5%); 64 מתוך 189 רשויות עם מוקד לא התקינו מערכת CRM.",
+      "finding_type": "GAP_INEQUITY",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOIN"],
+      "places": [],
+      "population_groups": ["BEDOUIN", "GENERAL"],
+      "domains": ["LOCAL_GOVERNMENT"],
+      "figures": [
+        {"value": 57, "unit": "COUNT", "measure_he": "רשויות ללא מוקד רשותי מתוך 246", "as_of": "2023"},
+        {"value": 58.5, "unit": "PERCENT", "measure_he": "שיעור הרשויות בחברה הערבית ללא מוקד", "as_of": "2023"}
+      ],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "בחברה הערבית"
+    },
+    {
+      "key": "F7",
+      "statement_he": "אין נהלים מסודרים למוקדים, זמני תקן לא נשמרים (20% מהפניות בהרצליה ו-27% בחוף אשקלון חרגו), אין דיווח להנהלה ושיעור גבוה של פניות פתוחות ברהט.",
+      "finding_type": "UNMEASURABLE_CRITERION",
+      "severity": "MEDIUM",
+      "layer": 4,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["LA:הרצליה", "LA:רהט", "LA:רכסים", "LA:מועצה אזורית חוף אשקלון"],
+      "places": ["הרצליה", "רהט", "רכסים", "חוף אשקלון"],
+      "population_groups": [],
+      "domains": ["LOCAL_GOVERNMENT"],
+      "figures": [
+        {"value": 20, "unit": "PERCENT", "measure_he": "פניות בהרצליה שלא עמדו בזמני התקן, ינואר 2022–ספטמבר 2024", "as_of": "2024-09"},
+        {"value": 27, "unit": "PERCENT", "measure_he": "פניות בחוף אשקלון שלא עמדו בזמני התקן", "as_of": "2024-09"}
+      ],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "לא עמד בזמני התקן שקבעה העירייה"
+    },
+    {
+      "key": "F8",
+      "statement_he": "במוקדים אין בקרה על שיחות, לא נבדקת שביעות רצון, לא בוצעה בדיקת לקוח סמוי שוטפת; בבדיקת לקוח סמוי נמצאו אי-מענה, אי-הזדהות ואי-מענה בדוא\"ל.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "LOW",
+      "layer": 9,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["LA:הרצליה", "LA:רהט", "LA:רכסים", "LA:מועצה אזורית חוף אשקלון"],
+      "places": ["הרצליה", "רהט", "רכסים", "חוף אשקלון"],
+      "population_groups": [],
+      "domains": ["LOCAL_GOVERNMENT"],
+      "figures": [
+        {"value": 9, "unit": "PERCENT", "measure_he": "שיחות שלא נענו בעיריית הרצליה (15,346 שיחות)", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 13,
+      "quote": "אין מערכת טלפונית המאפשרת לבצע בקרה אחר השיחות המתקבלות"
+    },
+    {
+      "key": "F9",
+      "statement_he": "הרשויות לא משתמשות במערכת GIS לניתוח פניות; ניתוח מפות חום שערך המבקר חשף ריכוזי ליקויים מתמשכים ברחובות.",
+      "finding_type": "MISSING_CAPABILITY_OR_REQUIREMENT",
+      "severity": "LOW",
+      "layer": 5,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["LA:הרצליה", "LA:רהט", "LA:רכסים", "LA:מועצה אזורית חוף אשקלון"],
+      "places": ["הרצליה", "רכסים"],
+      "population_groups": [],
+      "domains": ["LOCAL_GOVERNMENT", "INFORMATION_SYSTEMS"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "הרשויות אינן משתמשות במערכת מידע גיאוגרפי לניתוח הפניות"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "משרד הפנים יבחן דרכים להבטיח שבמצבי חירום יוקמו מוקדי חירום בכל הרשויות, שיספקו מענה אנושי מיידי ולא רק פנייה מקוונת; רהט ורכסים יכינו נוהל מוקד לחירום וירכסים תקיים תרגילים.",
+      "directed_to": ["ORG-MOIN", "LA:רהט", "LA:רכסים", "ORG-ULG"],
+      "addresses": ["F1", "F2"],
+      "intervention_type": ["PREVENT", "BACKUP"],
+      "urgency": "HIGH",
+      "page": 15,
+      "quote": "יוקמו מוקדי חירום בכל הרשויות המקומיות בישראל"
+    },
+    {
+      "key": "R2",
+      "action_he": "משרד הפנים יגבש הנחיה להבחנה בין פנייה לתלונה, יפרסם תיאור תפקיד לממונה על תלונות הציבור, יארגן הכשרות עם מרכז השלטון המקומי וישמש גורם מנחה מקצועי.",
+      "directed_to": ["ORG-MOIN", "ORG-ULG"],
+      "addresses": ["F4"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 15,
+      "quote": "מומלל כי משרד הפנים יגבש הנחיה לרשויות המקומיות שתבחין בין תלונה לבין פנייה"
+    },
+    {
+      "key": "R3",
+      "action_he": "משרד הפנים יפעיל סמכויותיו כך שכל רשות תמנה ממונה (בצו אם צריך); רכסים וחוף אשקלון ימנו בהחלטת מועצה; רשויות יפרסמו פרטי הממונה.",
+      "directed_to": ["ORG-MOIN", "LA:רכסים", "LA:מועצה אזורית חוף אשקלון"],
+      "addresses": ["F3"],
+      "intervention_type": ["BLOCK", "PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 15,
+      "quote": "על משרד הפנים להפעיל את סמכויותיו כדי להבטיח כי כל רשות מקומית תמנה"
+    },
+    {
+      "key": "R4",
+      "action_he": "הרשויות שנבדקו ימסדו מנגנון לזיהוי בעיות מערכתיות, יטמיעו מערכות מידע ו-CRM, יקבעו אבני דרך וזמני תקן וידווחו להנהלה; כלל הרשויות יתקינו מערכת CRM וימדדו שביעות רצון.",
+      "directed_to": ["LA:הרצליה", "LA:רהט", "LA:רכסים", "LA:מועצה אזורית חוף אשקלון"],
+      "addresses": ["F5", "F7", "F8", "F9"],
+      "intervention_type": ["DETECT", "PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 16,
+      "quote": "לזיהוי בעיות מערכתיות העולות מהתלונות המגיעות אל הממונה על"
+    },
+    {
+      "key": "R5",
+      "action_he": "מומלץ לרשויות שלא הקימו מוקד להקימו, ולמשרד הפנים לבחון הקמת מוקד עם הרשויות שאין להן.",
+      "directed_to": ["ORG-MOIN"],
+      "addresses": ["F6"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 16,
+      "quote": "מומלץ לרשויות המקומיות שלא הקימו מוקד להקימו לשם שיפור השירות"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "הרצליה, רהט וחוף אשקלון תגברו את המוקד בכוח אדם נוסף (בהם עובדים סוציאליים) בתחילת המלחמה, והרצליה וחוף אשקלון הכינו נוהל חירום למוקד.",
+      "orgs": ["LA:הרצליה", "LA:רהט", "LA:מועצה אזורית חוף אשקלון"],
+      "page": 14,
+      "quote": "תגברו בתחילת מלחמת חרבות ברזל"
+    }
+  ],
+  "prior_warnings": [],
+  "assumptions": [],
+  "legal_bases": [
+    {"ref_he": "חוק הרשויות המקומיות (ממונה על תלונות הציבור), התשס\"ח-2008", "basis_type": "PRIMARY_LAW", "year": 2008, "page": 3},
+    {"ref_he": "חוזר מנכ\"ל משרד הפנים 1/2014 - אוגדן תיאורי תפקידים", "basis_type": "DIRECTIVE", "year": 2014, "page": 6},
+    {"ref_he": "מדריך לניהול מוקד עירוני של משרד הפנים", "basis_type": "PROCEDURE", "year": null, "page": 14}
+  ],
+  "systems": [
+    {"name_he": "מערכות CRM למוקדי רשויות", "operated_by": "ORG-MOIN", "issue_he": "64 מתוך 189 רשויות עם מוקד לא התקינו מערכת CRM", "page": 9},
+    {"name_he": "מערכות GIS לניתוח פניות", "operated_by": "ORG-MOIN", "issue_he": "מערכות ניהול הפניות אינן מחוברות ל-GIS", "page": 10}
+  ],
+  "programs": [],
+  "lessons": [
+    {"key": "L1", "statement_he": "ברשות מקומית נדרש מוקד חירום אנושי ומוסדר בכל הרשויות, ומשרד הפנים צריך לאכוף ולהנחות זאת.", "from": ["F1", "F2", "F4"]}
+  ]
+}

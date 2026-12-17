@@ -1,0 +1,295 @@
+{
+  "unit": "2025-Reservists-101-Benefit",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": "2025",
+    "audit_period": "12.2023–08.2024",
+    "summary_he": "הדוח בדק את הסדרי תגמול המילואים (ביטוח לאומי) ואת ההגנה על זכויות משרתי המילואים בעבודה מפרוץ המלחמה. נמצאו פערים בסכום התגמול המזערי, בשיפוי מעסיקים, בחישוב התגמול ובתשלום לעצמאים, חוסר ודאות בהסדרי הגנה זמניים ובקרה חלשה בין בט\"ל לצה\"ל.",
+    "domains": ["RESERVISTS", "BUSINESS_EMPLOYMENT", "ECONOMY_BUDGET", "WELFARE"],
+    "audited_orgs": ["ORG-NII", "ORG-MOD", "ORG-IDF", "NEW:מינהל ההסדרה והאכיפה במשרד העבודה", "NEW:נציבות שוויון הזדמנויות בעבודה"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "בעשרת החודשים הראשונים נקראו כ-318,000 אזרחים למילואים, רק כ-11% מבני 23 עד 47 שאינם בחברה הערבית; הנטל מרוכז בקבוצה מצומצמת, ובפריפריה שיעור המשרתים גבוה מהממוצע.",
+      "finding_type": "OTHER",
+      "severity": "MEDIUM",
+      "layer": 6,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["ORG-IDF"],
+      "places": [],
+      "population_groups": ["RESERVISTS"],
+      "domains": ["RESERVISTS"],
+      "figures": [
+        {"value": 318000, "unit": "PERSONS", "measure_he": "אזרחים שנקראו למילואים באוקטובר 2023 עד יולי 2024", "as_of": "2024-07"},
+        {"value": 11, "unit": "PERCENT", "measure_he": "משרתים מקרב בני 23 עד 47 שאינם בחברה הערבית (OCR לא ודאי)", "as_of": "2024-07"}
+      ],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "נקראו כ-3%18,000 אזרחים לשירות מילואים"
+    },
+    {
+      "key": "F2",
+      "statement_he": "סכום התגמול המזערי הועלה בחוק רק לתקופה מוגבלת (עד סוף 2025 לפי המצב בינואר 2025), ולכן צפוי לקטון בכ-30% בתחילת 2026; כשליש ממשרתי המילואים קיבלו את התגמול המזערי.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "HIGH",
+      "layer": 5,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-NII", "ORG-MOF", "ORG-MOD"],
+      "places": [],
+      "population_groups": ["RESERVISTS"],
+      "domains": ["RESERVISTS", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 30, "unit": "PERCENT", "measure_he": "ירידה צפויה בתגמול המזערי היומי בתחילת 2026", "as_of": "2025-01"},
+        {"value": 9300, "unit": "NIS", "measure_he": "תגמול מזערי בחישוב חודשי", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "צפוי לקטון סכום התגמול המזערי"
+    },
+    {
+      "key": "F3",
+      "statement_he": "תקנות שיפוי מעסיקים על הפרשות סוציאליות הותקנו רק לתקופה מוגבלת; ללא הארכה העלות תושת שוב על המעסיקים והיא צפויה להיות גבוהה מקודם, מה שמגדיל תמריץ שלילי להעסקת משרתי מילואים.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "MEDIUM",
+      "layer": 5,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-NII", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["RESERVISTS", "SMALL_BUSINESSES"],
+      "domains": ["RESERVISTS", "BUSINESS_EMPLOYMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "עלות זו צפויה להיות גבוהה"
+    },
+    {
+      "key": "F4",
+      "statement_he": "שיטת חישוב התגמול משנת 2008 (תוספת על ימי שארית) פחות אפקטיבית בשירות ממושך: בדוגמה, תוספת של 40% בשירות של חמישה ימים לעומת כ-1.6% בלבד בשירות של 124 ימים.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "MEDIUM",
+      "layer": 5,
+      "gap_type": "STALE",
+      "phase": null,
+      "orgs": ["ORG-NII"],
+      "places": [],
+      "population_groups": ["RESERVISTS"],
+      "domains": ["RESERVISTS"],
+      "figures": [
+        {"value": 1.6, "unit": "PERCENT", "measure_he": "תוספת תגמול בשל התקופה הנוספת בשירות של 124 ימים (OCR לא ודאי)", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "אפקטיבית פחות לגבי תקופות שירות ארוכות כפי שהיה במלחמה"
+    },
+    {
+      "key": "F5",
+      "statement_he": "לעצמאים שולם תגמול לפי הכנסה שהייתה לעיתים גבוהה מהשומה הסופית, ונוצרו חובות לבט\"ל; האוצר הציע תיקון חוק רק בדצמבר 2024, שמונה חודשים אחרי פניית בט\"ל באפריל 2024.",
+      "finding_type": "GAP_RESPONSE_TIME",
+      "severity": "MEDIUM",
+      "layer": 5,
+      "gap_type": "LATE",
+      "phase": null,
+      "orgs": ["ORG-NII", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["RESERVISTS", "SMALL_BUSINESSES"],
+      "domains": ["RESERVISTS", "ECONOMY_BUDGET"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "על אף העובדה שבט\"ל פנה"
+    },
+    {
+      "key": "F6",
+      "statement_he": "בט\"ל אינו יכול להבחין בין שכר עבודה לתגמול מילואים בדיווח המעסיקים; בבדיקה של כ-66,000 משרתים נמצא שאצל כ-20% התגמול האחרון עלה ביותר מ-20% (OCR לא ודאי); לבט\"ל ולצה\"ל אין מנגנון בקרה משותף על הוצאה של כ-20 מיליארד ש\"ח.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-NII", "ORG-IDF"],
+      "places": [],
+      "population_groups": ["RESERVISTS"],
+      "domains": ["RESERVISTS", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 20, "unit": "NIS", "measure_he": "הוצאה על תגמולי מילואים באוקטובר 2023 עד יולי 2024, במיליארדי ש\"ח (OCR לא ודאי)", "as_of": "2024-07"},
+        {"value": 66000, "unit": "PERSONS", "measure_he": "משרתי מילואים שנבדקו בבדיקת בט\"ל", "as_of": "2024-10"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "לבט\"ל ולצה\"ל אין מנגנון בקרה משותף המאפשר מיצוי המידע"
+    },
+    {
+      "key": "F7",
+      "statement_he": "ההגנה על זכויות משרתי המילואים בעבודה הורחבה בשורת מהלכים זמניים ומתוחכמים (חקיקה קבועה, חקיקה זמנית וצו הרחבה), מה שפגע בוודאות המשרתים והמעסיקים ועלול להוות תמריץ שלילי להעסקתם.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "MEDIUM",
+      "layer": 5,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["NEW:מינהל ההסדרה והאכיפה במשרד העבודה", "ORG-MOD"],
+      "places": [],
+      "population_groups": ["RESERVISTS"],
+      "domains": ["RESERVISTS", "BUSINESS_EMPLOYMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "נפגעה רמת הוודאות של משרתי המילואים, בני זוגם"
+    },
+    {
+      "key": "F8",
+      "statement_he": "סמכויות הטיפול בפגיעה בזכויות בעבודה מפוזרות בין מינהל ההסדרה והאכיפה, משרד הביטחון ונציבות שוויון הזדמנויות ויכולות לחפוף; כל גוף הנגיש מידע בנפרד, ולא פורסם מידע על זכויות ההורה האחר שאינו בן זוג.",
+      "finding_type": "MISSING_SINGLE_OWNER",
+      "severity": "MEDIUM",
+      "layer": 1,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["NEW:מינהל ההסדרה והאכיפה במשרד העבודה", "ORG-MOD", "NEW:נציבות שוויון הזדמנויות בעבודה", "ORG-IDF"],
+      "places": [],
+      "population_groups": ["RESERVISTS"],
+      "domains": ["RESERVISTS", "BUSINESS_EMPLOYMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "סמכויות הטיפול במקרים של פגיעה בזכויות בעבודה נתונות לכמה גופים"
+    },
+    {
+      "key": "F9",
+      "statement_he": "מספר המקרים של חשש לפגיעה בזכויות בעבודה שטופלו באוקטובר 2023 עד מאי 2024 היה פי כארבעה מהממוצע בשנים קודמות, ומספר בקשות ההיתר לפיטורים כמעט פי שבעה.",
+      "finding_type": "OTHER",
+      "severity": "MEDIUM",
+      "layer": 5,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["ORG-MOD", "NEW:מינהל ההסדרה והאכיפה במשרד העבודה"],
+      "places": [],
+      "population_groups": ["RESERVISTS"],
+      "domains": ["RESERVISTS", "BUSINESS_EMPLOYMENT"],
+      "figures": [
+        {"value": 4, "unit": "COUNT", "measure_he": "פי כמה גדל מספר המקרים של חשש לפגיעה בזכויות (OCR לא ודאי)", "as_of": "2024-05"},
+        {"value": 7, "unit": "COUNT", "measure_he": "פי כמה גדל מספר בקשות ההיתר לפיטורים (כמעט, OCR לא ודאי)", "as_of": "2024-05"}
+      ],
+      "repeat_of": null,
+      "page": 4,
+      "quote": "כמעט פי שבעה בקשות ופי"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "משרד האוצר, בשיתוף משרד הביטחון, בט\"ל וצה\"ל, יעגן בחוק ללא הגבלת זמן את העלאת התגמול המזערי היומי, לכל הפחות לסכום שלא יפחת משכר המינימום ליום עבודה.",
+      "directed_to": ["ORG-MOF", "ORG-MOD", "ORG-NII", "ORG-IDF"],
+      "addresses": ["F2"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 10,
+      "quote": "לעגן בחוק את העלאת סכום התגמול המזערי היומי ללא הגבלת זמן"
+    },
+    {
+      "key": "R2",
+      "action_he": "משרד האוצר ושותפיו יקדמו הסדר קבוע לשיפוי מעסיקים על הפרשות סוציאליות גם לאחר 2025, כולל תנאי השיפוי.",
+      "directed_to": ["ORG-MOF", "ORG-MOD", "ORG-NII", "ORG-IDF"],
+      "addresses": ["F3"],
+      "intervention_type": ["MITIGATE"],
+      "urgency": "MEDIUM",
+      "page": 10,
+      "quote": "הסדר לשיפוי מעסיקים בגין הפרשות סוציאליות של עובדיהם"
+    },
+    {
+      "key": "R3",
+      "action_he": "לשנות את אופן חישוב תגמול המילואים כדי לצמצם את שחיקת שיעור התגמול הנוסף ככל שתקופת השירות מתארכת, ולהתאים את החקיקה להיקף שירות גדל.",
+      "directed_to": ["ORG-MOF", "ORG-MOD", "ORG-NII", "ORG-IDF"],
+      "addresses": ["F4"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 10,
+      "quote": "לשנות את אופן חישוב תגמול המילואים ולצמצם את מגמת השחיקה"
+    },
+    {
+      "key": "R4",
+      "action_he": "משרד האוצר יבחן הסדרת תשלום תגמול לעצמאים גם מעבר ל-2025 כדי שהכנסתם לא תיפגע, ובט\"ל ישתף פעולה עם צה\"ל לצורך מיצוי זכויות העצמאים.",
+      "directed_to": ["ORG-MOF", "ORG-NII", "ORG-IDF"],
+      "addresses": ["F5"],
+      "intervention_type": ["MITIGATE"],
+      "urgency": "MEDIUM",
+      "page": 10,
+      "quote": "להסדיר גם מעבר לשנת"
+    },
+    {
+      "key": "R5",
+      "action_he": "בט\"ל יקדם חובת דיווח מעסיקים שמפרידה בין שכר עבודה לתגמול מילואים, ובט\"ל וצה\"ל עם החשב הכללי ימסדו ממשקי בקרה משותפים המשלבים נתוני תקופות שירות והכנסות.",
+      "directed_to": ["ORG-NII", "ORG-IDF", "ORG-MOF"],
+      "addresses": ["F6"],
+      "intervention_type": ["DETECT", "PREVENT"],
+      "urgency": "HIGH",
+      "page": 10,
+      "quote": "ימסדו ממשקי בקרה משותפים על תשלום תגמול המילואים"
+    },
+    {
+      "key": "R6",
+      "action_he": "משרד הביטחון והאוצר ייבחנו את הסדרי התגמול והמענקים לפי תפקיד בשירות, תוך עיגון בחקיקה של ההבחנה בין מערך לוחם ושאינו לוחם.",
+      "directed_to": ["ORG-MOD", "ORG-MOF", "ORG-NII", "ORG-IDF"],
+      "addresses": ["F1", "F2"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 10,
+      "quote": "תוך עיגון בחקיקה של ההבחנה בין משרתי מילואים במערך הלוחם"
+    },
+    {
+      "key": "R7",
+      "action_he": "משרד העבודה יבחן בראייה כוללת, עם שותפים, את היקף הזכויות וההגנה בעבודה למשרתי המילואים, בני זוגם, ההורים האחרים והנפצעים, וימליץ לשר העבודה על הסדרה.",
+      "directed_to": ["NEW:משרד העבודה", "NEW:משרד המשפטים", "ORG-MOF", "ORG-MOD", "ORG-IDF"],
+      "addresses": ["F7", "F8"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 11,
+      "quote": "את היקף הזכויות וההגנה בעבודה שיש להעניק למשרתי המילואים"
+    },
+    {
+      "key": "R8",
+      "action_he": "משרד הביטחון, משרד העבודה ונציבות שוויון הזדמנויות ימשיכו לעקוב אחר מקרי פגיעה בזכויות, ויפעלו באופן יזום מול מעסיקים ומשרתים, כולל פעולות הסברה וסקרים.",
+      "directed_to": ["ORG-MOD", "NEW:משרד העבודה", "NEW:נציבות שוויון הזדמנויות בעבודה"],
+      "addresses": ["F8", "F9"],
+      "intervention_type": ["DETECT", "PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 11,
+      "quote": "ימשיכו לעקוב אחר המקרים שבהם עלה חשש לפגיעה בזכויות"
+    },
+    {
+      "key": "R9",
+      "action_he": "צה\"ל, בשיתוף משרד העבודה, משרד הביטחון ונציבות שוויון הזדמנויות, ימשיך להפעיל את המרכז המטכ\"לי להנגשת מידע וריכוז ובניתוב פניות משרתי המילואים.",
+      "directed_to": ["ORG-IDF", "NEW:משרד העבודה", "ORG-MOD"],
+      "addresses": ["F8"],
+      "intervention_type": ["MITIGATE"],
+      "urgency": "LOW",
+      "page": 11,
+      "quote": "ימשיך להפעיל את המרכז המטכ\"לי לצורך הנגשת המידע"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "מבקר המדינה ציין לחיוב את המעבר של בט\"ל לתשלום תגמול מילואים מדי חודש בחודשו ואת פעולות ההסברה ומיצוי הזכויות; צה\"ל הקים בנוסף מרכז מטכ\"לי לסיוע למשרתי המילואים ולבני משפחותיהם.",
+      "orgs": ["ORG-NII", "ORG-IDF"],
+      "page": 9,
+      "quote": "מציין לחיוב את המעבר של בט\"ל לתשלום תגמול מילואים מדי חודש"
+    }
+  ],
+  "prior_warnings": [],
+  "assumptions": [],
+  "legal_bases": [
+    {"ref_he": "חוק הביטוח הלאומי [נוסח משולב], התשנ\"ה-1995", "basis_type": "PRIMARY_LAW", "year": 1995, "page": 2},
+    {"ref_he": "חוק שירות המילואים, התשס\"ח-2008", "basis_type": "PRIMARY_LAW", "year": 2008, "page": 6},
+    {"ref_he": "תקנות לשיפוי מעסיקים בגין הפרשות סוציאליות בשירות מילואים", "basis_type": "REGULATION", "year": 2024, "page": 6}
+  ],
+  "systems": [],
+  "programs": [
+    {"name_he": "המרכז המטכ\"לי-לאומי לסיוע וטיפול במשרתי המילואים ובני משפחותיהם", "owner": "ORG-IDF", "budget_nis": null, "page": 9}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "הסדרי תגמול והגנה על משרתי מילואים שנחקקו כזמניים בעת מלחמה יוצרים אי-ודאות; יש לעגן אותם לטווח ארוך ולהצמיד אליהם בקרה משותפת.", "from": ["F2", "F3", "F6", "F7"]}
+  ]
+}

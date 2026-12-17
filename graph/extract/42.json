@@ -1,0 +1,376 @@
+{
+  "unit": "2026-Evacuation-210",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": null,
+    "audit_period": "12.2023–07.2024",
+    "summary_he": "הביקורת בחנה את מתן שירותי הרווחה למפונים ב-12 רשויות מפונות וב-14 רשויות קולטות. נמצא שלא הייתה היערכות מוקדמת של משרד הרווחה לקליטת מפונים, שתקני עובדים סוציאליים חולקו שלא באופן יחסי לעומס, שמידע על מטופלי רווחה לא הועבר לרשויות הקולטות, שאיתור הנזקקים נעשה ללא מערך מוסדר, ושהמענה לנוער בסיכון ולפעילות הפגה היה חלקי ובלי תקציב ייעודי.",
+    "domains": ["WELFARE", "EVACUATION", "MENTAL_HEALTH", "LOCAL_GOVERNMENT", "YOUTH"],
+    "audited_orgs": ["ORG-MOLSW", "ORG-MOIN", "LA:אשקלון", "LA:קריית שמונה", "LA:שדרות", "LA:אילת", "LA:טבריה", "LA:ירושלים", "LA:תל אביב-יפו", "LA:אשכול", "LA:תמר"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "לא הייתה למשרד הרווחה תוכנית היערכות מוסדרת לקליטת מפונים ולמתן שירותי רווחה בחירום בהיקף כזה; הרשויות הקולטות הקימו כל אחת מערך שונה לפי יכולתה, והמשרד פעל בעיקר כגורם משלים.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "CRITICAL",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": "PHS-2",
+      "orgs": ["ORG-MOLSW"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["WELFARE", "EVACUATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "למשרד הרווחה לא הייתה תוכנית מוסדרת לאספקת צורכי רווחה במצב שנוצה"
+    },
+    {
+      "key": "F2",
+      "statement_he": "בחודשים הראשונים התמקד סיוע משרד הרווחה במלונות באופן אד הוק ונקודתי, ללא מיפוי צרכים וללא מידע על משפחות המוכרות לרווחה ביישובי המפונים; מחלקת הרווחה של הרשות הקולטת נשאה בעיקר הנטל, והדבר הוליד מענים חלקיים וטיפול לקוי.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-2",
+      "orgs": ["ORG-MOLSW", "LA:אילת", "LA:טבריה"],
+      "places": [],
+      "population_groups": ["EVACUEES", "ELDERLY", "DISABLED", "CHILDREN"],
+      "domains": ["WELFARE", "EVACUATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 4,
+      "quote": "הסיוע שהעניקו נציגי משרד הרווחה והביטחון החברתי בחודשים אלו היה אד הוק ונקודתי"
+    },
+    {
+      "key": "F3",
+      "statement_he": "תקני עובדים סוציאליים חולקו שלא ביחס למספר המפונים שנקלטו: לאילת הוקצו 10 תקנים לכ-44% מהמפונים בשיא (תקן ל-6,000 מפונים), לעומת תקן לכל כ-800 מפונים בטבריה וירושלים; למועצה האזורית תמר, שקלטה פי שמונה מתושביה, לא הוקצו תקנים.",
+      "finding_type": "GAP_RESOURCE_ALLOCATION",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-2",
+      "orgs": ["ORG-MOLSW", "LA:אילת", "LA:תמר", "LA:טבריה", "LA:ירושלים", "LA:תל אביב-יפו"],
+      "places": ["אילת", "תמר"],
+      "population_groups": ["EVACUEES"],
+      "domains": ["WELFARE", "EVACUATION", "LOCAL_GOVERNMENT"],
+      "figures": [
+        {"value": 6000, "unit": "RATIO", "measure_he": "מפונים לתקן אחד באילת בשיא (OCR לא ודאי בנתוני התקנים)", "as_of": "2024-01"},
+        {"value": 13000, "unit": "PERSONS", "measure_he": "מפונים בשיא במועצה האזורית תמר, פי שמונה מתושביה", "as_of": "2024"},
+        {"value": 44, "unit": "PERCENT", "measure_he": "שיעור המפונים שקלטה אילת מכלל המפונים בשיא (OCR לא ודאי)", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "לאילת הוקצו סו תקנים, אף ששיעור המפונים שקלטה היה גבוה מרשויות אלו"
+    },
+    {
+      "key": "F4",
+      "statement_he": "תקנים שהוקצו לרשויות מפונות אוישו רק בשיעור נמוך: כשליש עד ינואר 2024 במדגם, שדרות איישה כ-75% מהתקנים (חסרו 5 עו״סים), אשכול רק 23% (חסרו 24 עו״סים), וחוף אשקלון וקריית שמונה והגליל העליון התקשו לגייס.",
+      "finding_type": "GAP_WORKFORCE",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-2",
+      "orgs": ["ORG-MOLSW", "LA:שדרות", "LA:אשכול", "LA:חוף אשקלון", "LA:קריית שמונה", "LA:הגליל העליון"],
+      "places": [],
+      "population_groups": ["EVACUEES", "RESIDENTS_SOUTH", "RESIDENTS_NORTH"],
+      "domains": ["WELFARE", "LOCAL_GOVERNMENT"],
+      "figures": [
+        {"value": 23, "unit": "PERCENT", "measure_he": "שיעור איוש התקנים הנוספים באשכול", "as_of": "2024-01"},
+        {"value": 24, "unit": "COUNT", "measure_he": "עו״סים שחסרו באשכול", "as_of": "2024-01"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "המועצה האזורית אשכול איישה רק 23% מהתקנים שאושרו לה"
+    },
+    {
+      "key": "F5",
+      "statement_he": "מידע על מטופלי רווחה בשגרה לא הועבר מהרשויות המפונות לקולטות (מסירה הוסדרה רק לגבי אנשים עם מוגבלות ורק באוגוסט 2024), בעיקר בשל היעדר הסדרה לפי חוק הגנת הפרטיות; רוב הרשויות הקולטות לא קיבלו את פרטי המפונים.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "HIGH",
+      "layer": 4,
+      "gap_type": "MISSING",
+      "phase": "PHS-2",
+      "orgs": ["ORG-MOLSW", "ORG-MOIN", "ORG-MOJ"],
+      "places": [],
+      "population_groups": ["EVACUEES", "DISABLED", "ELDERLY"],
+      "domains": ["WELFARE", "EVACUATION", "INFORMATION_SYSTEMS"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "לא קיבלו את פרטיהם של המפונים שהסתייעו בעת שגרה בשירותי מחלקות הרווחה ברשויות המפונות"
+    },
+    {
+      "key": "F6",
+      "statement_he": "הנתונים שמעביר משרד הרווחה לרשויות דרך הכספת כוללים רק מקבלי גמלה בפועל של הביטוח הלאומי ועל תושבי הרשות בלבד; רוב הרשויות הקולטות לא ביקשו נתונים על המפונים, ובמצב חירום לא הייתה להן גישה למידע.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "MEDIUM",
+      "layer": 4,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-2",
+      "orgs": ["ORG-MOLSW", "ORG-NII"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["WELFARE", "INFORMATION_SYSTEMS"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "נתוני המוסד לביטוח לאומי, שמעביר משרד הרווחה לרשויות המקומיות במסגרת כספת נצורה, כוללים רק מקבלי גמלה בפועל"
+    },
+    {
+      "key": "F7",
+      "statement_he": "חלק מהרשויות לא תיעדו את תוצאות האיתור והמיפוי של אוכלוסיות הנזקקות לסיוע מיוחד, ומערכי המיפוי הוקמו ללא הכנה מוקדמת ובאופן שונה בכל רשות.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "MEDIUM",
+      "layer": 4,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-2",
+      "orgs": ["ORG-MOLSW", "LA:אילת", "LA:חיפה", "LA:נתניה"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["WELFARE", "EVACUATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "חלק מהרשויות שנבדקו לא תיעדו את תוצאות המיפוי והאיתור שעשו"
+    },
+    {
+      "key": "F8",
+      "statement_he": "הטיפול הנפשי שבאחריות מערכת הבריאות ניתן באיחור, וקיים חשש שמפונים בקהילה, מפונים עצמאיים, ומפונים במלונות מבודדים וברשויות קטנות לא קיבלו מענה טיפולי נדרש.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-2",
+      "orgs": ["ORG-MOLSW", "ORG-MOH"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["MENTAL_HEALTH", "WELFARE", "EVACUATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "הטיפול הנפשי שבאחריות מערכת הבריאות ניתן באיחור"
+    },
+    {
+      "key": "F9",
+      "statement_he": "ברשויות המפונות מהדרום זינק מספר מטופלי הרווחה: באשקלון עלה מספר המטופלים עם מוגבלות ב-105%, בשדרות 100% באלימות ובמוגבלות, ובאשכול נוספו משפחות שכולות, חטופים, פצועים ויתומים; הרשויות פעלו ללא יד מכוונת.",
+      "finding_type": "OTHER",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": null,
+      "phase": "PHS-2",
+      "orgs": ["LA:אשקלון", "LA:שדרות", "LA:אשכול", "LA:חוף אשקלון"],
+      "places": ["אשקלון", "שדרות"],
+      "population_groups": ["EVACUEES", "RESIDENTS_SOUTH", "BEREAVED", "DISABLED"],
+      "domains": ["WELFARE", "LOCAL_GOVERNMENT"],
+      "figures": [
+        {"value": 105, "unit": "PERCENT", "measure_he": "גידול במספר המטופלים עם מוגבלות וצרכים מיוחדים באשקלון (OCR לא ודאי)", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "בעיריית אשקלון גדל עקב המלחמה מספר המטופלים עם מוגבלות וצרכים מיוחדים בשיעור"
+    },
+    {
+      "key": "F10",
+      "statement_he": "גם ברשויות המפונות מהצפון עלה מספר מטופלי הרווחה (כ-1,384 פניות בקריית שמונה, עלייה של כ-50%, ו-150 תיקים חדשים בשלומי), ובהיעדר יד מכוונת כל רשות פעלה לפי יכולתה והבנתה, והמענה התמקד במפונים במלונות.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-2",
+      "orgs": ["LA:קריית שמונה", "LA:שלומי", "LA:מטולה", "LA:הגליל העליון", "ORG-MOLSW"],
+      "places": ["קריית שמונה", "שלומי"],
+      "population_groups": ["EVACUEES", "RESIDENTS_NORTH"],
+      "domains": ["WELFARE", "LOCAL_GOVERNMENT"],
+      "figures": [
+        {"value": 50, "unit": "PERCENT", "measure_he": "עלייה בפניות למחלקת הרווחה בקריית שמונה לעומת שגרה (OCR לא ודאי)", "as_of": "2024-02"}
+      ],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "בהיעדר יד מכוונת פעלה כל רשות בהתאם ליכולתה ולהבנתה"
+    },
+    {
+      "key": "F11",
+      "statement_he": "המענה לבני נוער בסיכון שפונו לא היה שיטתי; הדיווחים על מספרם הרב מעלים חשש שלא כולם קיבלו מענה ושחלקם נדחקים לשוליים ולהתנהגויות סיכון, וכ-10% מבני הנוער משדרות באילת לא צרכו מענה מסודר ומפוקח.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-2",
+      "orgs": ["ORG-MOLSW", "ORG-MOE", "LA:אילת", "LA:שדרות"],
+      "places": ["אילת"],
+      "population_groups": ["YOUTH", "EVACUEES"],
+      "domains": ["YOUTH", "WELFARE", "EDUCATION"],
+      "figures": [
+        {"value": 10, "unit": "PERCENT", "measure_he": "בני נוער משדרות באילת ללא מענה מסודר ומפוקח (OCR לא ודאי)", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "המענה לבני הנוער לא היה שיטתי, והדיווחים על מספרם הרב של בני הנוער"
+    },
+    {
+      "key": "F12",
+      "statement_he": "לפעילות הפגה לא הוקצה תקציב ייעודי; כל רשות נתנה בהתאם ליכולתה או כלל לא, עיריות אופקים ואשקלון לא ארגנו פעילות במלונות, ובשל חוסר תיאום היו מלונות שלא התקיימה בהם כל פעילות.",
+      "finding_type": "GAP_RESOURCE_ALLOCATION",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "MISSING",
+      "phase": "PHS-2",
+      "orgs": ["ORG-MOLSW", "ORG-MOIN", "LA:אופקים", "LA:אשקלון"],
+      "places": [],
+      "population_groups": ["EVACUEES", "CHILDREN", "ELDERLY"],
+      "domains": ["WELFARE", "EVACUATION", "COMMUNITY"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "למרות החשיבות של קיום פעילות הפגה במצבי טראומה וחירום לא הוקצה לכך תקציב ייעודי"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "משרד הרווחה יקבע מפתחות לתגבור כוח אדם בחירום במחלקות הרווחה של הרשויות המפונות והקולטות, וימצא תמריצים לאיוש מלא ולשימור ההון האנושי.",
+      "directed_to": ["ORG-MOLSW"],
+      "addresses": ["F3", "F4"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 10,
+      "quote": "יקבע מפתחות לצורך תגבור כוח האדם בשעת חירום במחלקות הרווחה הן של הרשויות המפונות והן של הרשויות הקולטות"
+    },
+    {
+      "key": "R2",
+      "action_he": "משרד הרווחה, בשיתוף משרדי הפנים והמשפטים, יסדיר טכנית ומשפטית את העברת המידע על אוכלוסיות עם צרכים מיוחדים מהרשות המפונה לקולטת בחירום, ובכלל זה מנגנון דרך הכספת.",
+      "directed_to": ["ORG-MOLSW", "ORG-MOIN", "ORG-MOJ"],
+      "addresses": ["F5", "F6"],
+      "intervention_type": ["PREVENT", "DETECT"],
+      "urgency": "HIGH",
+      "page": 10,
+      "quote": "יסדיר את הליכי העברת המידע בין הרשות המפונה לרשות הקולטת בשעת בחירום (טכנית ומשפטית)"
+    },
+    {
+      "key": "R3",
+      "action_he": "משרד הרווחה, בשיתוף מחלקות הרווחה, יכין תוכנית להפעלה מיידית של מערך מיפוי אוכלוסייה מפונה, וביחד עם משרד הפנים יסדיר אחריות ומנגנון לאיתור קבוצות נזקקות שאינן במאגרים.",
+      "directed_to": ["ORG-MOLSW", "ORG-MOIN"],
+      "addresses": ["F2", "F7"],
+      "intervention_type": ["DETECT", "PREVENT"],
+      "urgency": "HIGH",
+      "page": 10,
+      "quote": "להכין תוכנית שתאפשר הפעלה מיידית של מערך מיפוי לאוכלוסייה שתפונה לתחומיהן"
+    },
+    {
+      "key": "R4",
+      "action_he": "הרשויות הקולטות יתעדו גם בחירום את תוצאות האיתור של אוכלוסייה נזקקת, כדי לאפשר טיפול רציף.",
+      "directed_to": ["LA:הרשויות הקולטות"],
+      "addresses": ["F7"],
+      "intervention_type": ["DETECT"],
+      "urgency": "MEDIUM",
+      "page": 10,
+      "quote": "מומלץצ כי יתעדו גם בשעת חירום את תוצאות האיתור שעשו לגבי אוכלוסייה הנזקקת לסיוע מיוחד"
+    },
+    {
+      "key": "R5",
+      "action_he": "משרד הרווחה, בשיתוף הרשויות, יכין תוכניות רווחה ייעודיות לקליטה בחירום, כולל מענה למצבי דחק וטראומה, ויקצה משאבים ויעקוב אחר היישום.",
+      "directed_to": ["ORG-MOLSW"],
+      "addresses": ["F1", "F2"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 10,
+      "quote": "להכין, בשיתוף מחלקות הרווחה ברשויות המקומיות, תוכניות רווחה ייעודיות לקליטה בשעת חירום"
+    },
+    {
+      "key": "R6",
+      "action_he": "משרדי הרווחה והבריאות יגבשו בשיתוף הרשויות תוכנית היערכות למתן מענה טיפולי ונפשי למפונים בחירום, עם מנגנון לאספקת המענה בתיאום עם הרשויות הקולטות.",
+      "directed_to": ["ORG-MOLSW", "ORG-MOH"],
+      "addresses": ["F8"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 11,
+      "quote": "יפעל לגיבוש תוכנית למתן מענה טיפולי ונפשי בשעת חירום"
+    },
+    {
+      "key": "R7",
+      "action_he": "משרד הרווחה יבחן את מכלול מתן שירותי הרווחה במלחמה, יפיק לקחים ויגבש תוכניות גם למצבי פינוי נרחב ופיזור במקומות רבים, ובכלל זה הקצאת תקנים בחירום.",
+      "directed_to": ["ORG-MOLSW"],
+      "addresses": ["F1", "F3", "F4"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 11,
+      "quote": "להפיק לקחים מתוך ראייה כוללת בייחוד בהיבטים של מתן מענים בהיקף נרחב"
+    },
+    {
+      "key": "R8",
+      "action_he": "משרד הרווחה והרשויות יאתרו ויתכננו מענה לצורכי המפונים השבים הביתה ולאלה שבחרו שלא לשוב, כולל הנגשה ומיצוי זכויות.",
+      "directed_to": ["ORG-MOLSW", "LA:הרשויות המפונות"],
+      "addresses": ["F9", "F10"],
+      "intervention_type": ["RECOVER"],
+      "urgency": "MEDIUM",
+      "page": 11,
+      "quote": "למפות את הצרכים, בקרב המפונים השבים הביתה וגם בקרב אלו שבחרו שלא לשוב בשלב זה"
+    },
+    {
+      "key": "R9",
+      "action_he": "הרשויות המפונות מהצפון ייצרו קשר עם כלל תושביהן המפונים, גם בקהילה, כדי להבטיח שירותי רווחה במקום שהותם.",
+      "directed_to": ["LA:הרשויות המפונות מהצפון"],
+      "addresses": ["F10"],
+      "intervention_type": ["DETECT"],
+      "urgency": "MEDIUM",
+      "page": 11,
+      "quote": "לפעול ליצירת קשר עם כלל תושביהן המפונים, כדי לוודא שגם המפונים בקהילה"
+    },
+    {
+      "key": "R10",
+      "action_he": "משרדי החינוך והרווחה יגדירו את תפקידי הרשויות המפונות והקולטות בטיפול בנוער מפונה, ויגבשו תוכנית פעולה מקיפה לשיקום בני נוער בסיכון ולאיתור ממוקד של מי ששבו לבתיהם.",
+      "directed_to": ["ORG-MOE", "ORG-MOLSW"],
+      "addresses": ["F11"],
+      "intervention_type": ["PREVENT", "RECOVER"],
+      "urgency": "HIGH",
+      "page": 12,
+      "quote": "על משרד הרווחה לגבש בשיתוף עם הרשויות המפונות שטרם עשו זאת, תוכנית פעולה מקיפה ומתכללת ליישום מיידי"
+    },
+    {
+      "key": "R11",
+      "action_he": "הרשויות המפונות ירכזו מידע על היקף המפונים ופילוחם לפי גיל בכל מתקן קליטה, ישמרו על קשר עם התושבים ועל המסגרת הקהילתית, וידאגו לפעילויות הפגה לכל מפונה.",
+      "directed_to": ["LA:הרשויות המפונות"],
+      "addresses": ["F12", "F7"],
+      "intervention_type": ["DETECT", "MITIGATE"],
+      "urgency": "MEDIUM",
+      "page": 12,
+      "quote": "ירכזו מידע על היקף המפונים ופילוח לפי גיל בכל מתקן קליטה"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "כל 14 הרשויות הקולטות הצליחו, בדרכים שונות וללא היערכות מוקדמת, לאתר את צורכי הרווחה של המפונים ולספק סיוע נפשי וטיפולי, ומשרד הרווחה סייע בתוספת תקנים וגיוס עובדיו.",
+      "orgs": ["LA:הרשויות הקולטות", "ORG-MOLSW"],
+      "page": 13,
+      "quote": "הצליחו לפעול בדרכים שונות ומגוונות לאיתור צורכי הרווחה של המפונים שהן קלטו"
+    },
+    {
+      "statement_he": "רוח ההתנדבות והחברה האזרחית סייעו רבות למפונים; ובתחום הנוער בסיכון משתף הפעולה בין עיריות שדרות ואילת, משרדי החינוך והרווחה, החברה למתנ״סים, תנועות נוער וארגונים התנדבותיים ראוי לשבח.",
+      "orgs": ["LA:שדרות", "LA:אילת", "ORG-MOE", "ORG-MOLSW"],
+      "page": 9,
+      "quote": "ראוי לציין לשבח גם את רוח ההתנדבות ואת פועלה של החברה האזרחית בכללותה"
+    }
+  ],
+  "prior_warnings": [],
+  "assumptions": [],
+  "legal_bases": [
+    {"ref_he": "נוהל פס״ח 14 של משרד הפנים - בניית מערך הקליטה ברשות המקומית", "basis_type": "PROCEDURE", "year": null, "page": 2},
+    {"ref_he": "תקנון עבודה סוציאלית (תע״ס)", "basis_type": "PROCEDURE", "year": null, "page": 2},
+    {"ref_he": "תורת ההפעלה לאירועי חירום ומשבר של משרד הרווחה", "basis_type": "PROCEDURE", "year": null, "page": 5},
+    {"ref_he": "חוק הגנת הפרטיות, התשמ״א-1981", "basis_type": "PRIMARY_LAW", "year": 1981, "page": 5}
+  ],
+  "systems": [
+    {"name_he": "כספת נצורה להעברת נתוני רווחה וביטוח לאומי לרשויות", "operated_by": "ORG-MOLSW", "issue_he": "כוללת רק מקבלי גמלה בפועל ורק תושבי הרשות; הרשויות הקולטות לא ביקשו נתונים", "page": 6}
+  ],
+  "programs": [
+    {"name_he": "תקני עובדים סוציאליים לרשויות מפונות וקולטות בחירום", "owner": "ORG-MOLSW", "budget_nis": null, "page": 4}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "נדרשת תוכנית רווחה ייעודית לקליטה בחירום, עם מפתחות תקנים יחסיים למספר המפונים ולא לגודל הרשות.", "from": ["F1", "F3", "F4"]},
+    {"key": "L2", "statement_he": "העברת מידע על מטופלי רווחה מהרשות המפונה לקולטת צריכה הסדרה משפטית וטכנית מראש.", "from": ["F5", "F6", "F7"]},
+    {"key": "L3", "statement_he": "נוער בסיכון ופעילות הפגה דורשים אחריות מוגדרת ותקציב ייעודי בפינוי ממושך.", "from": ["F11", "F12"]}
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "unit": "2026-Security-Prisoners",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": "2026",
+    "audit_period": "08.2024–03.2025 (השלמות עד 02.2026)",
+    "summary_he": "הביקורת בחנה את היערכות שב\"ס וצה\"ל לכליאת אסירים ביטחוניים במלחמה, את התמודדות שב\"ס עם גידול במספר הכלואים, את ההשפעה על שב\"כ, את שחרור 19 לב\"חים ביולי 2024 ואת העמדת המחבלים לדין. נמצא שהיערכות המשרד לביטחון לאומי ושב\"ס לא הספיקה, חסרו כ-3,500 מקומות כליאה, שחרור הלב\"חים נעשה ללא אישור ראש הממשלה, ועד פברואר 2026 לא הועמד לדין אף מחבל.",
+    "domains": ["PRISONERS", "SECURITY", "GOVERNANCE"],
+    "audited_orgs": ["ORG-IPS", "NEW:המשרד לביטחון לאומי", "ORG-IDF", "NEW:שירות הביטחון הכללי", "ORG-NSC", "ORG-MOJ"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "ערב המלחמה ישראל הייתה במשבר כליאה לאומי: כ-16,200 כלואים לעומת תקן של 14,500 (כ-17% חריגה), ומימוש החלטת בג\"ץ להרחבת שטח המחיה נדחה.",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-0",
+      "orgs": ["ORG-IPS", "NEW:המשרד לביטחון לאומי"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["PRISONERS", "SECURITY"],
+      "figures": [
+        {"value": 16200, "unit": "PERSONS", "measure_he": "כלואים בשב\"ס בראשית אוקטובר 2023", "as_of": "2023-10"},
+        {"value": 14500, "unit": "COUNT", "measure_he": "תקן הכליאה בשב\"ס", "as_of": "2023-10"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "ערב פרוצ מלחמת חרבות ברזל כבר חרג מספר הכלואים במתקני שב\"ס בכ-1,700"
+    },
+    {
+      "key": "F2",
+      "statement_he": "תוכנית החירום של שב\"ס (2021) התבססה על הצפפה בלבד, ללא הערכת צורכי כליאה בתרחיש מלחמה, ללא תוכנית להכשרת מקומות נוספים וללא תקציב; לא נעשתה עבודת מטה משותפת עם צה\"ל לקליטת אסירים ביטחוניים באירועים חריגים.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "CRITICAL",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-IPS", "NEW:המשרד לביטחון לאומי", "ORG-IDF"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["PRISONERS", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "לא ביצעו צה\"ל ושב\"ס עבודת מטה לתיאום קליטת אסירים ביטחוניים באירועים חריגים"
+    },
+    {
+      "key": "F3",
+      "statement_he": "תוכניות צה\"ל המבצעיות לא כללו אומדן של היקף המעצרים הצפוי, אף שהוראת אמ\"ץ דורשת זאת; עד אוקטובר 2024 האומדן טרם הוכן, ופגע במוכנות שב\"ס וצה\"ל לקלוט אסירים.",
+      "finding_type": "GAP_SCENARIO_NOT_COVERED",
+      "severity": "HIGH",
+      "layer": 7,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-IDF", "ORG-IPS"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["PRISONERS", "SECURITY"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "לא הכין צה\"ל אומדן של היקף המעצרים הצפויים להתבצע"
+    },
+    {
+      "key": "F4",
+      "statement_he": "צה\"ל לא התכונן להקים בעצמו מתקני כליאה לטווח ארוך ולא שמר על כשירות בנושא, אף שהוראות אמ\"ץ מאפשרות זאת; בפברואר 2025 כלואים במתקניו כ-2,400 אסירים ביטחוניים.",
+      "finding_type": "MISSING_CAPABILITY_OR_REQUIREMENT",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-IDF"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["PRISONERS", "SECURITY"],
+      "figures": [{"value": 2400, "unit": "PERSONS", "measure_he": "אסירים ביטחוניים במתקני צה\"ל בפברואר 2025 (OCR לא ודאי)", "as_of": "2025-02"}],
+      "repeat_of": null,
+      "page": 15,
+      "quote": "צה\"ל לא התכונן למצב שבו הוא יידרש להקים בעצמו מתקני כליאה לתקופה ארוכת טווח"
+    },
+    {
+      "key": "F5",
+      "statement_he": "בפברואר 2025 היו בשב\"ס 10,147 אסירים ביטחוניים - גידול של כ-92% לעומת אוקטובר 2023 - ובמועד סיום הביקורת חסרו כ-3,500 מקומות כליאה לאסירים ביטחוניים; שב\"ס לא יכול היה לממש את ייעודו כארגון הכליאה הלאומי.",
+      "finding_type": "GAP_RECEPTION_CAPACITY",
+      "severity": "CRITICAL",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-IPS", "NEW:המשרד לביטחון לאומי"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["PRISONERS", "SECURITY"],
+      "figures": [
+        {"value": 10147, "unit": "PERSONS", "measure_he": "אסירים ביטחוניים בשב\"ס בפברואר 2025 (OCR לא ודאי)", "as_of": "2025-02"},
+        {"value": 3500, "unit": "COUNT", "measure_he": "מקומות כליאה חסרים לאסירים ביטחוניים", "as_of": "2025-02"},
+        {"value": 92, "unit": "PERCENT", "measure_he": "גידול במספר האסירים הביטחוניים לעומת אוקטובר 2023", "as_of": "2025-01"}
+      ],
+      "repeat_of": null,
+      "page": 15,
+      "quote": "חסרו במועד סיום הביקורת כ-3,500 מקומות לכליאתם של האסירים הביטחוניים"
+    },
+    {
+      "key": "F6",
+      "statement_he": "בעבודת המטה של המל\"ל ב-2024 לא נשקלה חלופה של כליאת לוחמי אויב במתקן כליאה פיקודי עורפי של צה\"ל; הוספת מקומות הכליאה בשב\"ס נעשתה מתוך אילוצי מלחמה ולא על בסיס אומדנים מראש (שב\"ס זוכה לציון לחיוב על התמודדותו).",
+      "finding_type": "GAP_STRATEGY",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-NSC", "ORG-IPS", "ORG-IDF"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["PRISONERS", "NATIONAL_STRATEGY"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "לא נשקלה חלופה של כליאת לוחמי אויב במתקן כליאה פיקודי עורפי בצה\"ל"
+    },
+    {
+      "key": "F7",
+      "statement_he": "חלופת מאסר בקהילה לא הוסדרה: כשלוש שנים אחרי החלטת הממשלה 1476 וחצי שנה אחרי הנחיית רה\"מ, טרם הושלם תזכיר חוק מוסכם, ולכן שב\"ס אינו יכול להקל בכך את העומס; גם מספר האסירים הפליליים גדל בכ-72%.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["NEW:המשרד לביטחון לאומי", "ORG-MOJ", "ORG-PMO"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["PRISONERS", "GOVERNANCE"],
+      "figures": [{"value": 72, "unit": "PERCENT", "measure_he": "גידול מספר האסירים הפליליים (OCR לא ודאי)", "as_of": "2025-01"}],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "העיכובים בהסדרת מתכונת הענישה של משמורת בקהילה מונעים משב\"ס"
+    },
+    {
+      "key": "F8",
+      "statement_he": "הגידול בכלואים הגדיל את היקף המשימות של סגל שב\"ס, שינה לרעה את יחסי העוצמה מול האסירים הביטחוניים והגביר את הסיכון לפגיעה פיזית ומילולית בסגל.",
+      "finding_type": "GAP_WORKFORCE",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-IPS"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["PRISONERS"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "השינוי לרעה ביחסי העוצמה בין אנשי הסגל לאסירים הביטחוניים"
+    },
+    {
+      "key": "F9",
+      "statement_he": "המחסור במקומות כליאה בשב\"ס פגע ביכולת שב\"כ לבצע מעצרים באיו\"ש ולבצע חקירות אפקטיביות: צומצם מספר המעצרים המתוכננים וחלקם לא בוצעו.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["NEW:שירות הביטחון הכללי", "ORG-IPS"],
+      "places": ["יהודה ושומרון"],
+      "population_groups": [],
+      "domains": ["SECURITY", "PRISONERS"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "המחסור האמור גרם לצמצום מספר המעצרים המתוכנן באיו\"ש"
+    },
+    {
+      "key": "F10",
+      "statement_he": "ב-1.7.24 שוחררו 19 לוחמים בלתי חוקיים (ובהם מנהל בית החולים שיפא) לפי המלצת שב\"כ ללא עדכון ראש הממשלה ואישורו, אף שלפי חוק הלב\"חים היה יסוד לכליאתם; לא נבחנה ההשפעה התודעתית ולא בוצעה בקרה על ההמלצה.",
+      "finding_type": "GAP_DECISION_LATENCY",
+      "severity": "CRITICAL",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["NEW:שירות הביטחון הכללי", "ORG-IDF", "ORG-NSC", "ORG-PMO"],
+      "places": ["רצועת עזה"],
+      "population_groups": ["HOSTAGES_AND_FAMILIES"],
+      "domains": ["SECURITY", "PRISONERS", "GOVERNANCE"],
+      "figures": [{"value": 19, "unit": "PERSONS", "measure_he": "לב\"חים ששוחררו ב-1.7.2024", "as_of": "2024-07-01"}],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "שוחררו ללא עדכון רה\"ם וקבלת אישורו ואף שלפי התבחינים שבחוק הלב\"חים"
+    },
+    {
+      "key": "F11",
+      "statement_he": "המל\"ל לא העביר לראש הממשלה את סיכום הדיון מ-11.6.24 על קליטת 170 הלב\"חים שנותרו בשדה תימן, ושחרור הלב\"חים לא אושר במל\"ל או בראש הממשלה.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-NSC", "ORG-PMO"],
+      "places": ["שדה תימן"],
+      "population_groups": [],
+      "domains": ["SECURITY", "GOVERNANCE"],
+      "figures": [{"value": 170, "unit": "PERSONS", "measure_he": "לב\"חים שנותרו בשדה תימן (OCR לא ודאי)", "as_of": "2024-06"}],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "לא מוכר שראש המל\"ל... העביר את סיכום הדיון לראש הממשלה"
+    },
+    {
+      "key": "F12",
+      "statement_he": "נכון לפברואר 2026 לא הועמד לדין אף מחבל שחשוד בפשעים חמורים ב-7 באוקטובר, בעקבות החלטת רה\"מ ושר המשפטים לא לקדם זאת בעת שחטופים הוחזקו בעזה; חוות דעת גובשו רק לחלק מהחשודים, ונדרשים תיקוני חקיקה בסדרי דין, ייצוג וראיות.",
+      "finding_type": "GAP_LEGAL_BASIS_WEAK",
+      "severity": "CRITICAL",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-PMO", "ORG-MOJ", "ORG-KNESSET"],
+      "places": [],
+      "population_groups": ["VICTIMS_AND_BEREAVED", "HOSTAGES_AND_FAMILIES"],
+      "domains": ["SECURITY", "PRISONERS", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "עדיין לא הועמד לדין על פשעיו שום מחבל שחשוד שביצע פשעים חמורים"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "הממשלה תראה בהגדלת מקומות הכליאה בשב\"ס ובהרחבת מרחב המחיה פרויקט לאומי; התכנון ייעשה בידי שב\"ס בשיתוף כל הגורמים, בהתאם לפסיקת בג\"ץ ולמגמת הגידול.",
+      "directed_to": ["ORG-GOV", "ORG-IPS"],
+      "addresses": ["F1", "F5"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 12,
+      "quote": "על הממשלה לראות בפרויקט להגדלת מספר מקומות הכליאה של אסירים המוחזקים בידי"
+    },
+    {
+      "key": "R2",
+      "action_he": "שב\"ס וצה\"ל יבחנו מחדש לאיזה תקן כליאה לאסירים ביטחוניים ברגיעה יתחייב שב\"ס, וישקלו תקנים נפרדים לאסירים ביטחוניים ופליליים, בוועדת ההיגוי והיישום למשבר הכליאה.",
+      "directed_to": ["ORG-IPS", "ORG-IDF", "NEW:המשרד לביטחון לאומי"],
+      "addresses": ["F1", "F2"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 12,
+      "quote": "לאיזה תקן כליאה המיועד לאסירים ביטחוניים ברגיעה יתחייב שב\"ס"
+    },
+    {
+      "key": "R3",
+      "action_he": "המשרד לביטחון לאומי ישקול כליאה בהיקף נרחב בחירום גם במתקנים שאינם של שב\"ס ובכוחות מילואים ייעודיים, ויגבש עם צה\"ל אומדן לאומי ארוך טווח של מקומות כליאה, כולל תרחיש ייחוס מעצר לב\"חים, וקביעת תוכניות עבודה ומקורות תקציב.",
+      "directed_to": ["NEW:המשרד לביטחון לאומי", "ORG-IDF", "ORG-IPS"],
+      "addresses": ["F2", "F3", "F5", "F6"],
+      "intervention_type": ["PREVENT", "BACKUP"],
+      "urgency": "HIGH",
+      "page": 12,
+      "quote": "לגבש, בשיתוף צה\"ל, אומדן לאומי ארוך טווח לגבי מקומות הכליאה הנדרשים בשב\"ס"
+    },
+    {
+      "key": "R4",
+      "action_he": "צה\"ל יתאם עם שב\"ס את מספר מקומות הכליאה לטווח ארוך שיידרש לתת בתרחיש מלחמה רב-זירתית, ויבטיח יכולת עמידה במשימה.",
+      "directed_to": ["ORG-IDF", "ORG-IPS"],
+      "addresses": ["F3", "F4"],
+      "intervention_type": ["BACKUP"],
+      "urgency": "HIGH",
+      "page": 12,
+      "quote": "צה\"ל יתאם עם שב\"ס, בהתאם לאומדן צה\"ל לגבי \"היקף מקומות כליאה נדרשים"
+    },
+    {
+      "key": "R5",
+      "action_he": "להשלים את גיבוש תזכיר החוק בעניין משמורת בקהילה כחלופת מאסר, בהתאם להנחיית רה\"מ.",
+      "directed_to": ["ORG-MOJ", "NEW:המשרד לביטחון לאומי"],
+      "addresses": ["F7"],
+      "intervention_type": ["MITIGATE"],
+      "urgency": "MEDIUM",
+      "page": 13,
+      "quote": "להשלים את גיבוש תזכיר החוק בעניין מתכונת ענישה חדשה של משמורת בקהילה"
+    },
+    {
+      "key": "R6",
+      "action_he": "שב\"ס יחזק גיוס, הרחבת הסד\"כ ושימור הסגל ואת יכולת המשילות כלפי האסירים הביטחוניים.",
+      "directed_to": ["ORG-IPS"],
+      "addresses": ["F8"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 13,
+      "quote": "על שב\"ס לחזק את יכולות הגיוס, הרחבת הסד\"כ ושימור אנשי הסגל שלו"
+    },
+    {
+      "key": "R7",
+      "action_he": "שב\"ס ושב\"כ ייערכו לתרחישים של הגדלה ניכרת במקומות הכליאה (במסגרת תוכנית כליאה לאומית) ולחקירות אפקטיביות גם כשמספר האסירים הביטחוניים גדל.",
+      "directed_to": ["ORG-IPS", "NEW:שירות הביטחון הכללי"],
+      "addresses": ["F9"],
+      "intervention_type": ["PREVENT", "BACKUP"],
+      "urgency": "HIGH",
+      "page": 13,
+      "quote": "על שב\"ס ושב\"כ להיערך לתרחישים שבהם נדרשת הגדלה ניכרת של מספר מקומות הכליאה"
+    },
+    {
+      "key": "R8",
+      "action_he": "שב\"כ וצה\"ל יקבעו קריטריונים להמלצה על שחרור לב\"חים בשיתוף המל\"ל והיועמ\"ש (כולל נזק תודעתי), ויובאו להכרעת שר הביטחון, ראש הממשלה ואף הקבינט עניינים של שחרור אסירים ביטחוניים מטעמים מדיניים או ביטחוניים.",
+      "directed_to": ["NEW:שירות הביטחון הכללי", "ORG-IDF", "ORG-NSC", "ORG-PMO", "ORG-MOD"],
+      "addresses": ["F10", "F11"],
+      "intervention_type": ["PREVENT", "ESCALATE"],
+      "urgency": "HIGH",
+      "page": 13,
+      "quote": "יש להביא להכרעת שר הביטחון, רה\"ם ואף הקבינט המדיני-ביטחוני עניינים הנוגעים לשחרור"
+    },
+    {
+      "key": "R9",
+      "action_he": "ראש הממשלה, שר המשפטים, היועמ\"ש, פרקליט המדינה והפרקליט הצבאי הראשי יקדמו ללא שיהוי את העמדת המחבלים לדין, וישלימו את הסדרת התשתית המשפטית הנדרשת.",
+      "directed_to": ["ORG-PMO", "ORG-MOJ"],
+      "addresses": ["F12"],
+      "intervention_type": ["RECOVER"],
+      "urgency": "HIGH",
+      "page": 14,
+      "quote": "יקדמו ללא שיהוי נוסף את הליכי העמדתם לדין כדי למצות את"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "המבקר מציין לחיוב את התמודדות שב\"ס עם הצורך בהוספת מקומות כליאה תוך כדי מלחמה ואת הוספת המקומות לטווח המיידי.",
+      "orgs": ["ORG-IPS"],
+      "page": 8,
+      "quote": "משרד מבקר המדינה מציין לחיוב את התמודדות שב\"ס"
+    }
+  ],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "ביולי 2022 קבע מנכ\"ל המשרד לביטחון הפנים כי ישראל נמצאת בעיצומו של משבר כליאה לאומי.",
+      "year": 2022,
+      "by": "NEW:המשרד לביטחון לאומי",
+      "acted_upon": "PARTIAL",
+      "page": 6,
+      "quote": "מדינת ישראל נמצאת בעיצומו של משבר כליאה לאומי"
+    }
+  ],
+  "assumptions": [
+    {"key": "A1", "statement_he": "תוכניות צה\"ל המבצעיות הניחו ששב\"ס יוכל לקלוט אסירים ביטחוניים לטווח ארוך.", "status": "REFUTED", "criticality": "HIGH", "page": 7}
+  ],
+  "legal_bases": [
+    {"ref_he": "פקודת בתי הסוהר [נוסח חדש], התשל\"ב-1971", "basis_type": "PRIMARY_LAW", "year": 1971, "page": 2},
+    {"ref_he": "חוק כליאתם של לוחמים בלתי חוקיים, התשס\"ב-2002", "basis_type": "PRIMARY_LAW", "year": 2002, "page": 3},
+    {"ref_he": "החלטת ממשלה 1476 - אימוץ המלצות הצוות הבין-משרדי לחלופות לעונש המאסר", "basis_type": "GOV_DECISION", "year": 2021, "page": 9},
+    {"ref_he": "הוראת אמ\"ץ בצה\"ל בעניין מעצרים ומתקני כליאה", "basis_type": "DIRECTIVE", "year": null, "page": 7},
+    {"ref_he": "הצעת חוק להעמדה לדין של משתתפי אירועי טבח 7 באוקטובר, התשפ\"ו-2026", "basis_type": "PRIMARY_LAW", "year": 2026, "page": 11}
+  ],
+  "systems": [],
+  "programs": [
+    {"name_he": "תוכנית לאומית ארוכת טווח לייעול והרחבת מערך הכליאה (החלטת ממשלה 1913)", "owner": "ORG-IPS", "budget_nis": null, "page": 6}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "תכנון תרחישי מלחמה צריך לכלול הערכה כמותית של מעצרים ושל מקומות כליאה, בתיאום בין הצבא לארגון הכליאה, לפני האירוע.", "from": ["F2", "F3", "F4", "F5"]},
+    {"key": "L2", "statement_he": "החלטות על שחרור אסירים בעלי סיכון ביטחוני דורשות הכרעה של הדרג המדיני ובדיקת השפעה תודעתית.", "from": ["F10", "F11"]}
+  ]
+}

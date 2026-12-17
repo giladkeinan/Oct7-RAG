@@ -1,0 +1,582 @@
+{
+  "unit": "2026-Emergency-104-Local",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": null,
+    "audit_period": "03.2024–11.2024",
+    "summary_he": "ביקורת על מיגון ומקלוט ברשויות המקומיות (אשקלון, גבעתיים, חולון, ביענה, הגלבוע) ובפזורה הבדואית. נמצא שכשליש מהתושבים ללא מיגון תקני, פקע\"ר הקפיא את תוכנית המיגון הרשותית ולא פיקח על הרשויות, מקלטים רבים לא כשירים, ותוכנית \"מגן הצפון\" תוקצבה בחלקה בלבד.",
+    "domains": ["CIVIL_PROTECTION", "LOCAL_GOVERNMENT", "EMERGENCY_MANAGEMENT", "EDUCATION"],
+    "audited_orgs": ["ORG-HFC", "ORG-MOE", "ORG-MOHOUSE", "LA:אשקלון", "LA:גבעתיים", "LA:חולון", "LA:ביענה", "LA:מועצה אזורית הגלבוע", "NEW:הרשות לפיתוח והתיישבות הבדואים בנגב", "NEW:המשרד לשוויון חברתי וקידום מעמד האישה"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "נכון לינואר 2025 כשליש מאזרחי ישראל (כ-3.2 מיליון, כ-33.6%) אינם מוגנים כראוי מפני טילים; גם ביישובי קו העימות בסוריה ולבנון חסר מיגון תקני לכ-42,000 תושבים.",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "CRITICAL",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-HFC", "ORG-GOV"],
+      "places": ["יישובי קו העימות בצפון", "עוטף עזה"],
+      "population_groups": ["GENERAL", "UNPROTECTED_HOUSING", "RESIDENTS_NORTH", "RESIDENTS_SOUTH"],
+      "domains": ["CIVIL_PROTECTION"],
+      "figures": [
+        {"value": 33.6, "unit": "PERCENT", "measure_he": "אוכלוסייה ללא מיגון תקני (OCR לא ודאי)", "as_of": "2025-01"},
+        {"value": 3200000, "unit": "PERSONS", "measure_he": "תושבים ללא מיגון תקני (OCR לא ודאי)", "as_of": "2025-01"},
+        {"value": 42000, "unit": "PERSONS", "measure_he": "תושבים ביישובי קו עימות ללא מיגון תקני (OCR לא ודאי)", "as_of": "2025-01"}
+      ],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "כשליש מאזרחי ישראל אינם מוגנים מפני טילים כראוי"
+    },
+    {
+      "key": "F2",
+      "statement_he": "פקע\"ר הקפיא את שלב ב' בתוכנית המיגון הרשותית (תמי\"ר) ולא אישר תוכניות רשויות במשך כשבע שנים, בלי תוכנית חלופית; אף אחת מהרשויות שנבדקו לא ידעה על ההקפאה.",
+      "finding_type": "NOT_EXECUTABLE_PAPER_PLAN",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "STALE",
+      "phase": null,
+      "orgs": ["ORG-HFC"],
+      "places": [],
+      "population_groups": ["UNPROTECTED_HOUSING"],
+      "domains": ["CIVIL_PROTECTION", "LOCAL_GOVERNMENT"],
+      "figures": [{"value": 7, "unit": "YEARS", "measure_he": "שנים ללא אישור תמי\"ר של רשויות", "as_of": "2024"}],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "בחר פקע\"ר להקפיא את ביצועו של השלב השני בתוכנית המיגון"
+    },
+    {
+      "key": "F3",
+      "statement_he": "פקע\"ר אינו משתמש בסמכויותיו ואינו מקיים בקרה על פעולות הרשויות בתחזוקת מקלטים ועל יישום הנחיותיו בתיקי האב.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-HFC"],
+      "places": [],
+      "population_groups": ["UNPROTECTED_HOUSING"],
+      "domains": ["CIVIL_PROTECTION", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "פקע\"ר אינו משתמש בסמכויותיו ואינו מקיים בקרה על פעולות הרשויות המקומיות"
+    },
+    {
+      "key": "F4",
+      "statement_he": "לעיריית אשקלון ולמועצה האזורית הגלבוע אין נתונים על מספר התושבים ללא מיגון תקני; בביענה ובגלבוע לא נבנו מסדי נתונים לפי בנייה בפועל, והגלבוע לא הזינה למערכות המידע הגיאוגרפיות שכבות ביטחון וחירום.",
+      "finding_type": "GAP_REGISTRY_FRAGMENTED",
+      "severity": "HIGH",
+      "layer": 4,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["LA:אשקלון", "LA:מועצה אזורית הגלבוע", "LA:ביענה"],
+      "places": ["אשקלון", "הגלבוע", "ביענה"],
+      "population_groups": ["UNPROTECTED_HOUSING"],
+      "domains": ["CIVIL_PROTECTION", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "לעיריית אשקלון ולמועצה האזורית הגלבוע אין נתונים על מספר התושבים ללא מיגון תקני"
+    },
+    {
+      "key": "F5",
+      "statement_he": "ביענה והגלבוע לא הכינו תוכנית מיגון רשותית, אשקלון הכינה תוכנית חלקית, ותוכנית חולון לא אושרה על ידי פקע\"ר; הרשויות לא תכננו פתרונות מיגון לאוכלוסייה בחירום.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["LA:ביענה", "LA:מועצה אזורית הגלבוע", "LA:אשקלון", "LA:חולון"],
+      "places": ["ביענה", "הגלבוע", "אשקלון", "חולון"],
+      "population_groups": ["UNPROTECTED_HOUSING"],
+      "domains": ["CIVIL_PROTECTION", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "המועצה המקומית ביענה והמועצה האזורית הגלבוע לא הכינו תוכנית מיגון רשותית"
+    },
+    {
+      "key": "F6",
+      "statement_he": "אשקלון, ביענה והגלבוע לא הכשירו מחסות המוניים בחניונים תת-קרקעיים או במבני ציבור לתושבים ללא מיגון תקני, ולא פרסמו מידע על מקלטים תת-קרקעיים ונגישים.",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["LA:אשקלון", "LA:ביענה", "LA:מועצה אזורית הגלבוע"],
+      "places": ["אשקלון", "ביענה", "הגלבוע"],
+      "population_groups": ["UNPROTECTED_HOUSING", "DISABILITY"],
+      "domains": ["CIVIL_PROTECTION", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "אשקלון, ביענה והגלבוע לא הכשירו מחסות המוניים בחניונים תת-קרקעיים או במבני ציבור"
+    },
+    {
+      "key": "F7",
+      "statement_he": "בפזורה הבדואית בנגב, כ-165,000 תושבים במבנים בלתי מוסדרים, לא היה מיגון כלל עד פרוץ המלחמה; מאז הוצבו כ-135 מיגוניות ו-64 מגנני \"הסקו\" עד ינואר 2025.",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "CRITICAL",
+      "layer": 3,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["NEW:הרשות לפיתוח והתיישבות הבדואים בנגב", "ORG-HFC"],
+      "places": ["הפזורה הבדואית בנגב"],
+      "population_groups": ["BEDOUIN", "UNPROTECTED_HOUSING"],
+      "domains": ["CIVIL_PROTECTION"],
+      "figures": [
+        {"value": 165000, "unit": "PERSONS", "measure_he": "תושבי הפזורה הבדואית במבנים בלתי מוסדרים", "as_of": "2025-01"},
+        {"value": 135, "unit": "COUNT", "measure_he": "מיגוניות שהוצבו בפזורה מפרוץ המלחמה", "as_of": "2025-01"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "שבה מתגוררים כ-165,000 תושבים במבנים בלתי מוסדרים, לא היה מיגון כלל עד לפרוץ"
+    },
+    {
+      "key": "F8",
+      "statement_he": "אשקלון, גבעתיים וחולון לא ערכו ביקורות בתדירות הנדרשת על תחזוקת מקלטים בבתים משותפים; נתוני הביקורת לא תועדו או לא נערכו.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["LA:אשקלון", "LA:גבעתיים", "LA:חולון"],
+      "places": ["אשקלון", "גבעתיים", "חולון"],
+      "population_groups": ["UNPROTECTED_HOUSING"],
+      "domains": ["CIVIL_PROTECTION", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "לא ערכו עיריות אשקלון, גבעתיים וחולון בתדירות הנדרשת ביקורות"
+    },
+    {
+      "key": "F9",
+      "statement_he": "בכ-11.7% מהמקלטים הציבוריים בישראל לא ניתן לשהות, וכחמישית מהם בעלי כשירות נמוכה או לא כשירים; ב-8 מקלטים ברשויות הערביות אין כשירות.",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-HFC"],
+      "places": [],
+      "population_groups": ["UNPROTECTED_HOUSING"],
+      "domains": ["CIVIL_PROTECTION"],
+      "figures": [
+        {"value": 11.7, "unit": "PERCENT", "measure_he": "מקלטים ציבוריים שלא ניתן לשהות בהם (OCR לא ודאי)", "as_of": "2025-01"},
+        {"value": 11775, "unit": "COUNT", "measure_he": "מקלטים ציבוריים בישראל", "as_of": "2025-01"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "נמצא כי בכ-11.7% מהמקלטים הציבוריים בישראל לא ניתן לשהות"
+    },
+    {
+      "key": "F10",
+      "statement_he": "רק 37 מתוך 11,775 מקלטים ציבוריים (0.3%) נמצאים ברשויות מקומיות של החברה הערבית, ו-8 מהם לא כשירים.",
+      "finding_type": "GAP_INEQUITY",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-HFC"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["CIVIL_PROTECTION", "LOCAL_GOVERNMENT"],
+      "figures": [
+        {"value": 37, "unit": "COUNT", "measure_he": "מקלטים ציבוריים ברשויות החברה הערבית", "as_of": "2025-01"},
+        {"value": 8, "unit": "COUNT", "measure_he": "מקלטים לא כשירים מתוך 37", "as_of": "2025-01"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "רק 37 מתוך 11,775 (0.3%) המקלטים הציבוריים בישראל נמצאים בשטחן של רשויות"
+    },
+    {
+      "key": "F11",
+      "statement_he": "פקע\"ר ערך מעט מאוד ביקורות במקלטים ציבוריים ברשויות: באשקלון רק מעטות מתוך 142 מקלטים, ובגבעתיים, בגלבוע ובחולון בשנים מסוימות כלל לא.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-HFC"],
+      "places": ["אשקלון", "גבעתיים", "הגלבוע", "חולון"],
+      "population_groups": ["UNPROTECTED_HOUSING"],
+      "domains": ["CIVIL_PROTECTION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "כלל ביקורות בגבעתיים בשנים !207 ו-2023, בגלבוע בשנים 2022 ו-2023 וחולון בשנת 2022."
+    },
+    {
+      "key": "F12",
+      "statement_he": "לפני המלחמה אשקלון והגלבוע השקיעו בתחזוקת מקלטים סכומים נמוכים (כ-417,000 ו-176,000 ש\"ח בממוצע לשנה); רק אחריה הגדילו ל-1.947 ו-1.793 מיליון ש\"ח, וגבעתיים וחולון בנו מרחבי מיגון בבתי ספר וגנים רק לאחר פרוץ המלחמה.",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["LA:אשקלון", "LA:מועצה אזורית הגלבוע", "LA:גבעתיים", "LA:חולון"],
+      "places": ["אשקלון", "הגלבוע", "גבעתיים", "חולון"],
+      "population_groups": ["STUDENTS", "UNPROTECTED_HOUSING"],
+      "domains": ["CIVIL_PROTECTION", "LOCAL_GOVERNMENT", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 417000, "unit": "NIS", "measure_he": "השקעה שנתית ממוצעת באשקלון בתחזוקת מקלטים לפני המלחמה", "as_of": "2023-10"},
+        {"value": 176000, "unit": "NIS", "measure_he": "השקעה שנתית ממוצעת בגלבוע בתחזוקת מקלטים לפני המלחמה", "as_of": "2023-10"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "בתחזוקה ובשיפוצ של מקלטים ציבורים ומקלטים במוסדות חינוך סכומים נמוכים"
+    },
+    {
+      "key": "F13",
+      "statement_he": "בבדיקת 246 מקלטים ציבוריים ברשויות אשקלון, גבעתיים, חולון והגלבוע נמצאו ליקויים רבים בתחזוקה: פתחי מילוט חסומים, היעדר חשמל, רטיבות, הצפה, דלתות שאינן נסגרות והיעדר תאורת חירום.",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["LA:אשקלון", "LA:גבעתיים", "LA:חולון", "LA:מועצה אזורית הגלבוע"],
+      "places": ["אשקלון", "גבעתיים", "חולון", "הגלבוע"],
+      "population_groups": ["UNPROTECTED_HOUSING"],
+      "domains": ["CIVIL_PROTECTION"],
+      "figures": [{"value": 246, "unit": "COUNT", "measure_he": "מקלטים ציבוריים שנבדקו על ידי משרד מבקר המדינה", "as_of": "2024"}],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "נמצאו ליקויים שונים בתחזוקתם: פתחי מילוט חסומים; אי-התקנת סולמות יציאה סמוך"
+    },
+    {
+      "key": "F14",
+      "statement_he": "נכון למרץ 2024 שיעור התלמידים ללא מיגון תקני בבתי הספר היה 25%; למשרד החינוך אין נתוני מיגון על 10,975 מתוך 21,419 כיתות גן (51%), ול-2,548 מתוך 5,530 מעונות (46%) אין מיגון תקני.",
+      "finding_type": "GAP_PHYSICAL_PROTECTION",
+      "severity": "CRITICAL",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOE", "ORG-HFC"],
+      "places": [],
+      "population_groups": ["STUDENTS", "CHILDREN"],
+      "domains": ["EDUCATION", "CIVIL_PROTECTION"],
+      "figures": [
+        {"value": 25, "unit": "PERCENT", "measure_he": "תלמידים ללא מיגון תקני ב-94% מבתי הספר (OCR לא ודאי)", "as_of": "2024-03"},
+        {"value": 10975, "unit": "COUNT", "measure_he": "כיתות גן ללא נתוני מיגון תקני", "as_of": "2024-08"},
+        {"value": 2548, "unit": "COUNT", "measure_he": "מעונות יום ללא מיגון תקני", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "לא היו למשרד החינוך נתונים על המיגון התקני ב-10,975 מתוך 21,419 כיתות גני הילדים"
+    },
+    {
+      "key": "F15",
+      "statement_he": "ברשויות שנבדקו פערי המיגון בבתי הספר נעו בין 11% באשקלון ל-41% בגלבוע ובביענה יותר מ-66% מהתלמידים ללא מיגון תקני; כתוצאה נפגעה הרציפות התפקודית ותלמידים למדו חלק מהימים במשך שלושה שבועות עד חודשיים.",
+      "finding_type": "GAP_SERVICE_CONTINUITY",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOE", "LA:ביענה", "LA:אשקלון", "LA:גבעתיים", "LA:חולון", "LA:מועצה אזורית הגלבוע"],
+      "places": ["ביענה", "אשקלון", "גבעתיים", "חולון", "הגלבוע"],
+      "population_groups": ["STUDENTS", "CHILDREN"],
+      "domains": ["EDUCATION", "CIVIL_PROTECTION"],
+      "figures": [
+        {"value": 66, "unit": "PERCENT", "measure_he": "תלמידים ללא מיגון תקני בביענה (יותר מ-)", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "בהיעדר מיגון תקני נפגעה הרציפות התפקודית של מוסדות החינוך ברשויות שנבדקו"
+    },
+    {
+      "key": "F16",
+      "statement_he": "אשקלון, גבעתיים והגלבוע לא הקפידו על תקינות המקלטים במוסדות חינוך, ואשקלון לא ביקרה אותם בשנים 2021-2023; פקע\"ר ביקר בבתי ספר רק לאחר 7.10.23.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "MEDIUM",
+      "layer": 9,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["LA:אשקלון", "LA:גבעתיים", "LA:מועצה אזורית הגלבוע", "ORG-HFC"],
+      "places": ["אשקלון", "גבעתיים", "הגלבוע"],
+      "population_groups": ["STUDENTS", "CHILDREN"],
+      "domains": ["EDUCATION", "CIVIL_PROTECTION", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "עיריות אשקלון וגבעתיים והמועצה האזורית הגלבוע לא הקפידו על תקינות המקלטים"
+    },
+    {
+      "key": "F17",
+      "statement_he": "תוכנית \"מגן הצפון\" תוקצבה בפועל ב-1.406 מיליארד ש\"ח מתוך 3 מיליארד שנדרשו (רק 7% עד פרוץ המלחמה), וניצול התקציב עמד על כ-52% בלבד.",
+      "finding_type": "GAP_BUDGET_SOURCE_MISSING",
+      "severity": "CRITICAL",
+      "layer": 8,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-HFC", "ORG-MOF", "ORG-MOD"],
+      "places": ["יישובי קו העימות בצפון"],
+      "population_groups": ["RESIDENTS_NORTH", "UNPROTECTED_HOUSING"],
+      "domains": ["CIVIL_PROTECTION", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 1406000000, "unit": "NIS", "measure_he": "תקצוב פקע\"ר בפועל למגן הצפון 2019-2024", "as_of": "2024-12"},
+        {"value": 3000000000, "unit": "NIS", "measure_he": "תקציב נדרש למגן הצפון בתקופה", "as_of": "2024-12"},
+        {"value": 52, "unit": "PERCENT", "measure_he": "ניצול התקציב שהוקצה (OCR לא ודאי)", "as_of": "2025-07"},
+        {"value": 7, "unit": "PERCENT", "measure_he": "תקצוב עד פרוץ המלחמה מסך ההחלטה", "as_of": "2023-10"}
+      ],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "תוקצב פקע\"ר בפועל בשנים 7039 - 7024 בסך של 1.406 מיליארד ש\"ח"
+    },
+    {
+      "key": "F18",
+      "statement_he": "החלטת הקבינט ב/302 התקבלה ללא מקורות תקציביים בהתאם לחוק יסודות התקציב, כפי שמבקר המדינה כבר העיר בדוח קודם, ולכן מימושה היה מוטל בספק.",
+      "finding_type": "GAP_REPEAT_FINDING",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-CABINET", "ORG-MOF", "ORG-MOD"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["CIVIL_PROTECTION", "ECONOMY_BUDGET"],
+      "figures": [],
+      "repeat_of": "דוח מבקר המדינה 2020",
+      "page": 9,
+      "quote": "החלטת הקבינט ב/ל30 התקבלה ללא הקצאה של מקורות תקציביים בהתאם לחוק יסודות התקציב"
+    },
+    {
+      "key": "F19",
+      "statement_he": "לפי החלטת ממשלה 1278 הועברו לעיריית אשקלון רק 2.7 מיליון ש\"ח (21%) מ-12.63 מיליון ש\"ח שהוקצו, עקב אי-ניצול תקציב לשיפוץ מקלטים ציבוריים והתנהלות איטית של העירייה.",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["LA:אשקלון", "ORG-MOF", "ORG-MOHOUSE"],
+      "places": ["אשקלון"],
+      "population_groups": ["UNPROTECTED_HOUSING"],
+      "domains": ["CIVIL_PROTECTION", "LOCAL_GOVERNMENT", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 12630000, "unit": "NIS", "measure_he": "סכום שהוקצה לעיריית אשקלון 2022-2023", "as_of": "2024"},
+        {"value": 2700000, "unit": "NIS", "measure_he": "סכום שהועבר בפועל", "as_of": "2024"},
+        {"value": 21, "unit": "PERCENT", "measure_he": "שיעור ההעברה מהסכום שהוקצה", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "לידיה רק 2.7 מיליון ש\"ח מהסכום שהקצו (21%)"
+    },
+    {
+      "key": "F20",
+      "statement_he": "משרד הבינוי והשיכון פרסם נוהל למענקים והלוואות לממ\"דים באשקלון רק ביוני 2023, כשנה ושלושה חודשים לאחר החלטת הממשלה; לכן תקציבי 2022 ו-2023 לא נוצלו ובפועל זכאי אחד קיבל מענק של 158,000 ש\"ח.",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-MOHOUSE", "ORG-MOF"],
+      "places": ["אשקלון"],
+      "population_groups": ["UNPROTECTED_HOUSING"],
+      "domains": ["CIVIL_PROTECTION", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 1, "unit": "COUNT", "measure_he": "זכאי שמימש את הסיוע בין יולי 2023 לספטמבר 2024", "as_of": "2024-09"},
+        {"value": 158000, "unit": "NIS", "measure_he": "מענק שניתן לזכאי יחיד", "as_of": "2024-09"}
+      ],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "רק ביוני 2023, כשנה ושלושה חודשים לאחר פרסום החלטת הממשלה"
+    },
+    {
+      "key": "F21",
+      "statement_he": "עם סגירת חדר המצב לחברה הערבית במאי 2024 לא נמצא גורם שיבצע את משימותיו, והמשרד לשוויון חברתי לא פנה לגופים נוספים לפני הסגירה.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "LOW",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["NEW:המשרד לשוויון חברתי וקידום מעמד האישה"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["EMERGENCY_MANAGEMENT", "CIVIL_PROTECTION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "לא נמצא גורם שיבצע את המשימות שביצע חדר המצב לחברה הערבית"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "לאחר גיבוש תפיסת המיגון המעודכנת, פקע\"ר ישוב לבדוק ולאשר את תוכניות המיגון הרשותיות (תמי\"ר) כדי להבטיח שהרשויות נערכות למיגון תושביהן.",
+      "directed_to": ["ORG-HFC"],
+      "addresses": ["F2", "F3"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 11,
+      "quote": "ישוב פקע\"ר לבדוק ולאשר את תוכניות המיגון הרשותיות (תמי\"ר)"
+    },
+    {
+      "key": "R2",
+      "action_he": "ביענה והגלבוע יכינו תוכנית מיגון רשותית כנדרש בתיק האב; עיריית אשקלון תמפה את אוכלוסייתה ותיתן מענה לפערי המיגון.",
+      "directed_to": ["LA:ביענה", "LA:מועצה אזורית הגלבוע", "LA:אשקלון"],
+      "addresses": ["F4", "F5", "F6"],
+      "intervention_type": ["DETECT", "PREVENT"],
+      "urgency": "HIGH",
+      "page": 11,
+      "quote": "המקומית ביענה והמועצה האזורית הגלבוע להכין תוכנית מיגון רשותית כנדרש בתיק האב"
+    },
+    {
+      "key": "R3",
+      "action_he": "הרשות להתיישבות הבדואים, עם פקע\"ר, תגבש תוכנית מקיפה למיגון הפזורה הבדואית הכוללת מיפוי עדכני ופתרונות מיגון, ותמשיך לקדם מעבר ליישובים מוסדרים.",
+      "directed_to": ["NEW:הרשות לפיתוח והתיישבות הבדואים בנגב", "ORG-HFC"],
+      "addresses": ["F7"],
+      "intervention_type": ["PREVENT", "MITIGATE"],
+      "urgency": "HIGH",
+      "page": 11,
+      "quote": "מומלץ כי הרשות להתיישבות הבדואים, בשיתוף פקע\"ה תגבש תוכנית מקיפה למיגון הפזורה"
+    },
+    {
+      "key": "R4",
+      "action_he": "אשקלון, גבעתיים וחולון יגבירו ביקורות יזומות ואכיפה על תחזוקת מקלטים בבתים משותפים; פקע\"ר יגביר פעילותו מולן ויבצע בקרה ופיקוח.",
+      "directed_to": ["LA:אשקלון", "LA:גבעתיים", "LA:חולון", "ORG-HFC"],
+      "addresses": ["F3", "F8"],
+      "intervention_type": ["DETECT", "PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 11,
+      "quote": "אשקלון, גבעתיים וחולון להגביה בעת שגרה ובשעת חירום, את הביקורות היזומות"
+    },
+    {
+      "key": "R5",
+      "action_he": "פקע\"ר יחזק את הפיקוח והבקרה על הרשויות בתחזוקת מקלטים ציבוריים וייקבע מנגנוני אכיפה ברורים להבטחת כשירות המקלטים.",
+      "directed_to": ["ORG-HFC"],
+      "addresses": ["F9", "F10", "F11", "F13"],
+      "intervention_type": ["DETECT", "PREVENT"],
+      "urgency": "HIGH",
+      "page": 11,
+      "quote": "שפקע\"ריפעל לחיזוק הפיקוח והבקרה על הרשויות המקומיות בהיבט של תחזוקת המקלטים"
+    },
+    {
+      "key": "R6",
+      "action_he": "אשקלון והגלבוע יערכו ביקורות תקופתיות על מקלטים ציבוריים ויתעדו אותן; אשקלון, גבעתיים והגלבוע יתקנו ליקויים במקלטים במוסדות חינוך; פקע\"ר יוודא ביקורות שוטפות.",
+      "directed_to": ["LA:אשקלון", "LA:מועצה אזורית הגלבוע", "LA:גבעתיים", "ORG-HFC"],
+      "addresses": ["F13", "F16"],
+      "intervention_type": ["DETECT", "RECOVER"],
+      "urgency": "MEDIUM",
+      "page": 11,
+      "quote": "על עיריות אשקלון והמועצה האזורית הגלבוע לערוך ביקורות תקופתיות על מצב תחזוקת"
+    },
+    {
+      "key": "R7",
+      "action_he": "ראש אגף התקציבים ומנכ\"ל משרד הביטחון יסדירו את המקור התקציבי למימוש מלא של תוכנית \"מגן הצפון\" והשלמת פערי המיגון ביישובי קו העימות.",
+      "directed_to": ["ORG-MOF", "ORG-MOD"],
+      "addresses": ["F17", "F18"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 11,
+      "quote": "על ראש אגף התקציבים במשרד האוצר ומנכ\"ל משרד הביטחון להסדיר את המקור התקציבי"
+    },
+    {
+      "key": "R8",
+      "action_he": "משרדי השיכון והאוצר יפיקו לקחים מהליך המענקים וההלוואות לממ\"דים וינהגו לפרסם את הנוהל סמוך למועד פרסום החלטת הממשלה.",
+      "directed_to": ["ORG-MOHOUSE", "ORG-MOF"],
+      "addresses": ["F19", "F20"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 12,
+      "quote": "משרדי השיכון והאוצר יבצעו הפקת לקחים לגבי הליך קבלת המענקים וההלוואות"
+    },
+    {
+      "key": "R9",
+      "action_he": "משרד החינוך יעדכן שוטף את נתוני שטחי המיגון במוסדות חינוך; עם פקע\"ר ומשרד האוצר יטמיע בתקנות מפתח מיגון מעודכן לאור לקחי המלחמה.",
+      "directed_to": ["ORG-MOE", "ORG-HFC", "ORG-MOF"],
+      "addresses": ["F14", "F15"],
+      "intervention_type": ["DETECT", "PREVENT"],
+      "urgency": "HIGH",
+      "page": 13,
+      "quote": "על משרד החינוך לעדכן את הנתונים על שטחי המיגון במוסדות החינוך באופן שוטף"
+    },
+    {
+      "key": "R10",
+      "action_he": "הצוות הבין-משרדי בראשות המל\"ל ישלים בחינת פערים ותוכנית רב-שנתית מתוקצבת, עם אגף התקציבים ומשרד הביטחון, בדגש על קווי העימות בצפון ובדרום, ויביאה לקבינט.",
+      "directed_to": ["ORG-NSC", "ORG-MOF", "ORG-MOD"],
+      "addresses": ["F1", "F17"],
+      "intervention_type": ["PREVENT", "ESCALATE"],
+      "urgency": "HIGH",
+      "page": 14,
+      "quote": "על הצוות הבין-משרדי בראשות המל\"ל להשלים את בחינת הפערים וגיבוש של תוכנית רב-שנתית מתוקצבת"
+    },
+    {
+      "key": "R11",
+      "action_he": "ראש הממשלה יביא לדיון מחודש בקבינט את פערי המיגון, יפעל לגיבוש תוכנית לאומית מתוקצבת וימסד בקרה ומעקב אחר יישומה.",
+      "directed_to": ["ORG-PMO", "ORG-CABINET"],
+      "addresses": ["F1", "F17", "F18"],
+      "intervention_type": ["ESCALATE"],
+      "urgency": "HIGH",
+      "page": 14,
+      "quote": "מומלל כי ראש הממשלה יביא לדיון מחודש בקבינט את סוגיית פערי המיגון"
+    },
+    {
+      "key": "R12",
+      "action_he": "משרד ראש הממשלה, עם המשרד לשוויון חברתי, יקים גוף מתכלל שירתום את משרדי הממשלה והשלטון המקומי לסגירת פערי המוכנות האזרחית של החברה הערבית.",
+      "directed_to": ["ORG-PMO", "NEW:המשרד לשוויון חברתי וקידום מעמד האישה"],
+      "addresses": ["F10", "F21"],
+      "intervention_type": ["SUBSTITUTE", "PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 13,
+      "quote": "שמשרד ראש הממשלה בשיתוף המשרד לשוויון חברתי, יפעלו להקמת גוף מתכלל שיוכל לרתום"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "גבעתיים וחולון הכשירו מחסות המוניים והכינו תיק מחסה המוני.",
+      "orgs": ["LA:גבעתיים", "LA:חולון"],
+      "page": 10,
+      "quote": "יצוין לחיוב שהרשויות המקומיות גבעתיים וחולון הכשירו מחסות המוניים והכינו עבורם"
+    },
+    {
+      "statement_he": "עיריית גבעתיים עורכת ביקורת רבעונית על תחזוקת המקלטים הציבוריים.",
+      "orgs": ["LA:גבעתיים"],
+      "page": 10,
+      "quote": "עיריית גבעתיים עורכת ביקורת על תחזוקת המקלטים הציבוריים שבתחום שיפוטה בכל"
+    },
+    {
+      "statement_he": "מענקי המיגון של משרד הבינוי והשיכון לתושבי קו העימות בצפון גדלו ב-35% בין 2021-2022, ותקציב הסיוע נוצל במלואו.",
+      "orgs": ["ORG-MOHOUSE"],
+      "page": 10,
+      "quote": "ונמצא כי תקציב הסיוע נוצל במלואו"
+    }
+  ],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "דוח קודם של מבקר המדינה (2020) העיר שהחלטת הקבינט ב/302 על תוכנית מיגון רב-שנתית התקבלה ללא מקורות תקציביים, ולכן מימושה מוטל בספק.",
+      "year": 2020,
+      "by": "ORG-SCO",
+      "acted_upon": "NO",
+      "page": 9,
+      "quote": "החלטת הקבינט ב/ל30 התקבלה ללא הקצאה של מקורות תקציביים בהתאם לחוק יסודות התקציב"
+    }
+  ],
+  "assumptions": [],
+  "legal_bases": [
+    {"ref_he": "חוק ההתגוננות האזרחית, התשי\"א-1951 (חוק הג\"א)", "basis_type": "PRIMARY_LAW", "year": 1951, "page": 2},
+    {"ref_he": "החלטת ועדת השרים לענייני ביטחון לאומי ב/302 \"מוכנות העורף למצבי חירום\" (16.7.18) - תוכנית מגן הצפון", "basis_type": "GOV_DECISION", "year": 2018, "page": 9},
+    {"ref_he": "החלטת ממשלה 1278 - סיוע במיגון העיר אשקלון", "basis_type": "GOV_DECISION", "year": 2022, "page": 9},
+    {"ref_he": "חוק יסודות התקציב, התשמ\"ה-1985", "basis_type": "PRIMARY_LAW", "year": 1985, "page": 9},
+    {"ref_he": "תיק אב להיערכות הרשויות המקומיות לחירום", "basis_type": "PROCEDURE", "year": null, "page": 5},
+    {"ref_he": "מנחה לתחזוקת מקלטים של פקע\"ר (יולי 2019, עודכן יוני 2024)", "basis_type": "DIRECTIVE", "year": 2019, "page": 6},
+    {"ref_he": "נוהל חירום של משרד החינוך - תחזוקת מקלטים במוסדות חינוך", "basis_type": "PROCEDURE", "year": null, "page": 8}
+  ],
+  "systems": [
+    {"name_he": "מערכת המידע הגיאוגרפית (GIS) של מועצה אזורית הגלבוע", "operated_by": "LA:מועצה אזורית הגלבוע", "issue_he": "לא הוזנו שכבות ביטחון וחירום ולכן אין מידע על מיקום מקלטים, מיגוניות ומרחבים מוגנים", "page": 6},
+    {"name_he": "מערכת המידע הגיאוגרפית של מועצה מקומית ביענה", "operated_by": "LA:ביענה", "issue_he": "אין מערכת מידע גיאוגרפית עירונית ואין שכבות חירום במערכת הוועדה המקומית", "page": 6}
+  ],
+  "programs": [
+    {"name_he": "מגן הצפון - תוכנית מיגון רב-שנתית", "owner": "ORG-HFC", "budget_nis": 1406000000, "page": 9},
+    {"name_he": "תוכנית מיגון רשותית (תמי\"ר)", "owner": "ORG-HFC", "budget_nis": null, "page": 5},
+    {"name_he": "סיוע בפתרונות מיגון דירתיים באשקלון (מענקים והלוואות)", "owner": "ORG-MOHOUSE", "budget_nis": null, "page": 4}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "תוכניות מיגון חייבות מקור תקציבי מוסדר ומעקב ביצוע, אחרת הן נשארות על הנייר ומשאירות פערי מיגון בעת מלחמה.", "from": ["F1", "F17", "F18", "F19", "F20"]},
+    {"key": "L2", "statement_he": "גוף מוסמך (פקע\"ר) חייב לפקח ולאכוף בפועל על תחזוקת מקלטים וקיום תוכניות רשותיות, ולא להשאיר זאת להחלטה וולונטרית של רשויות.", "from": ["F2", "F3", "F8", "F11", "F16"]},
+    {"key": "L3", "statement_he": "אוכלוסיות מוחלשות (פזורה בדואית, חברה ערבית) דורשות תכנון מיגון ייעודי כי אחרת נותרות ללא הגנה בסיסית.", "from": ["F7", "F10", "F21"]}
+  ]
+}

@@ -1,0 +1,406 @@
+{
+  "unit": "בנק ישראל - המשק והמדיניות הכלכלית בשנת מלחמה 2024",
+  "review": {
+    "review_type": "RESEARCH",
+    "issuer": "ORG-BOI",
+    "published_at": null,
+    "audit_period": "2024",
+    "summary_he": "פרק א' בדוח בנק ישראל לשנת 2024 סוקר את ההשפעה הכלכלית של המלחמה: צמיחה נמוכה בגלל מגבלות היצע (בעיקר מחסור בעובדים), גירעון וחוב גבוהים, אינפלציה מעל היעד וריבית ללא שינוי. הפרק מסיים בהמלצות מדיניות לטיפול בבעיות היסוד של המשק ובמחיר ארוך הטווח של המלחמה.",
+    "domains": ["ECONOMY_BUDGET", "BUSINESS_EMPLOYMENT", "NATIONAL_STRATEGY"],
+    "audited_orgs": ["ORG-GOV", "ORG-MOF", "ORG-BOI"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "המלחמה פגעה בפעילות הכלכלית: התוצר עלה ב-0.9% בלבד ב-2024, התוצר העסקי ירד ב-0.8%, וגם בסוף השנה רמות התוצר היו נמוכות מערב המלחמה.",
+      "finding_type": "OTHER",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["ORG-GOV"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 0.9, "unit": "PERCENT", "measure_he": "צמיחת התוצר ב-2024", "as_of": "2024"},
+        {"value": -0.8, "unit": "PERCENT", "measure_he": "שינוי התוצר העסקי ב-2024", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 1,
+      "quote": "התוצר עלה ב-0.9 אחוז בלבד ביחס ל-2023, והתוצר העסקי הצטמצם ב-0.8 אחוז"
+    },
+    {
+      "key": "F2",
+      "statement_he": "החסם העיקרי לצמיחה היה מגבלת היצע: איסור כניסת פועלים פלסטינים (כ-3.4 נקודות אחוז) וגיוס המילואים (כ-1.5 נקודות) פגעו בהיצע התוצר העסקי בכ-4.9 נקודות אחוז, והחלפת הפועלים בעובדים זרים הייתה איטית וחלקית.",
+      "finding_type": "GAP_WORKFORCE",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-GOV"],
+      "places": [],
+      "population_groups": ["RESERVISTS"],
+      "domains": ["BUSINESS_EMPLOYMENT", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 3.4, "unit": "PERCENT", "measure_he": "פגיעה בהיצע התוצר העסקי מאיסור כניסת פועלים פלסטינים (נקודות אחוז)", "as_of": "2024"},
+        {"value": 1.5, "unit": "PERCENT", "measure_he": "פגיעה בהיצע התוצר העסקי מגיוס מילואים (נקודות אחוז)", "as_of": "2024"},
+        {"value": 4.9, "unit": "PERCENT", "measure_he": "סך הפגיעה בהיצע העבודה בתוצר העסקי (נקודות אחוז)", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "החסם העיקרי לצמיחה גבוהה יותר השנה היה מגבלת היצע"
+    },
+    {
+      "key": "F3",
+      "statement_he": "המדיניות הפיסקלית הייתה מרחיבה מאוד: גירעון הממשלה הגיע ל-6.8% מהתוצר וגירעון הממשלה הרחבה ל-9.4%, והצריכה הציבורית (ללא יבוא ביטחוני) גדלה ב-13.5%.",
+      "finding_type": "OTHER",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["ORG-GOV", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 6.8, "unit": "PERCENT", "measure_he": "גירעון תקציב הממשלה באחוזי תוצר", "as_of": "2024"},
+        {"value": 9.4, "unit": "PERCENT", "measure_he": "גירעון הממשלה הרחבה באחוזי תוצר", "as_of": "2024"},
+        {"value": 13.5, "unit": "PERCENT", "measure_he": "גידול הצריכה הציבורית ללא יבוא ביטחוני", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 16,
+      "quote": "ל-6.8 אחוזי תוצר, וגירעון הממשלה הרחבה - ל-9.4 אחוזי תוצר"
+    },
+    {
+      "key": "F4",
+      "statement_he": "הממשלה מימנה את הוצאות המלחמה השוטפות בהגדלת החוב, שהגיע לכ-68% מהתוצר (עלייה של כ-8 נקודות אחוז לעומת ערב המלחמה), לצד צעדים מרסנים בהיקף דומה לגידול הצפוי בהוצאות.",
+      "finding_type": "GAP_BUDGET_SOURCE_MISSING",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-GOV", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 68, "unit": "PERCENT", "measure_he": "יחס החוב הציבורי לתוצר", "as_of": "2024"},
+        {"value": 8, "unit": "PERCENT", "measure_he": "עלייה ביחס החוב לתוצר לעומת ערב המלחמה (נקודות אחוז)", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 1,
+      "quote": "מימנה הממשלה את ההוצאות השוטפות על המלחמה על ידי הגדלת החוב"
+    },
+    {
+      "key": "F5",
+      "statement_he": "עיכוב ההתאמות הפיסקליות במהלך 2024 הגדיל את אי-הוודאות ואת הסיכון שיוחס למשק; חברות הדירוג ציינו את ההתנהלות הפיסקלית והמוסדית של הממשלה בין הסיבות להפחתת דירוג האשראי.",
+      "finding_type": "GAP_DECISION_LATENCY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["ORG-GOV", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["ECONOMY_BUDGET", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 17,
+      "quote": "עיכוב ההתאמות הפיסקליות הנדרשות במהלך 2024 תרם לאי-הוודאות הכלכלית אשר יוחסה למשק"
+    },
+    {
+      "key": "F6",
+      "statement_he": "הרכב ההתאמות התקציביות לא תרם להתמודדות עם נזקי המלחמה ולפוטנציאל הצמיחה: הממשלה לא התמקדה בהפחתת סעיפים הפוגעים בתמריצי תעסוקה ובהון אנושי.",
+      "finding_type": "GAP_STRATEGY",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-GOV", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["ECONOMY_BUDGET"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 17,
+      "quote": "הרכב ההתאמות שנקטה הממשלה לא תרם להתמודדות המשק עם הפגיעה"
+    },
+    {
+      "key": "F7",
+      "statement_he": "הפגיעה הכלכלית באוכלוסיית קווי העימות (כ-2.5% מהאוכלוסייה, כמחציתה מפונה) הייתה הקשה ביותר, והסיוע הממשלתי ומתווה ההקלות של הבנקים מיתנו אותה.",
+      "finding_type": "OTHER",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": null,
+      "phase": "PHS-4",
+      "orgs": ["ORG-GOV", "ORG-BOI"],
+      "places": ["יישובי קו העימות", "עוטף עזה", "יישובי קו העימות בצפון"],
+      "population_groups": ["EVACUEES", "RESIDENTS_NORTH", "RESIDENTS_SOUTH"],
+      "domains": ["ECONOMY_BUDGET", "EVACUATION"],
+      "figures": [
+        {"value": 2.5, "unit": "PERCENT", "measure_he": "שיעור אוכלוסיית קווי העימות מאוכלוסיית ישראל", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "הפגיעה הכלכלית באוכלוסיית קווי העימות, שהיא כ-2.5 אחוזים מאוכלוסיית ישראל"
+    },
+    {
+      "key": "F8",
+      "statement_he": "איסור כניסת הפועלים הפלסטינים הוביל למחסור חמור בעובדי בנייה, לפגירת אתרים בתחילת המלחמה, לעיכוב סיומי בנייה ולהגדלת עלויות המימון של הקבלנים; המחסור הצטמצם בהדרגה אך לא נסגר.",
+      "finding_type": "GAP_WORKFORCE",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-GOV"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["BUSINESS_EMPLOYMENT", "INFRASTRUCTURE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 16,
+      "quote": "הפלסטינים בתחילת המלחמה, שרובם הועסקו בענף הבנייה"
+    },
+    {
+      "key": "F9",
+      "statement_he": "האינפלציה השנתית הסתכמה ב-3.2% והייתה מעל מרכז היעד, בניגוד למגמת ההתמתנות בעולם; העלייה הובלה בסעיפי המזון והדיור, שהושפעו מהמלחמה.",
+      "finding_type": "OTHER",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["ORG-BOI"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 3.2, "unit": "PERCENT", "measure_he": "האינפלציה השנתית ב-2024", "as_of": "2024-12"}
+      ],
+      "repeat_of": null,
+      "page": 13,
+      "quote": "מדד המחירים לצרכן עלה בשנת 2024 ב-3.2 אחוזים (איור א'-6), מעט יותר מאשר ב-2023"
+    },
+    {
+      "key": "F10",
+      "statement_he": "היצוא והשקעות הפיתוח ירדו בניגוד לצמיחת הסחר העולמי, בין היתר בשל מגבלת כוח אדם, קשיים בסגירת עסקאות בשל המלחמה ופגיעה חדה בשירותי התיירות; ההשקעה בבנייה נפגעה במיוחד.",
+      "finding_type": "OTHER",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": null,
+      "phase": null,
+      "orgs": [],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["ECONOMY_BUDGET", "TOURISM"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "היצוא ירד השנה, וזאת גם בניכוי יצוא שירותי התיירות, שספג פגיעה חדה במיוחד"
+    },
+    {
+      "key": "F11",
+      "statement_he": "אי-גיוס החרדים לשירות חובה וגיוס מילואים במקומם גובים מחיר משקי גבוה מאוד, של כחצי אחוז תוצר בשנה בשל היעדרות ממקום העבודה.",
+      "finding_type": "GAP_WORKFORCE",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-IDF", "ORG-GOV"],
+      "places": [],
+      "population_groups": ["RESERVISTS"],
+      "domains": ["RESERVISTS", "ECONOMY_BUDGET", "SECURITY"],
+      "figures": [
+        {"value": 0.5, "unit": "PERCENT", "measure_he": "אובדן הכנסה משקית שנתי מגיוס מילואים, באחוזי תוצר", "as_of": "2024"},
+        {"value": 48000, "unit": "NIS", "measure_he": "עלות משקית חודשית ממוצעת של חייל מילואים", "as_of": "2024"},
+        {"value": 27000, "unit": "NIS", "measure_he": "עלות משקית חודשית של הארכת שירות חובה לחייל סדיר", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 26,
+      "quote": "העלות המשקית הגבוהה מאוד הכרוכה באי-גיוס חובה של החרדים וגיוס חיילי מילואים במקומם"
+    },
+    {
+      "key": "F12",
+      "statement_he": "פריון העבודה, מלאי ההון הציבורי והמיומנויות הבסיסיות בישראל נמוכים בהשוואה למדינות מתקדמות (פריון של 78% מממוצע OECD), ובעיות היסוד עלולות להחמיר בתקופת המלחמה.",
+      "finding_type": "GAP_STRATEGY",
+      "severity": "MEDIUM",
+      "layer": 5,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["ORG-GOV"],
+      "places": [],
+      "population_groups": ["GENERAL", "STUDENTS"],
+      "domains": ["ECONOMY_BUDGET", "EDUCATION", "NATIONAL_STRATEGY"],
+      "figures": [
+        {"value": 78, "unit": "PERCENT", "measure_he": "פריון העבודה בישראל כאחוז מממוצע OECD (OCR לא ודאי)", "as_of": "2023"}
+      ],
+      "repeat_of": null,
+      "page": 20,
+      "quote": "פריון העבודה במשק, וכתוצאה מכך רמת החיים, נותרו נמוכים בהשוואה למדינות המתקדמות"
+    },
+    {
+      "key": "F13",
+      "statement_he": "שיעורי ההשתתפות בשוק העבודה של נשים ערביות וגברים חרדים נמוכים, ותעסוקת הגברים החרדים מצויה בקיפאון; פחות מ-10% מעובדי ההיי-טק הם ערבים או חרדים.",
+      "finding_type": "GAP_INEQUITY",
+      "severity": "MEDIUM",
+      "layer": 5,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["ORG-GOV"],
+      "places": [],
+      "population_groups": ["BEDOUIN"],
+      "domains": ["BUSINESS_EMPLOYMENT", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 10, "unit": "PERCENT", "measure_he": "תקרת שיעור הערבים והחרדים בקרב עובדי ההיי-טק (פחות מ-)", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 24,
+      "quote": "לתעסוקת הגברים החרדים - ניכר בה קיפאון, וברמה נמוכה מאוד"
+    },
+    {
+      "key": "F14",
+      "statement_he": "מחירי הדירות עלו ב-7.3% ומספר העסקאות גדל בכשליש ב-2024, לאחר ירידה אשתקד, תוך עלייה בשיעור המשכנתאות במינוף גבוה.",
+      "finding_type": "OTHER",
+      "severity": "LOW",
+      "layer": 3,
+      "gap_type": null,
+      "phase": null,
+      "orgs": [],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 7.3, "unit": "PERCENT", "measure_he": "עליית מחירי הדירות השנתית", "as_of": "2024"}
+      ],
+      "repeat_of": null,
+      "page": 16,
+      "quote": "מחירי הדירות עלו, בסיכום שנתי, ב-7.3 אחוזים, לאחר ירידתם אשתקד"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "לייצב את יחס החוב לתוצר ולהביא לירידתו בהקדם, כדי לשמר את היציבות הפיננסית של המשק.",
+      "directed_to": ["ORG-GOV", "ORG-MOF"],
+      "addresses": ["F4", "F5"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 17,
+      "quote": "חשוב לייצב את יחס החוב לתוצר, שנסק בכ-8 נקודות אחוז ביחס לרמתו ערב המלחמה"
+    },
+    {
+      "key": "R2",
+      "action_he": "להימנע מהפחתת הוצאות אזרחיות שהן מחוללי צמיחה ארוכת טווח: חינוך, תחבורה ותשתיות פיזיות.",
+      "directed_to": ["ORG-GOV", "ORG-MOF"],
+      "addresses": ["F6", "F12"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 18,
+      "quote": "חשוב להימנע מהפחתת ההוצאות על רכיבי ההוצאה האזרחית שהם מחוללי הצמיחה ארוכת הטווח"
+    },
+    {
+      "key": "R3",
+      "action_he": "להגדיל משמעותית את שיעורי ההשתתפות בשוק העבודה של נשים ערביות וגברים חרדים ולשפר את השכלתם ומיומנויותיהם.",
+      "directed_to": ["ORG-GOV"],
+      "addresses": ["F13", "F12"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 24,
+      "quote": "על הממשלה לפעול כדי להגדיל משמעותית את שיעורי ההשתתפות של נשים ערביות וגברים חרדים בשוק העבודה"
+    },
+    {
+      "key": "R4",
+      "action_he": "להגדיל את היצע כוח האדם המיומן כדי לאפשר את המשך צמיחת מגזר ההיי-טק, בהרחבת הנגישות ללימודי מתמטיקה, אנגלית ומדעים.",
+      "directed_to": ["ORG-GOV"],
+      "addresses": ["F12", "F13"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 24,
+      "quote": "כדי לאפשר את המשך צמיחתו של מגזר ההיי-טק חשוב להגדיל את היצע כוח האדם המיומן"
+    },
+    {
+      "key": "R5",
+      "action_he": "להרחיב את מעגל המשרתים בצבא מקרב המועמדים לשירות ביטחון, כדי להקטין את הנטל הכלכלי של גיוס מילואים.",
+      "directed_to": ["ORG-GOV", "ORG-IDF"],
+      "addresses": ["F11", "F2"],
+      "intervention_type": ["SUBSTITUTE"],
+      "urgency": "HIGH",
+      "page": 26,
+      "quote": "הצורך להרחיב את מעגל המשרתים בצבא מקרב המועמדים לשירות ביטחון"
+    },
+    {
+      "key": "R6",
+      "action_he": "לשפר את איכות הרגולציה, להפחית חסמי יבוא ולייעל את הבירוקרטיה, כדי לשפר את רמת החיים ולהפחית את יוקר המחיה.",
+      "directed_to": ["ORG-GOV"],
+      "addresses": ["F9", "F12"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "LOW",
+      "page": 26,
+      "quote": "מחייב את הממשלה לשפר את איכות הרגולציה של ישראל"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "גורמים מבניים (עודף בחשבון השוטף, יחס חוב נמוך ערב המלחמה, חיסכון פרטי גבוה ומערכת פיננסית חסונה) אפשרו לממן את המלחמה בלי לאבד את אמון השווקים.",
+      "orgs": ["ORG-GOV", "ORG-BOI"],
+      "page": 3,
+      "quote": "מספר גורמי מפתח תרמו תרומה חשובה לשמירה על היציבות הפיננסית של המשק"
+    },
+    {
+      "statement_he": "בנק ישראל התערב בשוק המטבע ביום המסחר הראשון, מכר 8.5 מיליארד דולר באוקטובר-נובמבר 2023 ולא נדרש להתערב ב-2024.",
+      "orgs": ["ORG-BOI"],
+      "page": 3,
+      "quote": "בפועל מכר הבנק 8.5 מיליארדי דולרים באוקטובר ובנובמבר 2023"
+    },
+    {
+      "statement_he": "הקשר בין שיעור ההלוואות הבנקאיות לבין הפחתת נטל התשלומים מצביע על אפקטיביות של הקלות הבנקאים למפונים.",
+      "orgs": ["ORG-BOI"],
+      "page": 8,
+      "quote": "לבין ההסתברות להפחתת נטל התשלומים מצביע על האפקטיביות של ההקלות הבנקאיות שתמכו"
+    },
+    {
+      "statement_he": "ההתאמות התקציביות שביצעה הממשלה, בעיקר במסגרת תקציב 2025, חיזקו את אמינות המחויבות למנוע עלייה מתמשכת של יחס החוב לתוצר.",
+      "orgs": ["ORG-GOV", "ORG-MOF"],
+      "page": 17,
+      "quote": "התאמות אלה חיזקו את האמינות של מחויבות הממשלה למנוע עלייה מתמשכת של יחס החוב"
+    }
+  ],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "לפני המלחמה המליץ בנק ישראל להגדיל השקעות ציבוריות בתשתיות ובהון אנושי וליישם רפורמות מבניות לטיפול בבעיות היסוד של המשק.",
+      "year": 2023,
+      "by": "ORG-BOI",
+      "acted_upon": "UNKNOWN",
+      "page": 20,
+      "quote": "לפני המלחמה המליץ בנק ישראל להגדיל את ההשקעות הציבוריות בתשתיות ובהון אנושי"
+    }
+  ],
+  "assumptions": [
+    {
+      "key": "A1",
+      "statement_he": "בסוף 2023 ובתחילת 2024 הוערך כי הפגיעה בביקוש תהיה חזקה מהפגיעה בהיצע ועצימות המלחמה תתמתן, ולכן צפויות הורדות ריבית; בפועל הפגיעה בהיצע נמשכה והריבית נשארה ללא שינוי.",
+      "status": "REFUTED",
+      "criticality": "MEDIUM",
+      "page": 18
+    },
+    {
+      "key": "A2",
+      "statement_he": "ההנחה שחלק ניכר מההכנסות החריגות ממסים הן זמניות וגרמה לאימוץ תקציב שמרני ב-2023-2024 התבררה כנכונה.",
+      "status": "CONFIRMED",
+      "criticality": "LOW",
+      "page": 17
+    }
+  ],
+  "legal_bases": [],
+  "systems": [],
+  "programs": [
+    {"name_he": "מתווה הקלות של הבנקים ללקוחות שנפגעו במלחמה (בהובלת בנק ישראל)", "owner": "ORG-BOI", "budget_nis": null, "page": 7},
+    {"name_he": "הוועדה לבחינת תקציב מערכת הביטחון ובניין הכוח (ועדת נגל)", "owner": "ORG-MOD", "budget_nis": null, "page": 17}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "מרווח פיסקלי שנצבר בשגרה (חוב נמוך, תקציב שמרני, דירוג גבוה) הוא תנאי ליכולת לממן מלחמה ממושכת בלי פגיעה באמון השווקים.", "from": ["F3", "F4"]},
+    {"key": "L2", "statement_he": "במלחמה ממושכת מגבלות היצע של כוח אדם (מילואים, פועלים, מפונים) הן החסם המרכזי לצמיחה, ולא חולשת הביקוש.", "from": ["F1", "F2", "F8"]},
+    {"key": "L3", "statement_he": "עיכוב בהחלטות על התאמות תקציביות מגדיל את אי-הוודאות ואת פרמיית הסיכון של המשק.", "from": ["F5"]}
+  ]
+}

@@ -1,0 +1,480 @@
+{
+  "unit": "2026-Swords-of-Iron-103",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": "2026",
+    "audit_period": "01.2024–07.2025",
+    "summary_he": "מבקר המדינה בדק את היערכות הממשלה ותפקודה בתיאום עם גופים תורמים והתנדבותיים בחרבות ברזל. אף שפעילותם הגיעה לשווי של כ-14.78 מיליארד ש\"ח בשלושת החודשים הראשונים, לא פעל גוף ממשלתי מתכלל, לא נעשה מיפוי מראש, והיחידה לשיתופי פעולה רב-מגזריים במשרד ראש הממשלה הייתה דלה במשאבים.",
+    "domains": ["CIVIL_SOCIETY", "EMERGENCY_MANAGEMENT", "GOVERNANCE", "ECONOMY_BUDGET"],
+    "audited_orgs": ["ORG-PMO", "ORG-NEMA", "ORG-MOF", "ORG-HFC", "ORG-MOW", "ORG-CSC"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "משנת 2018 ועד סוף הביקורת (יולי 2025) לא פעל גורם ממשלתי מתכלל האחראי על תיאום העבודה הממשלתית עם גופים תורמים והתנדבותיים בחירום ועל ההיערכות לכך.",
+      "finding_type": "MISSING_SINGLE_OWNER",
+      "severity": "CRITICAL",
+      "layer": 1,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-PMO", "ORG-NEMA"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["CIVIL_SOCIETY", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": "דוח מבקר המדינה 2007 על מלחמת לבנון השנייה",
+      "page": 7,
+      "quote": "להוביל את תיאום העבודה הממשלתית עם גופים תורמים והתנדבותיים בעיתות חירום ואת"
+    },
+    {
+      "key": "F2",
+      "statement_he": "חטיבת החוסן של רח\"ל, שהובילה את התיאום מול הגופים התורמים משנת 2008, נסגרה ב-2018 עקב שינוי ארגוני, ורח\"ל חדלה לעסוק בנושא ולא קידמה מינוי גורם מתכלל.",
+      "finding_type": "MISSING_SINGLE_OWNER",
+      "severity": "HIGH",
+      "layer": 1,
+      "gap_type": "SPOF",
+      "phase": null,
+      "orgs": ["ORG-NEMA"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["CIVIL_SOCIETY", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "שמכוחה הוקמה רח\"ל, נסגרה בשנת 2018 עקב שינוי ארגוני, וממועד זה חדלה רח\"ל לעסוק"
+    },
+    {
+      "key": "F3",
+      "statement_he": "בהיעדר היערכות מוקדמת ניסתה הממשלה להקים בסמוך לפרוץ המלחמה מערך תיאום רב-מגזרי מתכלל, אך הניסיון לא צלח.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-PMO", "ORG-GOV"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["CIVIL_SOCIETY", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "בהיעדר היערכות מוקדמת, בסמוך לאחר פרוצ המלחמה ניסתה הממשלה להקים מערך תיאום"
+    },
+    {
+      "key": "F4",
+      "statement_he": "כמחצית ממשרדי הממשלה שפעלו מולם גופים תורמים (7 מתוך 15) לא היה בהם בעל תפקיד האחראי על הקשר עם הגופים הללו בשגרה ובחירום.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "HIGH",
+      "layer": 1,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-GOV"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["CIVIL_SOCIETY", "GOVERNANCE"],
+      "figures": [
+        {"value": 47, "unit": "PERCENT", "measure_he": "משרדי ממשלה ללא בעל תפקיד לקשר עם גופים תורמים והתנדבותיים (7 מתוך 15)", "as_of": "2025-07"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "בכמחצית [כ-47%, 7 מתוך 15] ממשרדי הממשלה שמסרו למשרד מבקר המדינה כי קיימו"
+    },
+    {
+      "key": "F5",
+      "statement_he": "כ-67% ממשרדי הממשלה הרלוונטיים (10 מתוך 15) לא מיפו לפני המלחמה את התחומים שבהם מומלץ לשלב גופים תורמים ואת הגופים הרלוונטיים.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-GOV"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["CIVIL_SOCIETY", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 67, "unit": "PERCENT", "measure_he": "משרדי ממשלה שלא מיפו תחומי שילוב גופים תורמים (10 מתוך 15)", "as_of": "2025-07"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "מרבית משרדי הממשלה (כ-67%, סו מתוך 15)] שקיימו קשר עם גופים תורמים והתנדבותיים"
+    },
+    {
+      "key": "F6",
+      "statement_he": "היחידה לשיתופי פעולה רב-מגזריים לא ביצעה לפני המלחמה מיפוי בסיסי מול משרדי הממשלה של תחומי הפעילות שבהם יש לשלב גופים תורמים ולא הנגישה מידע זה לגופים.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-PMO"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["CIVIL_SOCIETY", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": "דוח מבקר המדינה 2007 על מלחמת לבנון השנייה",
+      "page": 8,
+      "quote": "לפני פרוץ המלחמה, היחידה לא ביצעה מיפוי בסיסי מול משרדי הממשלה של תחומי"
+    },
+    {
+      "key": "F7",
+      "statement_he": "היחידה לא השלימה את מינוי בעלי התפקיד הייעודי בכל משרד, ובמהלך המלחמה התקשו הגופים התורמים לאתר אנשי קשר במשרדי הממשלה.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-PMO", "ORG-GOV"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["CIVIL_SOCIETY", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "והתנדבותיים התקשו במהלך המלחמה לאתר אנשי קשר במשרדי ממשלה הרלוונטיים לפעילותם."
+    },
+    {
+      "key": "F8",
+      "statement_he": "היחידה לא ריכזה ולא הנגישה למשרדים מידע על הגופים התורמים הפועלים בתחומיהם, כשירותם ויכולתם לסייע בשגרה ובחירום.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "MEDIUM",
+      "layer": 4,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-PMO"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["CIVIL_SOCIETY", "INFORMATION_SYSTEMS"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "אף שהיחידה ידעה כיריבוי גופים תורמים והתנדבותיים מקשה על משרדי הממשלה לקיים"
+    },
+    {
+      "key": "F9",
+      "statement_he": "היחידה לא השלימה את האפיון וההקמה של מערכת דיגיטלית ממשלתית החיונית לעבודה רב-מגזרית יעילה.",
+      "finding_type": "MISSING_CAPABILITY_OR_REQUIREMENT",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-PMO"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["INFORMATION_SYSTEMS", "CIVIL_SOCIETY"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "היחידה לא השלימה את האפיון וההקמה של מערכת דיגיטלית ממשלתית החיונית לעבודה"
+    },
+    {
+      "key": "F10",
+      "statement_he": "אגף ממשל וחברה במשרד ראש הממשלה החליט שלא להקים מוקד טלפוני ממשלתי אחוד לגופים תורמים בעת המלחמה, אף שהגופים העלו צורך בכך.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-PMO"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["CIVIL_SOCIETY", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "אגף ממשלוחברה במשרד רה\"ם, שבמסגרתו הארגונית פועלת היחידה, החליט שלא להקים"
+    },
+    {
+      "key": "F11",
+      "statement_he": "עד נובמבר 2024 עבדו ביחידה מנהלת ועובדת בלבד, ולאחר מכן מנהלת אחת, פער מהותי מול האחריות שהוטלה עליה ומול פעילות שערכה כ-14.78 מיליארד ש\"ח.",
+      "finding_type": "GAP_WORKFORCE",
+      "severity": "HIGH",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-PMO", "ORG-CSC", "ORG-MOF"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["CIVIL_SOCIETY", "GOVERNANCE"],
+      "figures": [
+        {"value": 2, "unit": "COUNT", "measure_he": "עובדי היחידה לשיתופי פעולה רב-מגזריים עד נובמבר 2024 (מנהלת ורכזת)", "as_of": "2024-11"},
+        {"value": 14780000000, "unit": "NIS", "measure_he": "שווי פעילות התרומה וההתנדבות בשלושת החודשים הראשונים של המלחמה", "as_of": "2023-12"}
+      ],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "עד נובמבר 2024 עבדו ביחידה לשיתופי פעולה רב-מגזריים מנהלת ועובדת בלבד, ובחודשים"
+    },
+    {
+      "key": "F12",
+      "statement_he": "אגף שכר והסכמי עבודה באוצר ונציבות שירות המדינה לא גיבשו מנגנון שגרתי לאיוש משרות ולקביעת שכר בחירום, מה שהקשה גם על הפעלת היחידה במלחמה.",
+      "finding_type": "GAP_WORKFORCE",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOF", "ORG-CSC"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["GOVERNANCE", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "והסכמי עבודה במשרד האוצר ונציבות שירות המדינה לא גיבשו בעת שגרה מנגנון לאיוש"
+    },
+    {
+      "key": "F13",
+      "statement_he": "כשנה ושמונה חודשים לאחר פרוץ המלחמה לא ריכזה היחידה ידע על פעילות הגופים התורמים במלחמה לצורך הפקת לקחים לחירום.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "MEDIUM",
+      "layer": 9,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-PMO"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["CIVIL_SOCIETY", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "עד למועד סיום הביקורת בנושא (יולי 2025), כשנה ושמונה חודשים לאחר פרול מלחמת חרבות"
+    },
+    {
+      "key": "F14",
+      "statement_he": "משרד האוצר לא הצליח להפעיל במהירות הנדרשת את קרן הסיוע לעמותות בחירום, מפני שלא נערך להפעלתה לאחר משבר הקורונה.",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOF"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["CIVIL_SOCIETY", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 40000000, "unit": "NIS", "measure_he": "היקף מבחני תמיכה ייעודיים לעמותות שפורסמו בדצמבר 2023", "as_of": "2023-12"}
+      ],
+      "repeat_of": null,
+      "page": 12,
+      "quote": "בהפעלת קרן הסיוע, נבצר ממשרד האוצר להפעיל את הקרן במהירות הנדרשת במלחמה."
+    },
+    {
+      "key": "F15",
+      "statement_he": "עמותות שהתנדבו לסייע לעורף נקלעו לקשיים כספיים בשל גידול בהוצאות והקפאת תקציבים ממשלתיים בגלל המלחמה.",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOF", "ORG-NGO"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["CIVIL_SOCIETY", "ECONOMY_BUDGET"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 12,
+      "quote": "חרבות ברזל נקלעו לקשיים כספיים משתי סיבות: גידול ניכר בהוצאותיהן בשל הרחבת פעילותן,"
+    },
+    {
+      "key": "F16",
+      "statement_he": "בלי הובלה ממשלתית פעלו גופים תורמים רבים ללא שיתוף פעולה עם משרדי הממשלה או עם שיתוף מועט עד בינוני, ויש סיכון לכפילויות, פעולות סותרות ובזבוז משאבים.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-GOV", "ORG-PMO", "ORG-NGO"],
+      "places": [],
+      "population_groups": ["EVACUEES", "RESERVISTS"],
+      "domains": ["CIVIL_SOCIETY", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 8560000000, "unit": "NIS", "measure_he": "שווי שעות התנדבות באוקטובר-דצמבר 2023", "as_of": "2023-12"},
+        {"value": 6220000000, "unit": "NIS", "measure_he": "שווי תרומות בכסף ובשווה כסף באוקטובר-דצמבר 2023", "as_of": "2023-12"},
+        {"value": 1000, "unit": "COUNT", "measure_he": "יוזמות אזרחיות וחמ\"לים, כ-80% מהן חדשות", "as_of": "2023-12"}
+      ],
+      "repeat_of": null,
+      "page": 17,
+      "quote": "רבים מהם ללא שיתוף פעולה עם משרדי הממשלה או קיימו עימם שיתוף פעולה מועט עד בינוני בלבה"
+    },
+    {
+      "key": "F17",
+      "statement_he": "הליקויים בתיאום מול גופים תורמים חוזרים על ליקויים שנמצאו בדוח המבקר על מלחמת לבנון השנייה (2007), שבעקבותיו הוקמה היחידה ב-2008.",
+      "finding_type": "GAP_REPEAT_FINDING",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-PMO", "ORG-NEMA"],
+      "places": ["יישובי קו העימות בצפון"],
+      "population_groups": [],
+      "domains": ["CIVIL_SOCIETY", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": "דוח מבקר המדינה 2007 על מלחמת לבנון השנייה",
+      "page": 2,
+      "quote": "בשנת 2007, בסמוך לאחר סיום מלחמת לבנון השנייה, פרסם מבקר המדינה דוח ובו ליקויים"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "משרד ראש הממשלה ורח\"ל יקדמו החלטה על גורם אחראי לתיאום בין הממשלה לגופים תורמים והתנדבותיים בחירום, כולל מנגנון עבודה, סמכויות ומשאבים, ויתרגלו אותו בשגרה.",
+      "directed_to": ["ORG-PMO", "ORG-NEMA"],
+      "addresses": ["F1", "F2", "F3", "F16"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 13,
+      "quote": "על משרד רה\"ם, האחראי לפי החלטת הממשלה 3190 משנת 7008 לחיזוק ולביסוס של"
+    },
+    {
+      "key": "R2",
+      "action_he": "היחידה תפעל בשגרה מול המשרדים למיפוי תחומי שילוב גופים תורמים כמענה משלים בחירום, והמשרדים יבצעו מיפוי; המידע יפורסם ויעודכן.",
+      "directed_to": ["ORG-PMO", "ORG-GOV"],
+      "addresses": ["F5", "F6"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 13,
+      "quote": "מומלץ כי היחידה לשיתופי פעולה רב-מגזריים במשרד רה\"ם תמלא את תפקידה לקדם שיתופי"
+    },
+    {
+      "key": "R3",
+      "action_he": "היחידה תרכז ידע על גופים תורמים רלוונטיים לכל משרד לפי קריטריונים גיאוגרפיים ופונקציונליים ותנגיש אותו למשרדים.",
+      "directed_to": ["ORG-PMO"],
+      "addresses": ["F8"],
+      "intervention_type": ["PREVENT", "DETECT"],
+      "urgency": "MEDIUM",
+      "page": 13,
+      "quote": "כי היחידה לשיתופי פעולה רב-מגזריים במשרד רה\"ם תרכזידע עבור משרדי הממשלה"
+    },
+    {
+      "key": "R4",
+      "action_he": "היחידה תשלים את עבודת המטה למינוי בעלי תפקיד ייעודי בכל משרד רלוונטי ותנגיש לגופים תורמים את ערוצי הקשר עם המשרדים.",
+      "directed_to": ["ORG-PMO", "ORG-GOV"],
+      "addresses": ["F4", "F7"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 13,
+      "quote": "מומלצ כי היחידה לשיתופי פעולה רב-מגזריים במשרד רה\"ם תשלים עבודת מטה אותה החלה"
+    },
+    {
+      "key": "R5",
+      "action_he": "היחידה תשלים בהקדם את אפיון והקמת מערכת דיגיטלית ממשלתית לעבודה רב-מגזרית.",
+      "directed_to": ["ORG-PMO"],
+      "addresses": ["F9"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 14,
+      "quote": "מומלל כי היחידה תשלים בהקדם את אפיונה והקמתה של מערכת דיגיטלית ממשלתית"
+    },
+    {
+      "key": "R6",
+      "action_he": "היחידה תבחן שוב, בשיתוף גופים תורמים שפעלו במלחמה, הקמת מוקד טלפוני ממשלתי אחוד לגופים אלה בחירום.",
+      "directed_to": ["ORG-PMO"],
+      "addresses": ["F10"],
+      "intervention_type": ["MITIGATE"],
+      "urgency": "MEDIUM",
+      "page": 14,
+      "quote": "מומלצ כי היחידה תבחן שוב, בשיתוף נציגי גופים תורמים והתנדבותיים שפעלו במלחמה,"
+    },
+    {
+      "key": "R7",
+      "action_he": "היחידה תרכז מידע על פעילות גופים תורמים גם בחירום, תפיק תובנות ותעביר אותן למשרדים, תוך שמירה על עצמאות הגופים.",
+      "directed_to": ["ORG-PMO"],
+      "addresses": ["F13"],
+      "intervention_type": ["DETECT"],
+      "urgency": "MEDIUM",
+      "page": 14,
+      "quote": "מומלל כי היחידה לשיתופי פעולה רב-מגזריים במשרד רה\"ם תרכז מידע על פעילותם של"
+    },
+    {
+      "key": "R8",
+      "action_he": "אגף ממשל וחברה ישלים תהליך הפקת לקחים, ומשרד ראש הממשלה ונציבות שירות המדינה יבחנו את התקנים הדרושים ליחידה בשגרה ובחירום.",
+      "directed_to": ["ORG-PMO", "ORG-CSC", "ORG-MOF"],
+      "addresses": ["F11", "F12", "F13"],
+      "intervention_type": ["BACKUP"],
+      "urgency": "HIGH",
+      "page": 14,
+      "quote": "מומלצ כי אגף ממשל וחברה במשרד רה\"ם במסגרתו פועלת היחידה לשיתופי פעולה רב-"
+    },
+    {
+      "key": "R9",
+      "action_he": "משרדי האוצר והרווחה, כנציגי הממשלה בקרן הסיוע, יפתחו בשגרה שיח עם קרנות פילנתרופיות ועמותות ויגבשו מודל מוסכם של 'ארגז כלים' לסיוע מהיר לעמותות בחירום.",
+      "directed_to": ["ORG-MOF", "ORG-MOW"],
+      "addresses": ["F14", "F15"],
+      "intervention_type": ["PREVENT", "BACKUP"],
+      "urgency": "MEDIUM",
+      "page": 14,
+      "quote": "מומלצ כי משרד האוצר ומשרד הרווחה והביטחון החברתי, כנציגים המובילים של הממשלה"
+    },
+    {
+      "key": "R10",
+      "action_he": "כל משרד שגופים תורמים פועלים בתחומו יפעל ביוזמתו להיערכות לחירום ולשיתופי פעולה בשגרה, ויפנה ליחידה לייעוץ כשיש חסמים.",
+      "directed_to": ["ORG-GOV"],
+      "addresses": ["F4", "F5"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 17,
+      "quote": "לצד האמוה על כל משרד ממשלתי שבתחומי אחריותו פועלים גופים תורמים והתנדבותיים, לפעול"
+    },
+    {
+      "key": "R11",
+      "action_he": "הפקת הלקחים וגיבוש המענה המדינתי יתואמו עם משרדי הפנים, הביטחון והאוצר ועם מרכזי השלטון המקומי והאזורי.",
+      "directed_to": ["ORG-PMO", "ORG-NEMA", "ORG-MOIN", "ORG-MOD", "ORG-MOF", "ORG-ULG"],
+      "addresses": ["F13", "F16"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 17,
+      "quote": "מוצע כי הפקת הלקחים וגיבוש המענה המדינתי בנושא יתואמו גם"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "משרד מבקר המדינה מציין את פעילותם המבורכת של הגופים התורמים וההתנדבותיים, שסייעו לכוחות הביטחון ולאזרחים והדגישו את הסולידריות הישראלית.",
+      "orgs": ["ORG-NGO"],
+      "page": 17,
+      "quote": "משרד מבקר המדינה מבקש לציין את פעילותם המבורכת של הגופים התורמים וההתנדבותיים בעת"
+    },
+    {
+      "statement_he": "משרד האוצר פרסם בדצמבר 2023, כחודשיים אחרי פרוץ המלחמה, מבחני תמיכה ייעודיים לעמותות מתקציב המדינה.",
+      "orgs": ["ORG-MOF"],
+      "page": 12,
+      "quote": "לאחר פרוצ המלחמה, פרסם משרד האוצר מבחני תמיכה ייעודיים מתקציב המדינה לסיוע"
+    }
+  ],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "דוח המבקר משנת 2007 על מלחמת לבנון השנייה העלה ליקויים משמעותיים בתיאום בין רשויות השלטון לבין מאות גופים תורמים והתנדבותיים.",
+      "year": 2007,
+      "by": "מבקר המדינה",
+      "acted_upon": "PARTIAL",
+      "page": 2,
+      "quote": "בשנת 2007, בסמוך לאחר סיום מלחמת לבנון השנייה, פרסם מבקר המדינה דוח ובו ליקויים"
+    },
+    {
+      "key": "W2",
+      "statement_he": "מבקר המדינה העיר ב-2007 על הצורך ליידע בשגרה גופים תורמים על התחומים שבהם הם עשויים להשתלב בחירום, ולא נעשה מיפוי כזה.",
+      "year": 2007,
+      "by": "מבקר המדינה",
+      "acted_upon": "NO",
+      "page": 8,
+      "quote": "פער זה בולט במיוחד לנוכח הערתו של מבקר המדינה כבר"
+    }
+  ],
+  "assumptions": [
+    {"key": "A1", "statement_he": "אפשר להקים מערך תיאום רב-מגזרי מתכלל אחרי פרוץ המלחמה, בלי היערכות קודמת.", "status": "REFUTED", "criticality": "HIGH", "page": 7}
+  ],
+  "legal_bases": [
+    {"ref_he": "החלטת ממשלה 3190 - יחסי החברה האזרחית והמגזר העסקי התורם להשגת מטרות ציבוריות", "basis_type": "GOV_DECISION", "year": 2008, "page": 2}
+  ],
+  "systems": [
+    {"name_he": "מערכת דיגיטלית ממשלתית לעבודה רב-מגזרית", "operated_by": "ORG-PMO", "issue_he": "האפיון וההקמה לא הושלמו עד סוף הביקורת", "page": 8}
+  ],
+  "programs": [
+    {"name_he": "היחידה לשיתופי פעולה רב-מגזריים במשרד ראש הממשלה", "owner": "ORG-PMO", "budget_nis": null, "page": 8},
+    {"name_he": "קרן סיוע לעמותות הפועלות למען מטרות ציבוריות במצבי חירום", "owner": "ORG-MOF", "budget_nis": 50000000, "page": 12}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "פעילות אזרחית שוות שווי מיליארדים דורשת מראש גורם ממשלתי מתכלל שיכוון אותה, כדי למנוע כפילויות ופערים.", "from": ["F1", "F3", "F16"]},
+    {"key": "L2", "statement_he": "יחידה מייעצת בעלת שני עובדים אינה יכולה לממש אחריות לאומית; יש להתאים משאבים לאחריות.", "from": ["F6", "F11"]},
+    {"key": "L3", "statement_he": "ליקויים שנמצאו אחרי מלחמת לבנון השנייה חזרו, ולכן נדרש מנגנון בקרה למעקב אחר יישום לקחים.", "from": ["F17"]}
+  ]
+}

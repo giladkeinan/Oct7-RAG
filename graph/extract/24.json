@@ -1,0 +1,359 @@
+{
+  "unit": "2026-05-102-Security-Coordinators",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": null,
+    "audit_period": "03.2024–01.2025",
+    "summary_he": "הביקורת בחנה את מעמד רכזי הביטחון השוטף הצבאיים (רבש״צים): הגדרת התפקיד, מתכונת ההעסקה ותנאיה. נמצא שהמלצות ועדת אדרי מומשו חלקית בלבד, שהגדרת התפקיד אינה אחידה בין פקודות צה״ל לחוזי משהב״ט, שיש ריבוי גורמים מנחים ושמתכונת ההעסקה הנוכחית פוגעת ביכולת הרבש״צים למלא את תפקידם, בעוד שהם היו כוח ההגנה הראשון ב-7 באוקטובר.",
+    "domains": ["SECURITY", "LOCAL_GOVERNMENT", "COMMUNITY_SECURITY", "WORKFORCE"],
+    "audited_orgs": ["ORG-MOD", "ORG-IDF", "ORG-MOF", "ORG-MOIN"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "מתוך חמש המלצות ועדת אדרי שאישר שר הביטחון בנובמבר 2023, מומשה במלואה רק עדכון שכר הרבש״צים; שלוש מומשו חלקית, והמלצה מרכזית על שינוי מתכונת ההעסקה לא מומשה.",
+      "finding_type": "GAP_IMPLEMENTATION",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOD"],
+      "places": [],
+      "population_groups": ["COMMUNITY_SECURITY_SQUADS"],
+      "domains": ["SECURITY", "COMMUNITY_SECURITY"],
+      "figures": [
+        {"value": 5, "unit": "COUNT", "measure_he": "המלצות ועדת אדרי שאושרו, מהן רק אחת מומשה במלואה", "as_of": "2025-01"}
+      ],
+      "repeat_of": null,
+      "page": 4,
+      "quote": "מימש משהב\"ט בפועל רק המלצה אחת במלואה בדבר עדכון שכר הרבש\"צים"
+    },
+    {
+      "key": "F2",
+      "statement_he": "משרד הביטחון לא עדכן את הרבש״צים בנוגע לשינויים הצפויים בשכרם, במעמדם, בתפקידם ובתנאי העסקתם, מלבד חלוקת מדים ייצוגיים חדשים.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "LOW",
+      "layer": 4,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOD"],
+      "places": [],
+      "population_groups": ["COMMUNITY_SECURITY_SQUADS"],
+      "domains": ["SECURITY", "COMMUNITY_SECURITY"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 4,
+      "quote": "לא עדכן את הרבש\"צים בנוגע לשינוי הצפוי בשכרם או בנוגע לכל שינוי אחר"
+    },
+    {
+      "key": "F3",
+      "statement_he": "לא הוסדרו בפקודות צה״ל ממשקי העבודה בין קב״טי המועצות לצה״ל ולרבש״צים; אין לקב״ט תפקיד בפיקוד ושליטה או בגיוס הרבש״צים וכיתות הכוננות, ולכן הקשר נשען על קשרים אישיים. הדבר לא הוסדר לא לפני 7.10.23 ולא אחריו.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-IDF", "ORG-MOIN", "LA:המועצות האזוריות"],
+      "places": [],
+      "population_groups": ["COMMUNITY_SECURITY_SQUADS"],
+      "domains": ["SECURITY", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "היעדר הסדרה בפקודות צה\"ל של הממשקים בין הקב\"טים לבין צה\"ל"
+    },
+    {
+      "key": "F4",
+      "statement_he": "בעוטף עזה, מכשירי הקשר השמישים היחידים של הרבש״צים וכיתות הכוננות ב-7.10.23 היו אלה שרכשו קב״טי המועצות, ולא מכשירי קשר צבאיים שאמורים היו להינתן על ידי צה״ל; רק אחרי 7.10.23 חולקו לקב״טים טלפונים סלולריים צבאיים, ולא לרבש״צים.",
+      "finding_type": "GAP_EQUIPMENT",
+      "severity": "CRITICAL",
+      "layer": 5,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-IDF", "ORG-MOD", "LA:אשכול", "LA:שער הנגב", "LA:חוף אשקלון", "LA:שדות נגב"],
+      "places": ["עוטף עזה"],
+      "population_groups": ["COMMUNITY_SECURITY_SQUADS", "RESIDENTS_SOUTH"],
+      "domains": ["SECURITY", "COMMUNICATIONS"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "אמצעי הקשר השמישים היחידים אשר עמדו לרשות הרבש\"צים וכיתות הכוננות ב-7.10.23"
+    },
+    {
+      "key": "F5",
+      "statement_he": "הגדרת תפקיד הרבש״צ אינה אחידה בין הוראות צה״ל (הק״ם שמירה, הוראת אמ״ץ, תו״ל הגנת היישוב) לבין חוזי משהב״ט עם הרשויות: ההגדרות שונות בנוגע לפיקוד על אירוע חירום, כיבוי אש, מענה רפואי ובדיקת מוסדות חינוך; ההוראה הקבועה אינה מטילה תפקידים בחירום.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "CONTRADICTORY",
+      "phase": "PHS-0",
+      "orgs": ["ORG-IDF", "ORG-MOD", "ORG-MOIN"],
+      "places": [],
+      "population_groups": ["COMMUNITY_SECURITY_SQUADS"],
+      "domains": ["SECURITY", "COMMUNITY_SECURITY"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "הגדרת תפקידי הרבש\"ץ אינה אחידה בפקודות ובהוראות השונות של צה\"ל ושל משהב\"ט"
+    },
+    {
+      "key": "F6",
+      "statement_he": "בשל אי-האחידות בהגדרת התפקיד קיימת שונות רבה בהבנת הרבש״צים את תחומי אחריותם: למשל רק כ-27% מהם ציינו שהם אחראים לסידורי ביטחון במוסדות חינוך, וכ-44% אחראים להכשרת צוותי רפואת חירום.",
+      "finding_type": "GAP_TRAINING",
+      "severity": "MEDIUM",
+      "layer": 6,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": "PHS-0",
+      "orgs": ["ORG-IDF", "ORG-MOD"],
+      "places": [],
+      "population_groups": ["COMMUNITY_SECURITY_SQUADS"],
+      "domains": ["SECURITY", "COMMUNITY_SECURITY"],
+      "figures": [
+        {"value": 27, "unit": "PERCENT", "measure_he": "רבש״צים שציינו אחריות לסידורי ביטחון במוסדות חינוך (11 מתוך 41; OCR לא ודאי)", "as_of": "2024-12"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "נתונים אלו מעידים על שונות רבה בין הרבש\"צים בנוגע להבנת מידת אחריותם להכנת יישובם לשעת חירום"
+    },
+    {
+      "key": "F7",
+      "statement_he": "מתכונת ההעסקה של הרבש״צים (מנוהלים ומונחים על ידי צה״ל, ממומנים על ידי משהב״ט, מונחים על ידי רשות מקומית ויישוב מעסיק) יוצרת הנחיות סותרות; 88% מהרבש״צים שהשיבו לשאלון מסרו שהיא פוגעת ביכולתם למלא את תפקידם. הליקוי ידוע מביקורות קודמות.",
+      "finding_type": "GAP_REPEAT_FINDING",
+      "severity": "CRITICAL",
+      "layer": 1,
+      "gap_type": null,
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOD", "ORG-IDF", "ORG-MOIN", "LA:המועצות האזוריות"],
+      "places": [],
+      "population_groups": ["COMMUNITY_SECURITY_SQUADS"],
+      "domains": ["SECURITY", "COMMUNITY_SECURITY", "WORKFORCE"],
+      "figures": [
+        {"value": 88, "unit": "PERCENT", "measure_he": "רבש״צים שציינו שמתכונת ההעסקה פוגעת ביכולת מילוי התפקיד (44 מתוך 50)", "as_of": "2025-01"}
+      ],
+      "repeat_of": "ביקורות מבקר המדינה קודמות מ-2005 ו-2018 (OCR לא ודאי)",
+      "page": 8,
+      "quote": "גם לאחר 70 שנה משהב\"ט וצה\"ל טרם תיקנו את הליקויים הנובעים ממתכונת ההעסקה של הרבש\"צים"
+    },
+    {
+      "key": "F8",
+      "statement_he": "החלטת משהב״ט מנובמבר 2023 לקלוט את הרבש״צים כאזרחים עובדי צה״ל לא יושמה בשל התנגדות משרד האוצר להקצות משרות בתקן; אגף התקציבים ומשהב״ט לא העלו את המחלוקת להכרעת מנכ״ל משרד רה״מ, והעדכון שכן בוצע (שכר ללא שינוי מתכונת) לא פותר את בעיית ריבוי הגורמים.",
+      "finding_type": "GAP_DECISION_LATENCY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": null,
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOD", "ORG-MOF", "ORG-PMO"],
+      "places": [],
+      "population_groups": ["COMMUNITY_SECURITY_SQUADS"],
+      "domains": ["SECURITY", "WORKFORCE", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "החליט משהב\"ט לקלוט את הרבש\"צים כאזרחים עובדי צה\"ל במשהב\"ט אולם לא הצליח להביא זאת לכלל מימוש נוכח התנגדות משרד האוצר"
+    },
+    {
+      "key": "F9",
+      "statement_he": "בקרת משרד הביטחון על העברת תשלומי השכר לרבש״צים אינה נאותה: מ-2020 ועד סיום הביקורת הוצגו שלושה מסמכים בלבד, ובשנה אחת בוצעו כשמונה בדיקות מתוך כ-400 יישובים.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "MEDIUM",
+      "layer": 9,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOD"],
+      "places": [],
+      "population_groups": ["COMMUNITY_SECURITY_SQUADS"],
+      "domains": ["SECURITY", "WORKFORCE"],
+      "figures": [
+        {"value": 8, "unit": "COUNT", "measure_he": "יישובים שנבדקו על ידי היחידה לאע״צים בשנת 2023 מתוך כ-400 (OCR לא ודאי)", "as_of": "2023"}
+      ],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "ביצוע בדיקות בהיקף של שמונה מתוך כ-4%15 יישובים בשנה"
+    },
+    {
+      "key": "F10",
+      "statement_he": "סמכויות הרבש״צ (חיפוש על גוף, עיכוב) מוגדרות רק בחוק הסדרת השמירה ולא בחוזי ההעסקה או בחוזי משהב״ט עם הרשויות, ורבש״צים מסרו שהן אינן ברורות להם.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOD", "ORG-IDF"],
+      "places": [],
+      "population_groups": ["COMMUNITY_SECURITY_SQUADS"],
+      "domains": ["SECURITY", "COMMUNITY_SECURITY"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "סמכויות הרבש\"א מוגדרות רק בחוק השמירה ואינן מוגדרות בחוזי ההעסקה"
+    },
+    {
+      "key": "F11",
+      "statement_he": "שכר הרבש״צים לפני עדכון יולי 2024 לא הלם את חשיבות התפקיד; העדכון (עלייה של 36%-100% בשכר, לפי סיווג איום) טרם יושם בפועל במועד סיום הביקורת ואינו פותר את היעדר גוף אחד אחראי.",
+      "finding_type": "GAP_WORKFORCE",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOD", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["COMMUNITY_SECURITY_SQUADS"],
+      "domains": ["SECURITY", "WORKFORCE"],
+      "figures": [
+        {"value": 418, "unit": "COUNT", "measure_he": "רבש״צים באוקטובר 2023 (441 ביולי 2025)", "as_of": "2023-10"}
+      ],
+      "repeat_of": null,
+      "page": 14,
+      "quote": "אינו מהווה פתרון לבעיה המרכזית והמהותית: היעדרו של גוף אחד שאחראי לרבש\"צים"
+    },
+    {
+      "key": "F12",
+      "statement_he": "ב-7 באוקטובר היו הרבש״צים, ממלאי מקומם וכיתות הכוננות הכוח המגן הראשון ביישובי העוטף; שבעה רבש״צים, שני ממלאי מקום ו-35 חברי כיתות כוננות נהרגו, יותר מ-100 נפצעו, ושניים נחטפו ונרצחו בשבי.",
+      "finding_type": "OTHER",
+      "severity": "CRITICAL",
+      "layer": 3,
+      "gap_type": null,
+      "phase": "PHS-1",
+      "orgs": ["ORG-IDF"],
+      "places": ["עוטף עזה"],
+      "population_groups": ["COMMUNITY_SECURITY_SQUADS", "RESIDENTS_SOUTH"],
+      "domains": ["SECURITY", "COMMUNITY_SECURITY"],
+      "figures": [
+        {"value": 7, "unit": "PERSONS", "measure_he": "רבש״צים שנהרגו בקרבות ההגנה על היישובים", "as_of": "2023-10-07"},
+        {"value": 35, "unit": "PERSONS", "measure_he": "חברי כיתות כוננות שנהרגו", "as_of": "2023-10-07"}
+      ],
+      "repeat_of": null,
+      "page": 2,
+      "quote": "הרבש\"צים, ממלאי מקומם וחברי כיתות הכוננות היו הכוח המגן הראשון על היישובים"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "משהב״ט ימשיך לפעול למימוש המלצות ועדת אדרי בנוגע לשינוי מתכונת ההעסקה של הרבש״צים ולוודא את מימושן בפועל.",
+      "directed_to": ["ORG-MOD"],
+      "addresses": ["F1", "F7", "F11"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 11,
+      "quote": "על משהב\"ט להמשיך לפעול למימוש המלצות ועדת אדרי בנוגע לשינוי במתכונת ההעסקה של הרבש\"צים"
+    },
+    {
+      "key": "R2",
+      "action_he": "משרד הפנים וצה״ל (זרוע היבשה, אמ״א, הפקמ״רים) יגדירו במשותף את ממשקי העבודה של הקב״טים עם צה״ל ויבטאו זאת בפקודות צה״ל ובהגדרת תפקיד הקב״ט.",
+      "directed_to": ["ORG-MOIN", "ORG-IDF"],
+      "addresses": ["F3", "F4"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 11,
+      "quote": "להגדיר במשותף את ממשקי העבודה הנדרשים של הקב\"טים ברשויות המקומיות עם צה\"ל"
+    },
+    {
+      "key": "R3",
+      "action_he": "אמ״ץ וזרוע היבשה יקבעו הגדרה אחידה לתפקיד הרבש״צ ויעדכנו בהתאם את הפקודות; משרד הפנים יוודא התאמה באוגדן התפקידים, ומשהב״ט יתאים את החוזים עם הרשויות להגדרה המעודכנת.",
+      "directed_to": ["ORG-IDF", "ORG-MOIN", "ORG-MOD"],
+      "addresses": ["F5", "F6"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 11,
+      "quote": "לקבוע הגדרה אחידה לתפקיד הרבש\"ץ ולעדכן בהתאם את כלל הפקודות, הנהלים וההוראות הרלוונטיים"
+    },
+    {
+      "key": "R4",
+      "action_he": "משהב״ט ומשרד האוצר יפעלו לשינוי מתכונת העסקת הרבש״צים כאע״צים, ואם אין הסכמה, ישקלו שינוי מדורג שיתחיל ביישובים בסיכון גבוה.",
+      "directed_to": ["ORG-MOD", "ORG-MOF"],
+      "addresses": ["F7", "F8"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 11,
+      "quote": "יש לבחון שינוי מדורג של מתכונת ההעסקה כך שתינתן קדימות לביצוע השינוי ביישובים בעלי סיכון גבוה"
+    },
+    {
+      "key": "R5",
+      "action_he": "אם המחלוקת בין משהב״ט למשרד האוצר לא תיפתר, מנכ״ל משרד רה״מ יכריע בה; ואם הרבש״צים לא יועסקו כאע״צים, על משהב״ט לתת מענה חלופי לבעיית ההפעלה.",
+      "directed_to": ["ORG-PMO", "ORG-MOD", "ORG-MOF"],
+      "addresses": ["F8"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 11,
+      "quote": "ראוי שמנכ\"ל משרד ראש הממשלה יכריע בפתרון המחלוקת בין משהב\"ט למשרד האוצר"
+    },
+    {
+      "key": "R6",
+      "action_he": "היחידה לאע״צים במשהב״ט תקבע בכל שנה היקף בדיקות מוגדר על תשלומי השכר, והנהלת משהב״ט תאשר ותוודא שהוא מתקיים.",
+      "directed_to": ["ORG-MOD"],
+      "addresses": ["F9"],
+      "intervention_type": ["DETECT"],
+      "urgency": "MEDIUM",
+      "page": 11,
+      "quote": "על היחידה לאע\"צים במשהב\"ט, במסגרת בניית תכנית עבודתה השנתית, לקבוע מידי שנה את היקף הבדיקות"
+    },
+    {
+      "key": "R7",
+      "action_he": "צה״ל יפרט בכתבי המינוי את סמכויות הרבש״צים לפי חוק השמירה, ומשהב״ט יפרט אותן גם בחוזיו עם הרשויות והיישובים; צה״ל יוודא שהרבש״צים מכירים אותן.",
+      "directed_to": ["ORG-IDF", "ORG-MOD"],
+      "addresses": ["F10"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 12,
+      "quote": "צה\"ל יפרט בכתבי המינוי מהמפקד הצבאי את סמכויות הרבש\"צים כפי שהן מוגדרות בחוק השמירה"
+    },
+    {
+      "key": "R8",
+      "action_he": "משהב״ט, בשיתוף משרד האוצר, יבחן שוב את שינוי מתכונת ההעסקה, ויבטיח תוכנית הסברה יעילה לרבש״צים על שינויים בתפקידם ובתנאיהם.",
+      "directed_to": ["ORG-MOD", "ORG-MOF"],
+      "addresses": ["F2", "F7"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 15,
+      "quote": "לוודא את קיומה של תכנית הסברה יעילה לכלל הרבש\"צים בנוגע לתמורות ולשינויים"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "משהב״ט עדכן את שכר הרבש״צים ביולי 2024 (עלייה של עשרות אחוזים), פעולה המתקנת עוולה של שנים, וצה״ל פרסם ביולי 2025 הוראה חדשה המסדירה את תפקידי הרבש״צ בעקבות הביקורת.",
+      "orgs": ["ORG-MOD", "ORG-IDF"],
+      "page": 6,
+      "quote": "ביולי 2025 מפקד הגנת הגבולות בז\"י פרסם הוראה חדשה המסדירה את תפקידי הרבש\"ץ"
+    }
+  ],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "מבקר המדינה הצביע בביקורות קודמות (2005 ו-2018, OCR לא ודאי) על בעיות בהפעלת הרבש״צים ובמתכונת העסקתם; הליקויים לא תוקנו עד 7.10.23.",
+      "year": 2005,
+      "by": "ORG-SCO",
+      "acted_upon": "NO",
+      "page": 8,
+      "quote": "על אף הבעיות בהפעלת הרבש\"צים שעליהן הצביע מבקר המדינה בביקורות קודמות"
+    },
+    {
+      "key": "W2",
+      "statement_he": "ועדת אדרי המליצה על שינוי מתכונת ההעסקה והעלאת שכר; שר הביטחון אישר בנובמבר 2023, ורק חלק יושם.",
+      "year": 2023,
+      "by": "NEW:ועדת אדרי",
+      "acted_upon": "PARTIAL",
+      "page": 4,
+      "quote": "בנובמבר 2023 אישר שר הביטחון חמש המלצות שהגישה ועדת אדרי למשהב\"ט"
+    }
+  ],
+  "assumptions": [],
+  "legal_bases": [
+    {"ref_he": "חוק הסדרת השמירה", "basis_type": "PRIMARY_LAW", "year": null, "page": 8},
+    {"ref_he": "הוראת קבע מטכ״לית (הק״ם) שמירה ביישובים", "basis_type": "IDF_ORDER", "year": 2003, "page": 6},
+    {"ref_he": "הוראת אמ״ץ בנושא הגנת היישוב", "basis_type": "IDF_ORDER", "year": null, "page": 6},
+    {"ref_he": "תורת הלחימה (תו״ל) הגנת היישוב", "basis_type": "IDF_ORDER", "year": 2022, "page": 6},
+    {"ref_he": "הוראת משרד הביטחון בנושא העסקת רבש״צים", "basis_type": "PROCEDURE", "year": null, "page": 8}
+  ],
+  "systems": [],
+  "programs": [
+    {"name_he": "השתתפות משרד הביטחון במימון שכר רבש״צים", "owner": "ORG-MOD", "budget_nis": null, "page": 8},
+    {"name_he": "ועדת אדרי - בחינת אופן הפעלת הרבש״צים והשתתפות משהב״ט בשכרם", "owner": "ORG-MOD", "budget_nis": null, "page": 4}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "כוחות הגנה מקומיים חייבים גוף אחד אחראי על כל מרכיבי ההעסקה, ההפעלה וההכשרה, ולא ריבוי מנחים.", "from": ["F5", "F7", "F8"]},
+    {"key": "L2", "statement_he": "ציוד תקשורת צבאי ותיאום קב״טים-צה״ל חייבים להיות מוסדרים מראש בפקודות, ולא להישען על קשרים אישיים או רכש מקומי.", "from": ["F3", "F4"]},
+    {"key": "L3", "statement_he": "ליקויים ידועים בהעסקת כוחות הגנה הנמשכים עשרות שנים ללא פתרון נחשפים באסון.", "from": ["F1", "F7", "F12"]}
+  ]
+}

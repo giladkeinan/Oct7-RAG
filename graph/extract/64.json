@@ -1,0 +1,328 @@
+{
+  "unit": "הכנסת - תוכניות לפינוי אוכלוסייה מפרוץ מלחמת חרבות ברזל",
+  "review": {
+    "review_type": "PARLIAMENT_RESEARCH",
+    "issuer": "ORG-KNESSET",
+    "published_at": "2023-11-12",
+    "audit_period": "7.10.2023–1.11.2023",
+    "summary_he": "מסמך מרכז המחקר והמידע של הכנסת סוקר את חמש החלטות הממשלה (950, 975, 978, 988, 1006) על פינוי והתפנות אוכלוסייה מאז פרוץ המלחמה, בגבול עזה ובגבול לבנון. המסמך אינו בוחן יישום, ומצביע על כך שההחלטות אישרו בדיעבד פינויים שבוצעו בידי מערכת הביטחון ועל פערים בין אוכלוסיות מפונות.",
+    "domains": ["EVACUATION", "EMERGENCY_MANAGEMENT", "GOVERNANCE"],
+    "audited_orgs": ["ORG-GOV", "ORG-PMO", "ORG-IDF", "ORG-MOD", "ORG-NEMA", "ORG-MOIN", "ORG-MOTOUR", "ORG-TAX"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "ברוב המקרים ההחלטה על הפינוי התקבלה בידי מערכת הביטחון, והחלטות הממשלה אישרו אותה בדיעבד וקבעו משימות לגורמים השונים.",
+      "finding_type": "GAP_LEGAL_BASIS_WEAK",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": "PHS-1",
+      "orgs": ["ORG-GOV", "ORG-MOD", "ORG-IDF"],
+      "places": ["עוטף עזה", "יישובי קו העימות בצפון"],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 3,
+      "quote": "נקדים ונציין כי ברוב המקרים, ההחלטה על הפינוי התקבלה על-ידי מערכת"
+    },
+    {
+      "key": "F2",
+      "statement_he": "ההחלטות הביטחוניות על פינוי התקבלו ברמת היישוב ולא ברמת המועצה, ולכן במועצות אזוריות אחדות יש לכל יישוב דין שונה: פינוי למלונות, התפנות עצמאית או אי הכללה בהסדר.",
+      "finding_type": "GAP_INEQUITY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-1",
+      "orgs": ["ORG-IDF", "ORG-NEMA", "ORG-MOD"],
+      "places": ["עוטף עזה"],
+      "population_groups": ["EVACUEES", "RESIDENTS_SOUTH"],
+      "domains": ["EVACUATION", "LOCAL_GOVERNMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "כי ההחלטות הביטחוניות בנוגע לפינוי התקבלו ברמת היישוב, ולא ברמת המועצה."
+    },
+    {
+      "key": "F3",
+      "statement_he": "עד 1.11.23 פונו או התפנו כ-253 אלף איש (88 אלף למלונות, 70 אלף בהתפנות עצמאית, 94 אלף לקהילה), אך לרח\"ל אין פילוח של מי פונה בידי המדינה ומי התפנה בעצמו.",
+      "finding_type": "GAP_REGISTRY_FRAGMENTED",
+      "severity": "MEDIUM",
+      "layer": 4,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-2",
+      "orgs": ["ORG-NEMA"],
+      "places": [],
+      "population_groups": ["EVACUEES", "SELF_EVACUEES"],
+      "domains": ["EVACUATION", "INFORMATION_SYSTEMS"],
+      "figures": [
+        {"value": 253000, "unit": "PERSONS", "measure_he": "פונו או התפנו מבתיהם", "as_of": "2023-11-01"},
+        {"value": 88000, "unit": "PERSONS", "measure_he": "פונו למלונות", "as_of": "2023-11-01"},
+        {"value": 70000, "unit": "PERSONS", "measure_he": "התפנו עצמאית למסגרות שונות", "as_of": "2023-11-01"},
+        {"value": 94000, "unit": "PERSONS", "measure_he": "פונו או התפנו לקהילה", "as_of": "2023-11-01"}
+      ],
+      "repeat_of": null,
+      "page": 7,
+      "quote": "עולה כי עד ליום 1.11.23, פונו סה\"כ כ-253,000 אנשים מבתיהם: כ-88,000 אנשים פונו"
+    },
+    {
+      "key": "F4",
+      "statement_he": "ההחלטות 950 ו-975 נשענו על 'מלון אורחים' (2012), אך בניגוד לתוכנית, שבה היעד הראשון הוא מוסדות ציבור ובעיקר בתי ספר, הפינוי בפועל נעשה קודם כל לבתי מלון.",
+      "finding_type": "GAP_PLAN_OUTDATED",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": "PHS-3",
+      "orgs": ["ORG-GOV", "ORG-MOIN", "ORG-NEMA"],
+      "places": ["עוטף עזה", "יישובי קו העימות בצפון"],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "נכתב כי אלה נשענות על החלטת מלון אורחים. עם זאת, במלון אורחים יעד הפינוי של התושבים"
+    },
+    {
+      "key": "F5",
+      "statement_he": "רוב תוכניות הפינוי הן של מערכת הביטחון או בשיתופה ולא פורסמו לציבור; פרטי 'מרחק בטוח' מסווגים ושמורים במזכירות הממשלה, ולכן אין מידע ציבורי על תוכן התוכניות.",
+      "finding_type": "GAP_INFORMATION_SHARING",
+      "severity": "MEDIUM",
+      "layer": 4,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOD", "ORG-IDF", "ORG-GOV"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "התכניות האמורות הן של מערכת הביטחון או בשיתוף מערכת הביטחון ולא פורסמו לציבור"
+    },
+    {
+      "key": "F6",
+      "statement_he": "מרחק בטוח (4-0 ק\"מ בדרום ו-3-0 ק\"מ בצפון) קיבלו פירוט מענים נרחב ממשרדי הממשלה, בעוד החלטות 'משב רוח' לא פירטו מענים כאלה; לפי משרד ראש הממשלה בפועל המענים זהים.",
+      "finding_type": "GAP_INEQUITY",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-4",
+      "orgs": ["ORG-GOV", "ORG-PMO", "ORG-NEMA"],
+      "places": ["שדרות", "עוטף עזה"],
+      "population_groups": ["EVACUEES", "RESIDENTS_SOUTH"],
+      "domains": ["EVACUATION", "WELFARE", "EDUCATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 16,
+      "quote": "ממכלול המידע שנסקר בהחלטות הממשלה לגבי האוכלוסיות שפונו או התפנו עולה כי אלה"
+    },
+    {
+      "key": "F7",
+      "statement_he": "החלטה 978 קבעה סיוע לעד 24,000 'תושבים' מחוסרי מיגון באשקלון, אך נתוני הכנסת מצביעים על כ-70 אלף תושבים ללא ממ\"ד או ממ\"ק; גורמי הממשלה טענו שנפלה טעות והכוונה הייתה ל-24,000 בתי אב.",
+      "finding_type": "AMBIGUITY",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "CONTRADICTORY",
+      "phase": "PHS-0",
+      "orgs": ["ORG-GOV", "ORG-PMO", "ORG-MOD"],
+      "places": ["אשקלון"],
+      "population_groups": ["UNPROTECTED_HOUSING", "ELDERLY"],
+      "domains": ["CIVIL_PROTECTION", "EVACUATION"],
+      "figures": [
+        {"value": 24000, "unit": "PERSONS", "measure_he": "היקף מחוסרי מיגון באשקלון לפי נוסח ההחלטה (בפועל כנראה בתי אב)", "as_of": "2023-10-19"},
+        {"value": 22122, "unit": "COUNT", "measure_he": "דירות באשקלון ללא מרחב מוגן דירתי או קומתי (43% מהדירות)", "as_of": "2023-08"},
+        {"value": 70000, "unit": "PERSONS", "measure_he": "תושבים ביחידות דיור ללא ממ\"ק או ממ\"ד באשקלון", "as_of": "2023-08"}
+      ],
+      "repeat_of": null,
+      "page": 13,
+      "quote": "הביטחון ובאגף פנים, פיתוח ותכנון במשרד ראש הממשלה נטען כי ככל הנראה נפלה טעות"
+    },
+    {
+      "key": "F8",
+      "statement_he": "בפועל פונו מאשקלון מעט מאוד מהזכאים (347 בתי אב מחוסרי מיגון ו-22 בתי אב של קשישים), אחרי שהקצאת 1,000 חדרי מלון הועברה לתושבי קריית שמונה; בהחלטה נקבע גם תעדוף למפוני הצפון.",
+      "finding_type": "GAP_RECEPTION_CAPACITY",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-3",
+      "orgs": ["LA:אשקלון", "ORG-MOTOUR", "ORG-NEMA"],
+      "places": ["אשקלון", "קריית שמונה"],
+      "population_groups": ["UNPROTECTED_HOUSING", "ELDERLY", "EVACUEES"],
+      "domains": ["EVACUATION", "LOCAL_GOVERNMENT"],
+      "figures": [
+        {"value": 347, "unit": "COUNT", "measure_he": "בתי אב מחוסרי מיגון שפונו מאשקלון (1,260 נפשות)", "as_of": "2023-11"},
+        {"value": 22, "unit": "COUNT", "measure_he": "בתי אב של אזרחים ותיקים מחוסרי עורף משפחתי שפונו מאשקלון (38 נפשות)", "as_of": "2023-11"}
+      ],
+      "repeat_of": null,
+      "page": 13,
+      "quote": "עוד נמסר מהעירייה כי בפועל פונו במסגרת האוכלוסיות הזכאיות בעיר אשקלון 347 בתי אב"
+    },
+    {
+      "key": "F9",
+      "statement_he": "אחריות התשלום והמימון למתקני הקליטה השתנתה בין ההחלטות: משרד הפנים בהחלטה 950, משרד התיירות בהחלטות 975 ו-988, ובתכנית 'משב רוח' תחילה משרד הביטחון דרך הרשויות; הדבר נועד לאחד את הניהול.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "LOW",
+      "layer": 1,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOIN", "ORG-MOTOUR", "ORG-MOD", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "ECONOMY_BUDGET"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 16,
+      "quote": "בהחלטות קודמות. לעומת זאת, באופן ההתקשרות חל שינוי מסוים - כאשר זה התחיל במימון"
+    },
+    {
+      "key": "F10",
+      "statement_he": "בצפון נקבע שימוש במוסדות חינוך כמתקני קליטה, וקליטה כזו מונעת המשך לימודים סדירים במוסדות אלה.",
+      "finding_type": "GAP_SERVICE_CONTINUITY",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOE", "ORG-NEMA", "ORG-MOIN"],
+      "places": ["יישובי קו העימות בצפון"],
+      "population_groups": ["CHILDREN", "STUDENTS", "EVACUEES"],
+      "domains": ["EDUCATION", "EVACUATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 12,
+      "quote": "אוכלוסייה מפונה במוסדות חינוך לא מאפשרת המשך קיום לימודים סדירים בהם."
+    },
+    {
+      "key": "F11",
+      "statement_he": "תכנית הקליטה נקבעה ל-21 ימים עם אפשרות הארכה לפי הערכת מצב; הארכתה מחייבת החלטת ממשלה חדשה, ובפועל הוארכה עד 22.11.23.",
+      "finding_type": "GAP_RETURN_CRITERIA_MISSING",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": "PHS-4",
+      "orgs": ["ORG-GOV", "ORG-NEMA"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION"],
+      "figures": [
+        {"value": 21, "unit": "DAYS", "measure_he": "משך תכנית הקליטה הראשוני בהחלטה 950", "as_of": "2023-10-12"}
+      ],
+      "repeat_of": null,
+      "page": 9,
+      "quote": "תופעל לתקופה של 21 ימים, עם אפשרות להאריך אותה בפרק זמן נוסף, ככל שיידרש ועל פי"
+    },
+    {
+      "key": "F12",
+      "statement_he": "החלטות מאוחרות תיקנו רטרואקטיבית את זכויות המפונים: מענק האכלוס הועלה ל-200 ש\"ח למבוגר, והוחל גם על תושבי 7-4 ק\"מ ושדרות, שקיבלו קודם רק מענק התארגנות.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "LOW",
+      "layer": 2,
+      "gap_type": "STALE",
+      "phase": "PHS-4",
+      "orgs": ["ORG-GOV", "ORG-TAX", "ORG-MOF"],
+      "places": ["שדרות", "עוטף עזה"],
+      "population_groups": ["EVACUEES", "SELF_EVACUEES"],
+      "domains": ["EVACUATION", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 200, "unit": "NIS", "measure_he": "מענק אכלוס עצמאי למבוגר ליום לחימה (לאחר החלטה 988)", "as_of": "2023-10-23"},
+        {"value": 100, "unit": "NIS", "measure_he": "מענק אכלוס עצמאי לילד ליום לחימה", "as_of": "2023-10-23"}
+      ],
+      "repeat_of": null,
+      "page": 12,
+      "quote": "ומהחלטה זו קיבלו רטרואקטיבית ממועד הפינוי גם את מענק האכלוס."
+    },
+    {
+      "key": "F13",
+      "statement_he": "רשימת יישובי 'משב רוח' כוללת יישובים שמרחקם מהגבול מעל 7 ק\"מ ושלא נכללו בהגדרות עוטף עזה בהחלטות קודמות, בעיקר בשל סמיכות לגבול מצרים או שייכות לגוש יישובים סמוך.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "LOW",
+      "layer": 2,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": "PHS-1",
+      "orgs": ["ORG-MOD", "ORG-GOV"],
+      "places": ["ברור חיל", "דורות", "מבקיעים", "שלומית", "צוחר", "אוהד", "תלמי אליהו", "נווה", "בני נצרים", "שדה ניצן"],
+      "population_groups": ["RESIDENTS_SOUTH", "EVACUEES"],
+      "domains": ["EVACUATION"],
+      "figures": [
+        {"value": 17500, "unit": "PERSONS", "measure_he": "תושבי יישובי 7-4 ק\"מ בתכנית משב רוח", "as_of": "2023-10-19"}
+      ],
+      "repeat_of": null,
+      "page": 15,
+      "quote": "יצוין, כי רשימת היישובים הכלולה בתוכנית כוללת גם כאלו אשר לא נכללו בהגדרות של אזור"
+    },
+    {
+      "key": "F14",
+      "statement_he": "בדרום פונו 24 יישובים בטווח 4-0 ק\"מ מהגבול, בהיקף של 15,818 תושבים, החל מיום פרוץ המלחמה.",
+      "finding_type": "OTHER",
+      "severity": "LOW",
+      "layer": 3,
+      "gap_type": null,
+      "phase": "PHS-2",
+      "orgs": ["ORG-IDF", "ORG-NEMA"],
+      "places": ["עוטף עזה"],
+      "population_groups": ["EVACUEES", "RESIDENTS_SOUTH"],
+      "domains": ["EVACUATION"],
+      "figures": [
+        {"value": 24, "unit": "COUNT", "measure_he": "יישובים שפונו בטווח 4-0 ק\"מ מגבול עזה", "as_of": "2023-10-07"},
+        {"value": 15818, "unit": "PERSONS", "measure_he": "תושבים שפונו מיישובי 4-0 ק\"מ", "as_of": "2023-10-07"}
+      ],
+      "repeat_of": null,
+      "page": 3,
+      "quote": "יישובים, בהיקף כולל של 15,818 תושבים. פינוי זה החל להתבצע ביום פרוץ המלחמה - 7.10. ההחלטה"
+    },
+    {
+      "key": "F15",
+      "statement_he": "בצפון פונו תחילה 29 יישובים בטווח 2-0 ק\"מ מהגבול (19,311 תושבים), לאחר מכן יישובים עד 3 ק\"מ; שר הביטחון הוסמך להורות על פינוי עד 5 ק\"מ בכפוף לקליטה תוך 24 שעות.",
+      "finding_type": "OTHER",
+      "severity": "LOW",
+      "layer": 3,
+      "gap_type": null,
+      "phase": "PHS-2",
+      "orgs": ["ORG-IDF", "ORG-MOD", "ORG-NEMA"],
+      "places": ["יישובי קו העימות בצפון"],
+      "population_groups": ["EVACUEES", "RESIDENTS_NORTH"],
+      "domains": ["EVACUATION"],
+      "figures": [
+        {"value": 29, "unit": "COUNT", "measure_he": "יישובים שפונו בטווח 2-0 ק\"מ מגבול לבנון", "as_of": "2023-10-16"},
+        {"value": 19311, "unit": "PERSONS", "measure_he": "תושבים שפונו מיישובי 2-0 ק\"מ בצפון", "as_of": "2023-10-16"}
+      ],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "הרלוונטית או 19,311 תושבים. להלן רשימת היישובים אשר הוגדרה לפינוי, בפילוח לפי המועצות"
+    }
+  ],
+  "recommendations": [],
+  "positive_aspects": [
+    {
+      "statement_he": "החלטה 950 קבעה למשרדי הממשלה לממש את תחומי אחריותם כלפי המפונים, ובכלל זה מענה חינוכי ורווחתי, ולהתאים אותם לצרכים המשתנים.",
+      "orgs": ["ORG-GOV", "ORG-MOE", "ORG-MOW"],
+      "page": 9,
+      "quote": "הקליטה, בהתאם לצרכים המשתנים ולמצב בשטח. ככלל, משרדי הממשלה יממשו את"
+    }
+  ],
+  "prior_warnings": [],
+  "assumptions": [
+    {"key": "A1", "statement_he": "תוכנית 'מלון אורחים' (2012) הניחה פינוי של כ-300 אלף תושבים לאתרי קליטה מתוכננים מראש, בראש ובראשונה מוסדות ציבור ובתי ספר, ורק אחר כך בתי מלון.", "status": "REFUTED", "criticality": "HIGH", "page": 5},
+    {"key": "A2", "statement_he": "על הרשויות המקומיות להיערך לקליטת אוכלוסייה בהיקף של לפחות 4% ממספר תושביהן.", "status": "OPEN", "criticality": "MEDIUM", "page": 5}
+  ],
+  "legal_bases": [
+    {"ref_he": "החלטת ממשלה 4877 'מלון אורחים'", "basis_type": "GOV_DECISION", "year": 2012, "page": 5},
+    {"ref_he": "החלטת ממשלה 950 - תכנית פעולה לאומית לפינוי אוכלוסייה סמוך לגבול עזה", "basis_type": "GOV_DECISION", "year": 2023, "page": 8},
+    {"ref_he": "החלטת ממשלה 975 - תכנית פינוי בגזרת הצפון (5-0 ק\"מ)", "basis_type": "GOV_DECISION", "year": 2023, "page": 10},
+    {"ref_he": "החלטת ממשלה 978 - סיוע לתושבי אשקלון", "basis_type": "GOV_DECISION", "year": 2023, "page": 13},
+    {"ref_he": "החלטת ממשלה 988 - סיוע ליישובי 7-0 ק\"מ ושדרות ותיקון החלטות", "basis_type": "GOV_DECISION", "year": 2023, "page": 14},
+    {"ref_he": "החלטת ממשלה 1006 - הארכת סיוע המדינה עד 22.11.23", "basis_type": "GOV_DECISION", "year": 2023, "page": 16},
+    {"ref_he": "תקנות חובת המכרזים", "basis_type": "REGULATION", "year": 1993, "page": 8}
+  ],
+  "systems": [],
+  "programs": [
+    {"name_he": "מלון אורחים", "owner": "ORG-MOIN", "budget_nis": null, "page": 6},
+    {"name_he": "מרחק בטוח (דרום וצפון)", "owner": "ORG-IDF", "budget_nis": null, "page": 6},
+    {"name_he": "משב רוח (ריענון/הפוגה)", "owner": "ORG-NEMA", "budget_nis": null, "page": 6}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "פינויים שנעשו לפני החלטת ממשלה מחייבים מסגרת סמכות וכללי זכאות מוכנים מראש, כדי לא להסתמך על אישור בדיעבד ועל תיקונים רטרואקטיביים.", "from": ["F1", "F12"]},
+    {"key": "L2", "statement_he": "החלטת פינוי ברמת היישוב ולא ברמת המועצה יוצרת אי-אחידות בתוך רשות אחת, ולכן נדרשים קריטריונים אחידים לאוכלוסיות מפונות.", "from": ["F2", "F6", "F13"]},
+    {"key": "L3", "statement_he": "תוכניות פינוי שנשענות על מוסדות חינוך כאתרי קליטה פוגעות ברצף הלימודים, ולכן יש להכין חלופות קליטה.", "from": ["F4", "F10"]}
+  ]
+}

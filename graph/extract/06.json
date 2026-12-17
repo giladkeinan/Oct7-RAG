@@ -1,0 +1,647 @@
+{
+  "unit": "2025-Financial-and-Budgetary-102",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": "2025",
+    "audit_period": "2023–2024 (ביקורת ינואר–נובמבר 2024)",
+    "summary_he": "הדוח בדק את ההיערכות הכלכלית של משרד האוצר לשעת חירום לפני המלחמה, את גיבוש תקציבי המלחמה ל-2023 ול-2024 ואת ביצוע התקציב ב-90 הימים הראשונים. נמצא שלא היו תוכניות מגירה כלכליות ולא רזרבה ייעודית לחירום, שתהליך אישור התקציב הנוסף התארך, ושהבקרה על ביצוע תקציב המלחמה לקויה.",
+    "domains": ["ECONOMY_BUDGET", "EMERGENCY_MANAGEMENT", "GOVERNANCE"],
+    "audited_orgs": ["ORG-MOF", "ORG-BOI", "ORG-PMO", "ORG-SECOCAB", "ORG-MOD", "ORG-IDF", "ORG-MOTOUR", "ORG-TKUMA", "ORG-TAX"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "תוכנית המענה של משרד האוצר למלחמה התבססה על תרחיש ייחוס של רח\"ל למלחמה של כחודש בלבד, והייתה לא רלוונטית למלחמה שנמשכה קרוב לשנתיים.",
+      "finding_type": "GAP_SCENARIO_NOT_COVERED",
+      "severity": "HIGH",
+      "layer": 7,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": null,
+      "orgs": ["ORG-MOF", "ORG-NEMA"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["ECONOMY_BUDGET", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 23.5, "unit": "NIS", "measure_he": "אומדן אובדן תוצר בתרחיש הייחוס, במיליארדי ש\"ח", "as_of": null},
+        {"value": 75, "unit": "NIS", "measure_he": "אובדן תוצר בפועל ברבעון האחרון של 2023, במיליארדי ש\"ח (OCR לא ודאי)", "as_of": "2023-12"}
+      ],
+      "repeat_of": null,
+      "page": 10,
+      "quote": "הדבר משקף את חוסר הרלוונטיות של תוכנית המענה של משרד האוצר, שנגזרה מתרחיש הייחוס של רח\"ל"
+    },
+    {
+      "key": "F2",
+      "statement_he": "לא הוקצתה במשרד האוצר רזרבה ייעודית לחירום ולא היה מנגנון תקציבי למענה מהיר לצרכים בלתי צפויים; הרזרבה האפקטיבית בתקציב 2023 הייתה אפס.",
+      "finding_type": "GAP_BUDGET_SOURCE_MISSING",
+      "severity": "CRITICAL",
+      "layer": 3,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOF"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 30, "unit": "NIS", "measure_he": "יתרת תקנות הרזרבה לכאורה במיפוי החשב הכללי, במיליארדי ש\"ח", "as_of": "2023-11"},
+        {"value": 0, "unit": "NIS", "measure_he": "הרזרבה האפקטיבית בפועל לפי אגף התקציבים", "as_of": "2023-10"}
+      ],
+      "repeat_of": "דוח מבקר המדינה 2018 על רזרבות והוצאות שונות בתקציב המדינה",
+      "page": 10,
+      "quote": "לא תקצב בתקציב המדינה סעיף רזרבה ייעודי לחירום אותו ניתן לממש באופן מיידי בקרות"
+    },
+    {
+      "key": "F3",
+      "statement_he": "משרד האוצר לא קיים תרגיל פנימי למלחמה כוללת למעלה מ-13 שנים, ומשנת 2019 לא נערכו כלל תרגילי חירום פנימיים, בניגוד לנוהל התרגילים.",
+      "finding_type": "GAP_NOT_EXERCISED",
+      "severity": "HIGH",
+      "layer": 4,
+      "gap_type": "STALE",
+      "phase": null,
+      "orgs": ["ORG-MOF"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["EMERGENCY_MANAGEMENT", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 13, "unit": "YEARS", "measure_he": "שנים ללא תרגיל פנימי למלחמה כוללת (OCR לא ודאי)", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 11,
+      "quote": "אף לא התקיימו כלל תרגילי חירום פנימיים במשרד האוצר"
+    },
+    {
+      "key": "F4",
+      "statement_he": "מעט עובדים הוגדרו חיוניים ומרותקים במשרד האוצר, ובפועל גויסו למילואים 204 עובדים (בהם בעלי תפקידי מפתח), מה שהקשה על גיבוש התוכניות.",
+      "finding_type": "GAP_WORKFORCE",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOF"],
+      "places": [],
+      "population_groups": ["RESERVISTS"],
+      "domains": ["ECONOMY_BUDGET", "RESERVISTS"],
+      "figures": [
+        {"value": 137, "unit": "PERSONS", "measure_he": "עובדים חיוניים שהוגדרו במשרד האוצר מתוך כ-800", "as_of": null},
+        {"value": 6, "unit": "PERSONS", "measure_he": "מרותקים משקית שגויסו בפועל למילואים", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 11,
+      "quote": "הוגדרו במשרד האוצר רק 137 עובדים חיוניים (מסך של"
+    },
+    {
+      "key": "F5",
+      "statement_he": "משרד האוצר לא פתח חדר מצב משותף לאגפיו כנדרש בנוהל; חדר המצב אויש רק בידי תחום החירום של מערך סייבר חירום וביטחון, ומרכז המידע לא עבר למתכונת חירום וללא קו חם.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-MOF"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["EMERGENCY_MANAGEMENT", "ECONOMY_BUDGET"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 11,
+      "quote": "משרד האוצר לא פתח חדר מצב לחירום בהתאם לנדרש בנוהל תוכנית המענה"
+    },
+    {
+      "key": "F6",
+      "statement_he": "הקבינט החברתי-כלכלי לא עסק בהיערכות כלכלית לחירום (מענקים, חל\"ת, סיוע לעסקים) בשנים 2021–2023, ושש ממשלות לא הקימו את ועדת השרים לאסטרטגיה כלכלית-חברתית.",
+      "finding_type": "GAP_STRATEGY",
+      "severity": "HIGH",
+      "layer": 1,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-SECOCAB", "ORG-PMO", "ORG-MOF", "ORG-GOV"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["ECONOMY_BUDGET", "NATIONAL_STRATEGY", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": "המלצות מבקר המדינה בעקבות משבר הקורונה",
+      "page": 12,
+      "quote": "הקבינט החברתי-כלכלי (בו חברים ראש הממשלה, שר האוצר ושרים נוספים"
+    },
+    {
+      "key": "F7",
+      "statement_he": "תוכניות המענה והנהלים האגפיים של מנכ\"ל משרד האוצר, אגף הכלכלן הראשי ואגף התקציבים לא עודכנו או לא נכתבו לפני המלחמה; לאגף התקציבים לא היה תיק חירום ולא תוכנית מגירה כתובה.",
+      "finding_type": "GAP_PLAN_OUTDATED",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "STALE",
+      "phase": null,
+      "orgs": ["ORG-MOF"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["ECONOMY_BUDGET", "EMERGENCY_MANAGEMENT"],
+      "figures": [
+        {"value": 17, "unit": "YEARS", "measure_he": "שנים ללא עדכון נוהלי החירום באגף הכלכלן הראשי (OCR לא ודאי)", "as_of": "2024-02"}
+      ],
+      "repeat_of": "דוח מבקר המדינה על משבר הקורונה",
+      "page": 14,
+      "quote": "נמצא כי עד תחילת שנת 2024, לאגף תקציבים לא היה תיק חירום אגפי"
+    },
+    {
+      "key": "F8",
+      "statement_he": "מינהל הרכש הממשלתי ואגף החשב הכללי לא ערכו מראש איגום צרכים והתקשרויות רוחביות לחירום, ותקנות חובת המכרזים הורחבו רק למעלה מחודשיים אחרי פרוץ המלחמה.",
+      "finding_type": "GAP_SUPPLY_CHAIN",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOF"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["ECONOMY_BUDGET", "EMERGENCY_MANAGEMENT"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 16,
+      "quote": "בעיתות שגרה מינהל הרכש אינו מבצע איגום כולל של צורכי הרכש הצפויים של"
+    },
+    {
+      "key": "F9",
+      "statement_he": "משרד האוצר מדווח על תיקון ליקויים מדוחות מבקר המדינה בשיעורים נמוכים מאוד, בניגוד לחוק, ובכלל זה לא דיווח על המלצת דוח הקורונה לגבש תוכנית מגירה כלכלית.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "MEDIUM",
+      "layer": 9,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-MOF"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["GOVERNANCE", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 4, "unit": "PERCENT", "measure_he": "שיעור דיווח מינימלי על תיקון ליקויים (טווח 4%–18%)", "as_of": null}
+      ],
+      "repeat_of": "דוח מבקר המדינה על ההתנהלות התקציבית במשבר הקורונה",
+      "page": 17,
+      "quote": "משרד האוצר מדווח על תיקון הליקויים מדוחות מבקר המדינה בשיעורים נמוכים"
+    },
+    {
+      "key": "F10",
+      "statement_he": "בנק ישראל לא השלים עד מאי 2024 תוכנית למצב חירום מוניטרי, ולפני המלחמה לא גובשו תוכניות פעולה וטריגרים למתווי אשראי לחירום.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-BOI"],
+      "places": [],
+      "population_groups": ["SMALL_BUSINESSES"],
+      "domains": ["ECONOMY_BUDGET"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 18,
+      "quote": "ערב המלחמה לא גובשו בבנק ישראל תוכניות פעולה בתחומי"
+    },
+    {
+      "key": "F11",
+      "statement_he": "המועצה הלאומית לכלכלה לא עסקה בהערכות המצב שלה בעשור האחרון בסיכוני פרוץ מלחמה לחוסן הכלכלי של המשק.",
+      "finding_type": "SCOPE_BLIND_SPOT",
+      "severity": "MEDIUM",
+      "layer": 6,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["NEW:המועצה הלאומית לכלכלה"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["ECONOMY_BUDGET", "NATIONAL_STRATEGY"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 19,
+      "quote": "לא עסקו כלל בסוגיה של התפרצות מלחמה ובסיכונים הנובעים ממנה לחוסן וליציבות הכלכלית"
+    },
+    {
+      "key": "F12",
+      "statement_he": "התקציב הנוסף ל-2023 אושר בכנסת רק ב-14.12.23, כ-68 ימים אחרי תחילת המלחמה, ובתקופה זו לא היה מנגנון להעברת תקציב סדורה; הדבר נבע גם מאי-הסכמות בתוך האוצר ומגיוס מילואים.",
+      "finding_type": "GAP_DECISION_LATENCY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": null,
+      "orgs": ["ORG-MOF", "ORG-GOV"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["ECONOMY_BUDGET", "GOVERNANCE"],
+      "figures": [
+        {"value": 68, "unit": "DAYS", "measure_he": "ימים מ-7.10.23 עד אישור התקציב הנוסף ל-2023 בכנסת", "as_of": "2023-12-14"},
+        {"value": 26, "unit": "NIS", "measure_he": "גידול תקציב 2023 לצורכי המלחמה, במיליארדי ש\"ח (כ-17 צבאי וכ-8.8 אזרחי)", "as_of": "2023-12-14"}
+      ],
+      "repeat_of": null,
+      "page": 24,
+      "quote": "במהלך תקופה זו, לא היה קיים מנגנון תקציבי שאפשר העברת תקציב"
+    },
+    {
+      "key": "F13",
+      "statement_he": "שר האוצר החליט על הגדלת התקציב בחוק תקציב חדש על בסיס חוות דעת משפטית, בלי לשתף את הקבינט החברתי-כלכלי, נגיד בנק ישראל וראש המועצה הלאומית לכלכלה, ובלי בחינה מאקרו-כלכלית מעמיקה.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-MOF", "ORG-SECOCAB", "ORG-BOI"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["ECONOMY_BUDGET", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 24,
+      "quote": "מבלי ששותפו בתהליך קבלת ההחלטה הגורמים הכלכליים הבכירים: הקבינט החברתי-כלכלי"
+    },
+    {
+      "key": "F14",
+      "statement_he": "נוצרו שתי תוכניות תקציב מקבילות (אגף התקציבים והמשנה למנכ\"ל), עם מקורות לא ודאיים, בגלל יחסי עבודה לא מיטביים בין אגפי האוצר ללשכות השר והמנכ\"ל; צוות המשימה הוקם בלי סמכות הכרעה.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "HIGH",
+      "layer": 1,
+      "gap_type": "CONTRADICTORY",
+      "phase": null,
+      "orgs": ["ORG-MOF"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["ECONOMY_BUDGET", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 28,
+      "quote": "מצב זה של הכנת שתי תוכניות תקציביות מקבילות, כאשר אחת מהן, מגובשת על ידי"
+    },
+    {
+      "key": "F15",
+      "statement_he": "בתקציב המלחמה לא נעשו צעדים מרסנים משמעותיים: כספים קואליציוניים רבים לא קוצצו וחלקם אף הוגדלו אחרי פרוץ המלחמה, והאוצר התמקד באיתור מקורות זמינים ולא בסדרי עדיפויות כוללים.",
+      "finding_type": "GAP_STRATEGY",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-MOF", "ORG-GOV"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 860, "unit": "NIS", "measure_he": "כספים קואליציוניים שהוסבו בפועל לצורכי המלחמה, במיליוני ש\"ח, מול 1.6 מיליארד שהוחלט", "as_of": "2023-12-14"},
+        {"value": 1.471, "unit": "NIS", "measure_he": "היקף תוכניות הכספים הקואליציוניים אחרי החלטות הממשלה, במיליארדי ש\"ח", "as_of": "2023-12"}
+      ],
+      "repeat_of": null,
+      "page": 30,
+      "quote": "כספים קואליציוניים רבים לא קוצצו או קוצצו בהיקף נמוך, וחלק"
+    },
+    {
+      "key": "F16",
+      "statement_he": "הצעת התקציב הנוסף ל-2024 הונחה על שולחן הכנסת באיחור של יותר משבועיים ואושרה באיחור של יותר משלושה שבועות, ובשל כך בוצע קיצוץ רוחבי בתקציבי המשרדים.",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["ORG-MOF"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["ECONOMY_BUDGET", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 31,
+      "quote": "בשל האיחור באישור חוק התקציב הנוסף לשנת 2024 בוצע קיצוצ רוחבי בתקציבי משרדי"
+    },
+    {
+      "key": "F17",
+      "statement_he": "לא התקיים דיון בממשלה או בקבינט החברתי-כלכלי על השלכות הורדות דירוג האשראי של ישראל, ופיצול צעדי מיסוי בכ-3 מיליארד ש\"ח מהתוכנית התלת-שנתית יצר חשיפה תקציבית.",
+      "finding_type": "GAP_STRATEGY",
+      "severity": "MEDIUM",
+      "layer": 6,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-GOV", "ORG-SECOCAB", "ORG-MOF"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["ECONOMY_BUDGET", "GOVERNANCE"],
+      "figures": [
+        {"value": 5, "unit": "COUNT", "measure_he": "מקרי הורדת דירוג אשראי מתחילת המלחמה ועד אוקטובר 2024", "as_of": "2024-10"}
+      ],
+      "repeat_of": null,
+      "page": 31,
+      "quote": "לא התקיים כל דיון בממשלה או בקבינט החברתי-כלכלי בדבר ההשפעות של הורדת דירוג האשראי"
+    },
+    {
+      "key": "F18",
+      "statement_he": "כ-30% מתקציב המלחמה האזרחי לא תוקצבו בתקנות נפרדות, ולא ניתן לדעת אם כ-1.5 מיליארד ש\"ח שימשו לצורכי המלחמה; יש פערי נתונים בין מערכות מרכב\"ה לחשב הכללי ובקרה חלקית בלבד.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 4,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-MOF"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["ECONOMY_BUDGET", "INFORMATION_SYSTEMS"],
+      "figures": [
+        {"value": 3.6, "unit": "NIS", "measure_he": "תקציבים שלא תוקצבו בתקנות נפרדות, במיליארדי ש\"ח (30% מהתקציב האזרחי)", "as_of": "2023-12"},
+        {"value": 1.5, "unit": "NIS", "measure_he": "סכום שלא ניתן לדעת אם שימש לצורכי המלחמה, במיליארדי ש\"ח", "as_of": "2023-12"}
+      ],
+      "repeat_of": null,
+      "page": 35,
+      "quote": "לא ניתן לבצע פיקוח ומעקב בעניינם של תקציבים אלו, ובעניין המידה שבה הם שימשו"
+    },
+    {
+      "key": "F19",
+      "statement_he": "משרד התיירות שילם כ-1 מיליארד ש\"ח למלונות בגין אירוח מפונים בלי מקור תקציבי בתקנה, באישור החשב הכללי ובהיעדר מנגנון תקצוב לחירום; גם מינהלת תקומה נעזרה במשרדים אחרים בגלל עיכוב בפניות תקציביות.",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOTOUR", "ORG-MOF", "ORG-TKUMA"],
+      "places": ["עוטף עזה"],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "ECONOMY_BUDGET", "TOURISM"],
+      "figures": [
+        {"value": 1, "unit": "NIS", "measure_he": "תשלומים למלונות ללא מקור תקציבי, במיליארדי ש\"ח", "as_of": "2023-12-14"}
+      ],
+      "repeat_of": null,
+      "page": 36,
+      "quote": "להעביר את התשלומים, בהיקף"
+    },
+    {
+      "key": "F20",
+      "statement_he": "מענק ההתארגנות (1,000 ש\"ח לנפש) למפונים שולם לראשונה רק 9 ימים אחרי פרוץ המלחמה, והותיר מפונים רבים ללא מענה כלכלי בשבוע הראשון, עקב היעדר תוכנית מגירה כלכלית.",
+      "finding_type": "GAP_SERVICE_ACCESS",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOF", "ORG-TAX"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["EVACUATION", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 9, "unit": "DAYS", "measure_he": "ימים מפרוץ המלחמה עד תשלום ראשון של מענק ההתארגנות", "as_of": "2023-10-16"},
+        {"value": 1000, "unit": "NIS", "measure_he": "מענק התארגנות לנפש", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 37,
+      "quote": "הותיר אזרחים רבים ללא מענה כלכלי בשבוע הראשון למלחמה"
+    },
+    {
+      "key": "F21",
+      "statement_he": "מכתב ההקפאה מ-15.10.23 לא לווה בהחלטה מסדירה ופורש בדרכים שונות, ובמשרדים (כלכלה, חקלאות) גרם לעצירת פעילות; כ-55% מהמשרדים שנזקקו לתוספת תקציב לא קיבלו אותה.",
+      "finding_type": "AMBIGUITY",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": null,
+      "orgs": ["ORG-MOF", "ORG-MOEC", "ORG-MOAG"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["ECONOMY_BUDGET", "GOVERNANCE"],
+      "figures": [
+        {"value": 55, "unit": "PERCENT", "measure_he": "משרדים שנזקקו לתוספת תקציב ולא קיבלו אותה", "as_of": null}
+      ],
+      "repeat_of": null,
+      "page": 26,
+      "quote": "ההנחיה במכתבם של מנכ\"ל משרד האוצר, הממונה על התקציבים והחשב הכללי"
+    },
+    {
+      "key": "F22",
+      "statement_he": "החשב הכללי איפשר למשרד הביטחון הוצאות והתחייבויות ללא הגבלה בלי מנגנוני בקרה מספקים, והוצאות המילואים (כ-37 מיליארד ש\"ח ב-2024) לא נמצאות בפיקוח מתאים; המינהלת המשותפת לפיקוח על תשלומי הפרט בצה\"ל לא הוקמה.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "HIGH",
+      "layer": 9,
+      "gap_type": "MISSING",
+      "phase": null,
+      "orgs": ["ORG-MOF", "ORG-MOD", "ORG-IDF"],
+      "places": [],
+      "population_groups": ["RESERVISTS"],
+      "domains": ["ECONOMY_BUDGET", "RESERVISTS", "SECURITY"],
+      "figures": [
+        {"value": 37, "unit": "NIS", "measure_he": "הוצאה על תגמולי והטבות מילואים ב-2024, במיליארדי ש\"ח", "as_of": "2024"},
+        {"value": 95, "unit": "NIS", "measure_he": "ביצוע תקציב מערכת הביטחון בגין המלחמה 2023–2024, במיליארדי ש\"ח", "as_of": "2024-11"}
+      ],
+      "repeat_of": null,
+      "page": 41,
+      "quote": "עד מועד סיום הביקורת, נובמבר 2024, לא הוקמה המינהלת המשותפת"
+    },
+    {
+      "key": "F23",
+      "statement_he": "הקמת הוועדה הציבורית לבחינת צורכי הביטחון התעכבה כ-7 חודשים בשל מחלוקות בין משרד האוצר למשרד הביטחון, והיא החלה לפעול באוגוסט 2024 במקום בינואר.",
+      "finding_type": "GAP_DECISION_LATENCY",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["ORG-MOD", "ORG-MOF"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["SECURITY", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 7, "unit": "MONTHS", "measure_he": "חודשי דחייה בהקמת הוועדה הציבורית לצורכי הביטחון", "as_of": "2024-08"}
+      ],
+      "repeat_of": null,
+      "page": 40,
+      "quote": "הוועדה החלה לפעול רק במהלך חודש אוגוסט 2024 במקום בחודש ינואר 2024 כפי שתוכנן"
+    },
+    {
+      "key": "F24",
+      "statement_he": "העלות הצפויה של המלחמה ל-2023–2025 מוערכת בכ-250 מיליארד ש\"ח; יחס החוב-תוצר וגירעון התקציב עלו, והממשלה חרגה מספר פעמים מתקרת ההוצאה ומיעד הגירעון, מה שפוגע בחוסן הפיסקלי.",
+      "finding_type": "OTHER",
+      "severity": "HIGH",
+      "layer": 5,
+      "gap_type": null,
+      "phase": null,
+      "orgs": ["ORG-MOF", "ORG-GOV"],
+      "places": [],
+      "population_groups": ["GENERAL"],
+      "domains": ["ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 250, "unit": "NIS", "measure_he": "אומדן בנק ישראל לעלות המלחמה 2023–2025, במיליארדי ש\"ח", "as_of": "2024-09"},
+        {"value": 112.8, "unit": "NIS", "measure_he": "הוצאות המלחמה עד נובמבר 2024, במיליארדי ש\"ח", "as_of": "2024-11"}
+      ],
+      "repeat_of": null,
+      "page": 48,
+      "quote": "נאלצה הממשלה לפרוץ מספר פעמים את תקרת ההוצאה התקציבית המותרת בחוק"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "לגבש מנגנון חוקי סדור לתקצוב מהיר בחירום, לסמן מראש מקורות שניתן להסיט, ולבחון סעיף \"רזרבה לחירום\" בתקציב; ולבחון את מנגנון הרזרבה הייעודי שנקבע בחוק התקציב 2025.",
+      "directed_to": ["ORG-MOF", "ORG-MOJ"],
+      "addresses": ["F2", "F12"],
+      "intervention_type": ["PREVENT", "BACKUP"],
+      "urgency": "HIGH",
+      "page": 43,
+      "quote": "מומלל כי משרד האוצר יבחן את האפשרות לגבש מנגנון חוקי"
+    },
+    {
+      "key": "R2",
+      "action_he": "לבנות בתיאום עם רח\"ל תוכנית מענה לתרחיש מלחמה בחלופות של משך, עצימות והיקף זירות; להתאים את תרחיש הייחוס למלחמת חרבות ברזל; ולקיים תרגילים שנתיים בהשתתפות שר האוצר ומעקב אחר תיקון ליקויים.",
+      "directed_to": ["ORG-MOF", "ORG-NEMA"],
+      "addresses": ["F1", "F3", "F7"],
+      "intervention_type": ["PREVENT", "DETECT"],
+      "urgency": "HIGH",
+      "page": 43,
+      "quote": "יבנה בתיאום עם רח\"ל, תוכנית מענה לתרחיש"
+    },
+    {
+      "key": "R3",
+      "action_he": "ראש הממשלה יקבע גורם מדיני מתכלל לאסטרטגיית ההיערכות הכלכלית לחירום, יקיים דיונים עיתיים ויניע הפקת לקחים בהיבטים הכלכליים.",
+      "directed_to": ["ORG-PMO"],
+      "addresses": ["F6"],
+      "intervention_type": ["PREVENT", "ESCALATE"],
+      "urgency": "HIGH",
+      "page": 43,
+      "quote": "על ראש הממשלה לקבוע גורם מדיני מתכלל שיוביל את האסטרטגיה של מדינת ישראל"
+    },
+    {
+      "key": "R4",
+      "action_he": "להפיק לקחים מהליכי הרכש בתקופת המלחמה, לבחון תקנות מגירה לפי חוק חובת המכרזים והתקשרויות מגירה מראש לצרכים רוחביים, ולייעל תהליכי רכש דחופים; לערוך נוהל חירום ומכרזים מרכזיים רחבים.",
+      "directed_to": ["ORG-MOF"],
+      "addresses": ["F8"],
+      "intervention_type": ["PREVENT", "BACKUP"],
+      "urgency": "MEDIUM",
+      "page": 47,
+      "quote": "מומלץ לחשב הכללי לבצע הליך הפקת לקחים למול המשרדים השונים והפערים שהם"
+    },
+    {
+      "key": "R5",
+      "action_he": "בנק ישראל ישלים תוכנית מגירה סדורה לאירועי חירום מוניטריים וימשיך לבחון תוכניות אשראי לעסקים קטנים תוך הבטחת העברת תנאי האשראי לבעלי העסקים.",
+      "directed_to": ["ORG-BOI"],
+      "addresses": ["F10"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 44,
+      "quote": "בנק ישראלישלים את בנייתה של תוכנית מגירה סדורה אשר תכלול את סט המקרים"
+    },
+    {
+      "key": "R6",
+      "action_he": "להפיק לקחים ולקבוע קווים מנחים לשימוש בחלופות לתקצוב צרכים בלתי צפויים (שינוי סדרי עדיפויות, קופסה תקציבית, חוק תקציב נוסף), בעבודת מטה משותפת עם נגיד בנק ישראל וגורמים כלכליים בכירים.",
+      "directed_to": ["ORG-MOF", "ORG-BOI"],
+      "addresses": ["F13", "F12"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 44,
+      "quote": "ראוי כימשרד האוצריפיק לקחים ויקבע קווים מנחים לשימוש בכל אחת מהחלופות"
+    },
+    {
+      "key": "R7",
+      "action_he": "לקבוע נוהלי עבודה לתיאום בין-אגפי ולגיבוש תוכנית כלכלית שנתית, כך שהדרג המקצועי יכין את התקציב; ולבחון את המלצות ועדת קוצ'יק.",
+      "directed_to": ["ORG-MOF"],
+      "addresses": ["F14"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 44,
+      "quote": "משרד האוצר יקבע נוהלי עבודה לתיאום להתנהלות בין-אגפית"
+    },
+    {
+      "key": "R8",
+      "action_he": "אגף התקציבים ישקף בשקיפות את הייעוד הצפוי של תקנות הרזרבה במרכב\"ה, יקיים הפקת לקחים מול המשרדים וישפר את ממשקי העבודה בגיבוש התקציב.",
+      "directed_to": ["ORG-MOF"],
+      "addresses": ["F2", "F21"],
+      "intervention_type": ["DETECT", "PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 45,
+      "quote": "אגף התקציבים יבחן כיצד ניתן לשקף להנהלת המשרד את הסיכומים התקציביים"
+    },
+    {
+      "key": "R9",
+      "action_he": "להתמקד ביצירת סדרי עדיפויות בכל תקציב המדינה לאור מלחמה מתמשכת, לבחון צעדים מרסנים קבועים, לצמצם את השימוש בקופסאות תקציביות ולקיים דיון בממשלה על השלכות הורדת הדירוג.",
+      "directed_to": ["ORG-MOF", "ORG-PMO", "ORG-GOV"],
+      "addresses": ["F15", "F17", "F24"],
+      "intervention_type": ["MITIGATE", "ESCALATE"],
+      "urgency": "HIGH",
+      "page": 45,
+      "quote": "מומלל כי בעת גיבוש תקציב המדינה, תתמקד הנהלת משרד האוצר ביצירת סדרי עדיפויות"
+    },
+    {
+      "key": "R10",
+      "action_he": "אגף התקציבים והחשב הכללי יגבשו מדיניות מעוגנת להקצאה, שיוך, מעקב ובקרה של תקציבים מיוחדים בחירום, ויבצעו בקרה מלאה על ניצול תקציבי המלחמה והתקציב השוטף של מערכת הביטחון.",
+      "directed_to": ["ORG-MOF", "ORG-MOD"],
+      "addresses": ["F18", "F22"],
+      "intervention_type": ["DETECT", "PREVENT"],
+      "urgency": "HIGH",
+      "page": 46,
+      "quote": "יפעלו לגבש מדיניות מעוגנת וסדורה לעניין אופן ההקצאה והשיוך של תקציבים מיוחדים"
+    },
+    {
+      "key": "R11",
+      "action_he": "משרדי האוצר והביטחון, בהתייעצות עם צה\"ל, יבחנו את מודל תגמול משרתי המילואים (הבחנה בין לוחמים לאחרים, תגמול ימים חלקיים) ויבקרו בהדוקות את הקצאת ימי המילואים.",
+      "directed_to": ["ORG-MOF", "ORG-MOD", "ORG-IDF"],
+      "addresses": ["F22"],
+      "intervention_type": ["MITIGATE", "DETECT"],
+      "urgency": "HIGH",
+      "page": 46,
+      "quote": "לבחון את מודל התגמול של משרתי המילואים ואת התאמתו למציאות העכשווית"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "בנק ישראל פעל במהירות לייצוב השווקים עם פרוץ המלחמה, בתוכנית מכירת מט\"ח של עד 30 מיליארד דולר, עסקות החלף וריפו.",
+      "orgs": ["ORG-BOI"],
+      "page": 20,
+      "quote": "משרד מבקר המדינה מציין לחיוב את הפעולות המהירות של בנק ישראל לשם"
+    },
+    {
+      "statement_he": "ועדת הפטור המרכזית לחירום באגף החשב הכללי פעלה בזמינות גבוהה ואישרה את כל 50 הפניות בשלושת החודשים הראשונים.",
+      "orgs": ["ORG-MOF"],
+      "page": 21,
+      "quote": "ועדת הפטור המרכזית פעלה בזמינות גבוהה"
+    }
+  ],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "דוח הקורונה המליץ לאוצר ולמשרדים נוספים לגבש תוכנית כלכלית \"מגירה\" להשפעות מגפה על בסיס הפקת לקחים; ההמלצה לא יושמה לפני המלחמה.",
+      "year": 2021,
+      "by": "ORG-SCO",
+      "acted_upon": "NO",
+      "page": 14,
+      "quote": "המליצ משרד מבקר המדינה למשרד האוצר ולעוד משרדי ממשלה רלוונטיים לגבש תוכנית כלכלית"
+    },
+    {
+      "key": "W2",
+      "statement_he": "דוח 2018 על רזרבות והוצאות שונות הצביע על ליקויים בתקצוב, ניצול ושקיפות הרזרבות בתקציב המדינה.",
+      "year": 2018,
+      "by": "ORG-SCO",
+      "acted_upon": "NO",
+      "page": 29,
+      "quote": "הצביע המבקר על ליקויים וכשלים בדרך שבה"
+    }
+  ],
+  "assumptions": [
+    {
+      "key": "A1",
+      "statement_he": "תרחיש הייחוס המצרפי של רח\"ל (מרץ 2021) הניח מלחמה רב-זירתית של כחודש בלבד, ואובדן תוצר של כ-23.5 מיליארד ש\"ח.",
+      "status": "REFUTED",
+      "criticality": "CRITICAL",
+      "page": 10
+    },
+    {
+      "key": "A2",
+      "statement_he": "תרחיש הכלכלן הראשי הניח פגיעה בתוצר של כ-13.5 מיליארד ש\"ח לחודש למלחמה של כחודש (OCR לא ודאי); בפועל הפגיעה ברבעון האחרון של 2023 הייתה כ-25 מיליארד ש\"ח לשלושה חודשים.",
+      "status": "REFUTED",
+      "criticality": "HIGH",
+      "page": 14
+    }
+  ],
+  "legal_bases": [
+    {"ref_he": "חוק יסוד: משק המדינה, סעיף 3(ג) - הצעת חוק תקציב נוסף", "basis_type": "PRIMARY_LAW", "year": null, "page": 23},
+    {"ref_he": "חוק יסודות התקציב", "basis_type": "PRIMARY_LAW", "year": null, "page": 24},
+    {"ref_he": "תקנות חובת המכרזים - תיקון להרחבת הפטור ממכרז בחירום", "basis_type": "REGULATION", "year": 2023, "page": 16},
+    {"ref_he": "נוהל תוכנית המענה המשרדית למלחמה של משרד האוצר", "basis_type": "PROCEDURE", "year": 2023, "page": 10},
+    {"ref_he": "נוהל אימונים ותרגילי חירום במשרד האוצר", "basis_type": "PROCEDURE", "year": 2023, "page": 11},
+    {"ref_he": "החלטות ממשלה 1096 ו-1172 בעניין ייעוד כספים קואליציוניים", "basis_type": "GOV_DECISION", "year": 2023, "page": 30}
+  ],
+  "systems": [
+    {"name_he": "מערכת מרכב\"ה (משימת-על חרבות ברזל)", "operated_by": "ORG-MOF", "issue_he": "פערים בין נתוני הביצוע במערכת לנתוני החשב הכללי; חלק מהמשרדים לא רשמו הוצאות מלחמה כנדרש", "page": 35}
+  ],
+  "programs": [
+    {"name_he": "מענק התארגנות למפונים (1,000 ש\"ח לנפש)", "owner": "ORG-TAX", "budget_nis": null, "page": 37},
+    {"name_he": "מתווה דחיית פירעון הלוואות של הפיקוח על הבנקים", "owner": "ORG-BOI", "budget_nis": null, "page": 18},
+    {"name_he": "תוכנית בנק ישראל להלוואות לעסקים קטנים וזעירים", "owner": "ORG-BOI", "budget_nis": 6400000000, "page": 19},
+    {"name_he": "התקציב הנוסף לשנת 2023", "owner": "ORG-MOF", "budget_nis": 26000000000, "page": 24}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "נדרש מנגנון תקציבי וחקיקתי מוכן מראש לחירום, כולל רזרבה ייעודית ותוכניות מגירה כלכליות, כדי למנוע עיכוב בהעמדת משאבים בימים הראשונים.", "from": ["F2", "F12", "F20"]},
+    {"key": "L2", "statement_he": "תרחישי ייחוס כלכליים חייבים לכלול חלופות של מלחמה ממושכת, ולא להתבסס על תרחיש יחיד של מלחמה קצרה.", "from": ["F1", "F7"]},
+    {"key": "L3", "statement_he": "הקצאת תקציב חירום בלי תקנות ייעודיות ובלי נתונים מהימנים מונעת בקרה בזמן אמת.", "from": ["F18", "F22"]}
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "unit": "2026-Evacuation-211",
+  "review": {
+    "review_type": "STATE_COMPTROLLER",
+    "issuer": "ORG-SCO",
+    "published_at": "2026",
+    "audit_period": "10.2023–early 2024 (עיקר הבדיקה)",
+    "summary_he": "מבקר המדינה בדק את הסיוע הכלכלי שניתן ל-13 רשויות מקומיות מפונות ול-14 רשויות קולטות בחודשים הראשונים של המלחמה. לא היה מנגנון סיוע מוכן מראש, חלק מהשיפוי הועבר באיחור, מענק הקליטה לא עודכן, ולא היה גורם מתכלל שהודיע לרשויות על זכאותן.",
+    "domains": ["LOCAL_GOVERNMENT", "ECONOMY_BUDGET", "EVACUATION"],
+    "audited_orgs": ["ORG-MOF", "ORG-MOIN", "ORG-MOE", "ORG-MOW", "ORG-MONEGEV", "NEW:משרד התרבות והספורט", "NEW:מרכז השלטון המקומי", "LA:אופקים", "LA:אשקלון", "LA:קריית שמונה", "LA:שדרות", "LA:אילת", "LA:הרצליה", "LA:חיפה", "LA:טבריה", "LA:ירושלים", "LA:תל אביב-יפו"]
+  },
+  "findings": [
+    {
+      "key": "F1",
+      "statement_he": "למשרדי האוצר והפנים לא היה מודל מוכן מראש למנגנון העברת כספים לרשויות מקומיות בחירום, ולא מנגנון לעדכן את הרשויות במה שמגיע להן; הרשויות לא ידעו סכומים ומועדים ולא הייתה להן גמישות תקציבית מיידית.",
+      "finding_type": "GAP_NO_PLAN",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOF", "ORG-MOIN"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["LOCAL_GOVERNMENT", "ECONOMY_BUDGET"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "למשרדי האוצר והפנים לא היה מודל מוכן מראש של מנגנון העברת כספים לגורמים השונים,"
+    },
+    {
+      "key": "F2",
+      "statement_he": "כ-123 מיליון ש\"ח שהעבירו משרדי הממשלה בשלושת החודשים הראשונים לשיפוי הרשויות הועברו באיחור בדצמבר 2023, ורשויות במצב קשה נאלצו לצמצם פעילות שוטפת (OCR לא ודאי).",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "HIGH",
+      "layer": 8,
+      "gap_type": "STALE",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOF", "ORG-MOIN", "ORG-MOE"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["LOCAL_GOVERNMENT", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 123000000, "unit": "NIS", "measure_he": "שיפוי שהעבירו משרדי הממשלה בשלושת החודשים הראשונים, הועבר באיחור (OCR לא ודאי)", "as_of": "2023-12"}
+      ],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "הרשויות המקומיות בגין המלחמה הועברו באיחוה בדצמבר 70273, ועקב כך הרשויות המקומיות,"
+    },
+    {
+      "key": "F3",
+      "statement_he": "שיפוי של 36 מיליון ש\"ח על אובדן הכנסות לפי החלטת ממשלה מנובמבר 2023 הועבר רק בסוף דצמבר, ומשרד החינוך העביר רק בדצמבר כ-53 מיליון ש\"ח ל-175 רשויות; הסיוע לצפון לפי החלטה 1786 התעכב כחודשיים וחצי.",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "STALE",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOE", "ORG-MOIN", "ORG-GOV"],
+      "places": ["הצפון"],
+      "population_groups": ["EVACUEES"],
+      "domains": ["LOCAL_GOVERNMENT", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 36000000, "unit": "NIS", "measure_he": "שיפוי אובדן הכנסות לפי החלטת ממשלה 1053 שהועבר בסוף דצמבר 2023 (OCR לא ודאי)", "as_of": "2023-12"},
+        {"value": 53000000, "unit": "NIS", "measure_he": "שיפוי שהעביר משרד החינוך ל-175 רשויות בדצמבר 2023 (OCR לא ודאי)", "as_of": "2023-12"}
+      ],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "רק בסוף דצמבר 2023. כמו כן, רק בדצמבר 7073 העביר משרד החינוך ל-175 רשויות מקומיות"
+    },
+    {
+      "key": "F4",
+      "statement_he": "מענק הקליטה של 5 ש\"ח ליום למפונה, שנקבע בתחילת המלחמה אחרי שיח עם מרכז השלטון המקומי (כ-750 ש\"ח לחודש למשפחה), לא נבחן מחדש גם אחרי שהתברר שאינו סביר ואינו מכסה את ההוצאות.",
+      "finding_type": "GAP_PLAN_OUTDATED",
+      "severity": "HIGH",
+      "layer": 2,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOIN", "NEW:מרכז השלטון המקומי"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["LOCAL_GOVERNMENT", "EVACUATION", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 5, "unit": "NIS", "measure_he": "מענק יומי לרשות קולטת עבור כל מפונה (OCR לא ודאי)", "as_of": "2023-10"},
+        {"value": 750, "unit": "NIS", "measure_he": "מענק חודשי למשפחה ממוצעת של 5 נפשות (OCR לא ודאי)", "as_of": "2023-10"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "לא נבחן שנית בהמשך גם לאחר שהתברר לרשויות המקומיות ולמרכז השלטון המקומי שאינו"
+    },
+    {
+      "key": "F5",
+      "statement_he": "בדרג משרדי הממשלה לא היה גורם מתכלל שהביא במרוכז לידיעת הרשויות את זכאותן לשיפוי ולמענקים בגין הגידול בהוצאות והקיטון בהכנסות.",
+      "finding_type": "MISSING_SINGLE_OWNER",
+      "severity": "MEDIUM",
+      "layer": 1,
+      "gap_type": "MISSING",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOIN", "ORG-GOV"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["LOCAL_GOVERNMENT", "COMMUNICATION"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "בדרג משרדי הממשלה לא היה גורם מתכלל שהביא במרוכז לידיעת הרשויות המקומיות"
+    },
+    {
+      "key": "F6",
+      "statement_he": "למרכז השלטון המקומי לא נענו פניותיו החוזרות לשרי האוצר והפנים בעניין תזרים, הקדמת מענקים וביורוקרטיה; ביוני 2024, כשמונה חודשים אחרי תחילת המלחמה, טרם קיבל מענה תכליתי.",
+      "finding_type": "GAP_COORDINATION",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "PARTIAL",
+      "phase": "PHS-4",
+      "orgs": ["NEW:מרכז השלטון המקומי", "ORG-MOF", "ORG-MOIN"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["LOCAL_GOVERNMENT", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": "דוח מבקר המדינה על משבר הקורונה (ממשקי שלטון מקומי ומרכזי)",
+      "page": 5,
+      "quote": "החירום הנוכחית: מרכז השלטון המקומי פנה פעמים רבות לשרי האוצר והפנים בנוגע לנושאים"
+    },
+    {
+      "key": "F7",
+      "statement_he": "לקחי הקורונה בעניין ממשקי שלטון מקומי ומרכזי, ובכלל זה שילוב נציגי הרשויות בגיבוש המדיניות והרחבת הגמישות הניהולית בחירום, לא הופנמו.",
+      "finding_type": "GAP_REPEAT_FINDING",
+      "severity": "MEDIUM",
+      "layer": 9,
+      "gap_type": "MISSING",
+      "phase": "PHS-0",
+      "orgs": ["ORG-MOIN", "ORG-MOF"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["LOCAL_GOVERNMENT", "GOVERNANCE"],
+      "figures": [],
+      "repeat_of": "דוח מבקר המדינה על משבר הקורונה (ממשקי שלטון מקומי ומרכזי)",
+      "page": 4,
+      "quote": "נראה שלקחי הקורונה בעניין ממשקי השלטון המקומי והשלטון המרכזי, בייחוד בנוגע לשילוב"
+    },
+    {
+      "key": "F8",
+      "statement_he": "לתאגידים העירוניים בשבע רשויות נגרם בשלושת החודשים הראשונים אובדן הכנסות של כ-123 מיליון ש\"ח, בלי שיפוי ייעודי (OCR לא ודאי).",
+      "finding_type": "GAP_FUNDING_DELAY",
+      "severity": "MEDIUM",
+      "layer": 8,
+      "gap_type": "MISSING",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOIN", "ORG-MOF", "LA:אילת", "LA:הרצליה", "LA:חיפה", "LA:רמת גן", "LA:תל אביב-יפו", "LA:מרום הגליל", "LA:תמר"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["LOCAL_GOVERNMENT", "ECONOMY_BUDGET"],
+      "figures": [
+        {"value": 123000000, "unit": "NIS", "measure_he": "אובדן הכנסות תאגידים עירוניים בשלושת החודשים הראשונים (OCR לא ודאי)", "as_of": "2023-12"}
+      ],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "אובדן הכנסות בסך כ-123 מיליון ש\"ח, בלא שקיבלו שיפוי ייעודי על כך"
+    },
+    {
+      "key": "F9",
+      "statement_he": "בשונה מהקורונה, שבה ניתנו הנחות בארנונה לעסקים, בחרבות ברזל ניתן פיצוי רק דרך מס רכוש וקרן הפיצויים, אף שלעסקים ברשויות שפונו לא היו הכנסות כלל.",
+      "finding_type": "GAP_REGULATION",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "CONDITION_MISMATCH",
+      "phase": "PHS-4",
+      "orgs": ["ORG-MOIN", "ORG-MOF"],
+      "places": [],
+      "population_groups": ["BUSINESSES", "EVACUEES"],
+      "domains": ["LOCAL_GOVERNMENT", "ECONOMY_BUDGET"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 4,
+      "quote": "פיצוי מסוים ניתן לעסקים במסגרת מסלולי הפיצויים שנקבעו במסגרת חוק מס רכוש וקרן"
+    },
+    {
+      "key": "F10",
+      "statement_he": "נכון לסוף אוקטובר 2024 לא סיכם משרד הפנים את ההשפעות הכלכליות של המלחמה על הרשויות המקומיות, ולא הציג אותן למנכ\"ל או לגורם בכיר.",
+      "finding_type": "GAP_OVERSIGHT",
+      "severity": "MEDIUM",
+      "layer": 9,
+      "gap_type": "MISSING",
+      "phase": "PHS-6",
+      "orgs": ["ORG-MOIN"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["LOCAL_GOVERNMENT", "ECONOMY_BUDGET"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 5,
+      "quote": "מלחמת חרבות ברזל על הפעילות הכלכלית של הרשויות המקומיות, כפי שדווחו על ידי"
+    },
+    {
+      "key": "F11",
+      "statement_he": "משרד הפנים לא עדכן את הנוהל לגיוס תרומות על ידי רשויות בחירום, בניגוד לאגף החשב הכללי שקבע נוהל למשרדי הממשלה, אף ששבע רשויות קיבלו תרומות של כ-277 מיליון ש\"ח (OCR לא ודאי).",
+      "finding_type": "GAP_REGULATION",
+      "severity": "MEDIUM",
+      "layer": 2,
+      "gap_type": "STALE",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOIN", "ORG-MOF"],
+      "places": [],
+      "population_groups": [],
+      "domains": ["LOCAL_GOVERNMENT", "CIVIL_SOCIETY"],
+      "figures": [
+        {"value": 277000000, "unit": "NIS", "measure_he": "תרומות שקיבלו שבע רשויות קולטות ומפונות בחודשים הראשונים (OCR לא ודאי)", "as_of": "2023-12"}
+      ],
+      "repeat_of": null,
+      "page": 6,
+      "quote": "כ-277 מיליון ש\"ח מאנשים פרטיים ומגופים ציבוריים. עם זאת, משרד הפנים לא עדכן את הנוהל"
+    },
+    {
+      "key": "F12",
+      "statement_he": "רשויות מפונות קטנות ורשויות במעמד חברתי-כלכלי נמוך נמצאות בסיכון בחירום, כי אין להן עורף כלכלי או עודפי מזומנים ולכן הן עלולות להתקשות במתן שירותים בלי ודאות תקציבית.",
+      "finding_type": "GAP_INEQUITY",
+      "severity": "MEDIUM",
+      "layer": 3,
+      "gap_type": "CAPACITY_SHORTFALL",
+      "phase": "PHS-3",
+      "orgs": ["ORG-MOE", "ORG-MOIN"],
+      "places": [],
+      "population_groups": ["EVACUEES"],
+      "domains": ["LOCAL_GOVERNMENT", "ECONOMY_BUDGET"],
+      "figures": [],
+      "repeat_of": null,
+      "page": 8,
+      "quote": "ועודפי מזומנים. רשויות אלה עלולות להתקשות במתן השירותים הנדרשים עם פרוצ מצב"
+    }
+  ],
+  "recommendations": [
+    {
+      "key": "R1",
+      "action_he": "משרדי הפנים והאוצר יקבעו כבר בתחילת אירועי חירום ודאות תקציבית לרשויות באזורי עימות, כדי לבטל את הצורך בהחלטות ממשלה תקופתיות ולצמצם פערי תזרים.",
+      "directed_to": ["ORG-MOIN", "ORG-MOF"],
+      "addresses": ["F1", "F2", "F12"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "HIGH",
+      "page": 7,
+      "quote": "ליצוה כבר בתחילת אירועי חירום, ודאות תקציבית"
+    },
+    {
+      "key": "R2",
+      "action_he": "משרדי הפנים והאוצר יבחנו מול הרשויות בקווי העימות את המשך גביית ארנונה מעסקים, את התאמת מודל השיפוי לעסקים ואת המענקים לשיפוי הכנסות מארנונה.",
+      "directed_to": ["ORG-MOIN", "ORG-MOF"],
+      "addresses": ["F9"],
+      "intervention_type": ["RECOVER"],
+      "urgency": "MEDIUM",
+      "page": 7,
+      "quote": "את סוגיית המשך גביית הארנונה מעסקים בתחום שיפוטן,"
+    },
+    {
+      "key": "R3",
+      "action_he": "משרד הפנים יעקוב אחר פערי ההכנסות של הרשויות, בעיקר מפונות קטנות, ויבחן מודל תמיכה למניעת הידרדרות כלכלית.",
+      "directed_to": ["ORG-MOIN"],
+      "addresses": ["F10", "F12"],
+      "intervention_type": ["DETECT"],
+      "urgency": "MEDIUM",
+      "page": 7,
+      "quote": "מומלצא למשרד הפנים לעקוב אחר הפערים בהכנסות הרשויות המקומיות, בפרט רשויות מפונות"
+    },
+    {
+      "key": "R4",
+      "action_he": "משרד הפנים, בשיתוף משרדים ומרכז השלטון המקומי, יבחן מנגנון גמישות ניהולית לרשויות בחירום, יבוזר סמכויות ויפחית אסדרה עודפת.",
+      "directed_to": ["ORG-MOIN", "NEW:מרכז השלטון המקומי"],
+      "addresses": ["F6", "F7"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 7,
+      "quote": "מנגנון שיאפשר גמישות ניהולית לרשויות המקומיות בעיתות חירום ולפעול להטמיעו בשעת"
+    },
+    {
+      "key": "R5",
+      "action_he": "בשיפוי שמעבירים משרדי הממשלה לרשויות יובא בחשבון גם אובדן ההכנסות של התאגידים העירוניים.",
+      "directed_to": ["ORG-MOF", "ORG-MOIN"],
+      "addresses": ["F8"],
+      "intervention_type": ["RECOVER"],
+      "urgency": "MEDIUM",
+      "page": 7,
+      "quote": "יובא בחשבון גם אובדן ההכנסות של התאגידים העירוניים."
+    },
+    {
+      "key": "R6",
+      "action_he": "משרד הפנים יסכם את השפעות המלחמה על מצב הרשויות, בעיקר הקולטות והמפונות, ויציג זאת למקבלי ההחלטות להתאמת תוכניות הסיוע.",
+      "directed_to": ["ORG-MOIN"],
+      "addresses": ["F10"],
+      "intervention_type": ["DETECT"],
+      "urgency": "MEDIUM",
+      "page": 7,
+      "quote": "מומלצ כי משרד הפנים יבצע סיכום של השפעות המלחמה על מצבן הכלכלי של הרשויות"
+    },
+    {
+      "key": "R7",
+      "action_he": "משרדי הפנים וממשלה ומרכז השלטון המקומי היו צריכים לבחון מחדש את מענק 5 ש\"ח ליום ולהתאימו למלחמה מתמשכת, ובכל הגדלת תקציב לבחון את מודל הסיוע הבסיסי.",
+      "directed_to": ["ORG-MOIN", "NEW:מרכז השלטון המקומי"],
+      "addresses": ["F4"],
+      "intervention_type": ["RECOVER"],
+      "urgency": "HIGH",
+      "page": 7,
+      "quote": "עלמשרדי הפנים ומרכז השלטון המקומי לבחון מחדש את הסכום שנקבע ולהתאימו למציאות"
+    },
+    {
+      "key": "R8",
+      "action_he": "משרד החינוך ייערך מראש למצבי חירום כך שתהיה ודאות תקציבית לרשויות עם פרוץ החירום, בייחוד רשויות קטנות ושחלשות.",
+      "directed_to": ["ORG-MOE"],
+      "addresses": ["F3", "F12"],
+      "intervention_type": ["PREVENT"],
+      "urgency": "MEDIUM",
+      "page": 8,
+      "quote": "מומלצ למשרד החינוך להיערך מבעוד מועד למצבי חירום בדרך שתיצור ודאות תקציבית"
+    },
+    {
+      "key": "R9",
+      "action_he": "משרד הפנים יעמיד מקור מידע מרוכז שבו משרדי הממשלה יפרסמו את זכאות הרשויות המפונות והקולטות לתקציבים בגין הטיפול במפונים.",
+      "directed_to": ["ORG-MOIN"],
+      "addresses": ["F5"],
+      "intervention_type": ["DETECT"],
+      "urgency": "HIGH",
+      "page": 8,
+      "quote": "מומלצ למשרד הפנים להעמיד מקור מידע מרוכז שבו יפרסמו משרדי הממשלה את המידע"
+    }
+  ],
+  "positive_aspects": [
+    {
+      "statement_he": "הרשויות הקולטות התגייסו מיד לקליטת המפונים ולטיפול בהם, למרות המעמסה התקציבית.",
+      "orgs": ["ORG-MOIN"],
+      "page": 6,
+      "quote": "משרד מבקר המדינה מציין לחיוב את ההתגייסות המיידית של הרשויות המקומיות הקולטות"
+    },
+    {
+      "statement_he": "משרד הנגב, הגליל והחוסן הלאומי העביר מיד כספים לרשויות לטובת המפונים.",
+      "orgs": ["ORG-MONEGEV"],
+      "page": 6,
+      "quote": "התגייסות משרד הנגב, הגליל והחוסן הלאומי להעברה"
+    },
+    {
+      "statement_he": "מצבן הכספי של הרשויות שופר בסוף 2023 הודות למענקים הממשלתיים.",
+      "orgs": ["ORG-MOIN"],
+      "page": 10,
+      "quote": "המענקים הממשלתיים שהתקבלו."
+    }
+  ],
+  "prior_warnings": [
+    {
+      "key": "W1",
+      "statement_he": "דוח המבקר על משבר הקורונה המליץ על שילוב נציגי הרשויות בגיבוש מדיניות והרחבת עצמאות וגמישות הרשויות בחירום; ההמלצות לא יושמו במלחמה.",
+      "year": 2021,
+      "by": "מבקר המדינה",
+      "acted_upon": "NO",
+      "page": 4,
+      "quote": "החירום הנוכחית: מרכז השלטון המקומי פנה פעמים רבות לשרי האוצר והפנים בנוגע לנושאים"
+    }
+  ],
+  "assumptions": [],
+  "legal_bases": [
+    {"ref_he": "החלטת ממשלה 1053 (נובמבר 2023) - שיפוי רשויות בגין אובדן הכנסות", "basis_type": "GOV_DECISION", "year": 2023, "page": 5},
+    {"ref_he": "החלטת ממשלה 1786 (2024) - סיוע שוטף לרשויות הצפון", "basis_type": "GOV_DECISION", "year": 2024, "page": 5}
+  ],
+  "systems": [],
+  "programs": [
+    {"name_he": "מענק יומי לרשויות קולטות עבור כל מפונה", "owner": "ORG-MOIN", "budget_nis": null, "page": 6}
+  ],
+  "lessons": [
+    {"key": "L1", "statement_he": "יש להכין מראש מנגנון סיוע כלכלי לרשויות בחירום, כולל הודעה על זכאות וסכומים, כדי ליצור ודאות תקציבית ולמנוע פערי תזרים.", "from": ["F1", "F2", "F5"]},
+    {"key": "L2", "statement_he": "מענק שנקבע בתחילת מלחמה חייב להיבחן מחדש ככל שהלחימה מתארכת וההוצאות גדלות.", "from": ["F4"]}
+  ]
+}
